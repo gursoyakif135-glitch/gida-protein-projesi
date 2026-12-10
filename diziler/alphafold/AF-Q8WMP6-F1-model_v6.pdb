@@ -1,0 +1,168 @@
+HEADER                                            01-JUN-22                     
+TITLE     ALPHAFOLD MONOMER V2.0 PREDICTION FOR ALPHA-LACTALBUMIN (Q8WMP6)      
+COMPND    MOL_ID: 1;                                                            
+COMPND   2 MOLECULE: ALPHA-LACTALBUMIN;                                         
+COMPND   3 CHAIN: A                                                             
+SOURCE    MOL_ID: 1;                                                            
+SOURCE   2 ORGANISM_SCIENTIFIC: CAMELUS DROMEDARIUS;                            
+SOURCE   3 ORGANISM_TAXID: 9838                                                 
+REMARK   1                                                                      
+REMARK   1 REFERENCE 1                                                          
+REMARK   1  AUTH   JOHN JUMPER, RICHARD EVANS, ALEXANDER PRITZEL, TIM GREEN,    
+REMARK   1  AUTH 2 MICHAEL FIGURNOV, OLAF RONNEBERGER, KATHRYN TUNYASUVUNAKOOL, 
+REMARK   1  AUTH 3 RUSS BATES, AUGUSTIN ZIDEK, ANNA POTAPENKO, ALEX BRIDGLAND,  
+REMARK   1  AUTH 4 CLEMENS MEYER, SIMON A A KOHL, ANDREW J BALLARD,             
+REMARK   1  AUTH 5 ANDREW COWIE, BERNARDINO ROMERA-PAREDES, STANISLAV NIKOLOV,  
+REMARK   1  AUTH 6 RISHUB JAIN, JONAS ADLER, TREVOR BACK, STIG PETERSEN,        
+REMARK   1  AUTH 7 DAVID REIMAN, ELLEN CLANCY, MICHAL ZIELINSKI,                
+REMARK   1  AUTH 8 MARTIN STEINEGGER, MICHALINA PACHOLSKA, TAMAS BERGHAMMER,    
+REMARK   1  AUTH 9 DAVID SILVER, ORIOL VINYALS, ANDREW W SENIOR,                
+REMARK   1  AUTH10 KORAY KAVUKCUOGLU, PUSHMEET KOHLI, DEMIS HASSABIS            
+REMARK   1  TITL   HIGHLY ACCURATE PROTEIN STRUCTURE PREDICTION WITH ALPHAFOLD  
+REMARK   1  REF    NATURE                        V. 596   583 2021              
+REMARK   1  REFN                   ISSN 0028-0836                               
+REMARK   1  PMID   34265844                                                     
+REMARK   1  DOI    10.1038/s41586-021-03819-2                                   
+REMARK   1                                                                      
+REMARK   1 DISCLAIMERS                                                          
+REMARK   1 ALPHAFOLD DATA, COPYRIGHT (2021) DEEPMIND TECHNOLOGIES LIMITED. THE  
+REMARK   1 INFORMATION PROVIDED IS THEORETICAL MODELLING ONLY AND CAUTION SHOULD
+REMARK   1 BE EXERCISED IN ITS USE. IT IS PROVIDED "AS-IS" WITHOUT ANY WARRANTY 
+REMARK   1 OF ANY KIND, WHETHER EXPRESSED OR IMPLIED. NO WARRANTY IS GIVEN THAT 
+REMARK   1 USE OF THE INFORMATION SHALL NOT INFRINGE THE RIGHTS OF ANY THIRD    
+REMARK   1 PARTY. THE INFORMATION IS NOT INTENDED TO BE A SUBSTITUTE FOR        
+REMARK   1 PROFESSIONAL MEDICAL ADVICE, DIAGNOSIS, OR TREATMENT, AND DOES NOT   
+REMARK   1 CONSTITUTE MEDICAL OR OTHER PROFESSIONAL ADVICE. IT IS AVAILABLE FOR 
+REMARK   1 ACADEMIC AND COMMERCIAL PURPOSES, UNDER CC-BY 4.0 LICENCE.           
+DBREF  XXXX A    1    16  UNP    Q8WMP6   Q8WMP6_CAMDR     1     16             
+SEQRES   1 A   16  MET MET SER LEU VAL SER LEU LEU LEU VAL GLY ILE LEU          
+SEQRES   2 A   16  SER LEU GLN                                                  
+CRYST1    1.000    1.000    1.000  90.00  90.00  90.00 P 1           1          
+ORIGX1      1.000000  0.000000  0.000000        0.00000                         
+ORIGX2      0.000000  1.000000  0.000000        0.00000                         
+ORIGX3      0.000000  0.000000  1.000000        0.00000                         
+SCALE1      1.000000  0.000000  0.000000        0.00000                         
+SCALE2      0.000000  1.000000  0.000000        0.00000                         
+SCALE3      0.000000  0.000000  1.000000        0.00000                         
+MODEL        1                                                                  
+ATOM      1  N   MET A   1     -15.423  -3.125   5.491  1.00 66.00           N  
+ATOM      2  CA  MET A   1     -14.910  -3.406   4.133  1.00 66.00           C  
+ATOM      3  C   MET A   1     -13.813  -2.393   3.863  1.00 66.00           C  
+ATOM      4  CB  MET A   1     -16.036  -3.274   3.092  1.00 66.00           C  
+ATOM      5  O   MET A   1     -14.129  -1.213   3.803  1.00 66.00           O  
+ATOM      6  CG  MET A   1     -17.114  -4.351   3.258  1.00 66.00           C  
+ATOM      7  SD  MET A   1     -18.566  -4.054   2.223  1.00 66.00           S  
+ATOM      8  CE  MET A   1     -18.896  -5.735   1.629  1.00 66.00           C  
+ATOM      9  N   MET A   2     -12.538  -2.790   3.844  1.00 63.25           N  
+ATOM     10  CA  MET A   2     -11.470  -1.824   3.555  1.00 63.25           C  
+ATOM     11  C   MET A   2     -11.606  -1.407   2.090  1.00 63.25           C  
+ATOM     12  CB  MET A   2     -10.083  -2.392   3.894  1.00 63.25           C  
+ATOM     13  O   MET A   2     -11.571  -2.249   1.197  1.00 63.25           O  
+ATOM     14  CG  MET A   2      -9.912  -2.515   5.414  1.00 63.25           C  
+ATOM     15  SD  MET A   2      -8.356  -3.277   5.939  1.00 63.25           S  
+ATOM     16  CE  MET A   2      -7.396  -1.817   6.431  1.00 63.25           C  
+ATOM     17  N   SER A   3     -11.883  -0.122   1.874  1.00 82.88           N  
+ATOM     18  CA  SER A   3     -12.086   0.450   0.545  1.00 82.88           C  
+ATOM     19  C   SER A   3     -10.818   0.271  -0.292  1.00 82.88           C  
+ATOM     20  CB  SER A   3     -12.456   1.931   0.684  1.00 82.88           C  
+ATOM     21  O   SER A   3      -9.711   0.390   0.232  1.00 82.88           O  
+ATOM     22  OG  SER A   3     -12.620   2.524  -0.588  1.00 82.88           O  
+ATOM     23  N   LEU A   4     -10.963   0.021  -1.597  1.00 86.62           N  
+ATOM     24  CA  LEU A   4      -9.836  -0.108  -2.534  1.00 86.62           C  
+ATOM     25  C   LEU A   4      -8.915   1.120  -2.509  1.00 86.62           C  
+ATOM     26  CB  LEU A   4     -10.391  -0.319  -3.955  1.00 86.62           C  
+ATOM     27  O   LEU A   4      -7.711   0.995  -2.704  1.00 86.62           O  
+ATOM     28  CG  LEU A   4     -11.090  -1.673  -4.172  1.00 86.62           C  
+ATOM     29  CD1 LEU A   4     -11.775  -1.681  -5.537  1.00 86.62           C  
+ATOM     30  CD2 LEU A   4     -10.104  -2.840  -4.119  1.00 86.62           C  
+ATOM     31  N   VAL A   5      -9.469   2.288  -2.177  1.00 88.50           N  
+ATOM     32  CA  VAL A   5      -8.720   3.532  -1.962  1.00 88.50           C  
+ATOM     33  C   VAL A   5      -7.704   3.382  -0.830  1.00 88.50           C  
+ATOM     34  CB  VAL A   5      -9.695   4.683  -1.649  1.00 88.50           C  
+ATOM     35  O   VAL A   5      -6.575   3.838  -0.957  1.00 88.50           O  
+ATOM     36  CG1 VAL A   5      -8.964   6.015  -1.449  1.00 88.50           C  
+ATOM     37  CG2 VAL A   5     -10.715   4.867  -2.782  1.00 88.50           C  
+ATOM     38  N   SER A   6      -8.068   2.700   0.259  1.00 89.81           N  
+ATOM     39  CA  SER A   6      -7.170   2.452   1.389  1.00 89.81           C  
+ATOM     40  C   SER A   6      -6.009   1.537   0.999  1.00 89.81           C  
+ATOM     41  CB  SER A   6      -7.939   1.833   2.562  1.00 89.81           C  
+ATOM     42  O   SER A   6      -4.882   1.786   1.408  1.00 89.81           O  
+ATOM     43  OG  SER A   6      -9.076   2.612   2.897  1.00 89.81           O  
+ATOM     44  N   LEU A   7      -6.257   0.517   0.173  1.00 89.94           N  
+ATOM     45  CA  LEU A   7      -5.200  -0.352  -0.358  1.00 89.94           C  
+ATOM     46  C   LEU A   7      -4.258   0.406  -1.297  1.00 89.94           C  
+ATOM     47  CB  LEU A   7      -5.842  -1.542  -1.089  1.00 89.94           C  
+ATOM     48  O   LEU A   7      -3.045   0.253  -1.198  1.00 89.94           O  
+ATOM     49  CG  LEU A   7      -6.274  -2.666  -0.135  1.00 89.94           C  
+ATOM     50  CD1 LEU A   7      -7.278  -3.581  -0.834  1.00 89.94           C  
+ATOM     51  CD2 LEU A   7      -5.073  -3.507   0.305  1.00 89.94           C  
+ATOM     52  N   LEU A   8      -4.809   1.251  -2.168  1.00 91.56           N  
+ATOM     53  CA  LEU A   8      -4.029   2.088  -3.077  1.00 91.56           C  
+ATOM     54  C   LEU A   8      -3.166   3.095  -2.315  1.00 91.56           C  
+ATOM     55  CB  LEU A   8      -4.985   2.784  -4.065  1.00 91.56           C  
+ATOM     56  O   LEU A   8      -1.992   3.235  -2.629  1.00 91.56           O  
+ATOM     57  CG  LEU A   8      -4.794   2.275  -5.502  1.00 91.56           C  
+ATOM     58  CD1 LEU A   8      -6.062   2.509  -6.321  1.00 91.56           C  
+ATOM     59  CD2 LEU A   8      -3.632   2.999  -6.180  1.00 91.56           C  
+ATOM     60  N   LEU A   9      -3.712   3.743  -1.283  1.00 92.50           N  
+ATOM     61  CA  LEU A   9      -2.956   4.663  -0.433  1.00 92.50           C  
+ATOM     62  C   LEU A   9      -1.840   3.950   0.332  1.00 92.50           C  
+ATOM     63  CB  LEU A   9      -3.907   5.381   0.538  1.00 92.50           C  
+ATOM     64  O   LEU A   9      -0.739   4.476   0.383  1.00 92.50           O  
+ATOM     65  CG  LEU A   9      -4.784   6.461  -0.119  1.00 92.50           C  
+ATOM     66  CD1 LEU A   9      -5.817   6.953   0.897  1.00 92.50           C  
+ATOM     67  CD2 LEU A   9      -3.972   7.667  -0.596  1.00 92.50           C  
+ATOM     68  N   VAL A  10      -2.078   2.750   0.872  1.00 92.50           N  
+ATOM     69  CA  VAL A  10      -1.012   1.944   1.494  1.00 92.50           C  
+ATOM     70  C   VAL A  10       0.052   1.571   0.467  1.00 92.50           C  
+ATOM     71  CB  VAL A  10      -1.584   0.686   2.173  1.00 92.50           C  
+ATOM     72  O   VAL A  10       1.231   1.756   0.737  1.00 92.50           O  
+ATOM     73  CG1 VAL A  10      -0.498  -0.300   2.625  1.00 92.50           C  
+ATOM     74  CG2 VAL A  10      -2.382   1.078   3.424  1.00 92.50           C  
+ATOM     75  N   GLY A  11      -0.353   1.113  -0.720  1.00 93.38           N  
+ATOM     76  CA  GLY A  11       0.566   0.790  -1.810  1.00 93.38           C  
+ATOM     77  C   GLY A  11       1.425   1.986  -2.214  1.00 93.38           C  
+ATOM     78  O   GLY A  11       2.638   1.861  -2.310  1.00 93.38           O  
+ATOM     79  N   ILE A  12       0.820   3.161  -2.371  1.00 93.00           N  
+ATOM     80  CA  ILE A  12       1.516   4.399  -2.733  1.00 93.00           C  
+ATOM     81  C   ILE A  12       2.382   4.915  -1.579  1.00 93.00           C  
+ATOM     82  CB  ILE A  12       0.498   5.454  -3.224  1.00 93.00           C  
+ATOM     83  O   ILE A  12       3.458   5.412  -1.849  1.00 93.00           O  
+ATOM     84  CG1 ILE A  12      -0.167   4.993  -4.544  1.00 93.00           C  
+ATOM     85  CG2 ILE A  12       1.170   6.823  -3.453  1.00 93.00           C  
+ATOM     86  CD1 ILE A  12      -1.452   5.762  -4.878  1.00 93.00           C  
+ATOM     87  N   LEU A  13       1.982   4.771  -0.312  1.00 92.75           N  
+ATOM     88  CA  LEU A  13       2.821   5.120   0.848  1.00 92.75           C  
+ATOM     89  C   LEU A  13       3.964   4.123   1.087  1.00 92.75           C  
+ATOM     90  CB  LEU A  13       1.948   5.199   2.114  1.00 92.75           C  
+ATOM     91  O   LEU A  13       4.933   4.470   1.749  1.00 92.75           O  
+ATOM     92  CG  LEU A  13       1.020   6.422   2.195  1.00 92.75           C  
+ATOM     93  CD1 LEU A  13       0.070   6.252   3.384  1.00 92.75           C  
+ATOM     94  CD2 LEU A  13       1.795   7.725   2.386  1.00 92.75           C  
+ATOM     95  N   SER A  14       3.825   2.890   0.596  1.00 86.75           N  
+ATOM     96  CA  SER A  14       4.871   1.858   0.617  1.00 86.75           C  
+ATOM     97  C   SER A  14       5.787   1.866  -0.611  1.00 86.75           C  
+ATOM     98  CB  SER A  14       4.230   0.473   0.749  1.00 86.75           C  
+ATOM     99  O   SER A  14       6.787   1.153  -0.620  1.00 86.75           O  
+ATOM    100  OG  SER A  14       3.552   0.062  -0.430  1.00 86.75           O  
+ATOM    101  N   LEU A  15       5.375   2.570  -1.673  1.00 84.25           N  
+ATOM    102  CA  LEU A  15       6.106   2.733  -2.937  1.00 84.25           C  
+ATOM    103  C   LEU A  15       6.475   4.200  -3.222  1.00 84.25           C  
+ATOM    104  CB  LEU A  15       5.299   2.108  -4.090  1.00 84.25           C  
+ATOM    105  O   LEU A  15       7.105   4.494  -4.239  1.00 84.25           O  
+ATOM    106  CG  LEU A  15       5.126   0.582  -3.987  1.00 84.25           C  
+ATOM    107  CD1 LEU A  15       4.084   0.110  -5.003  1.00 84.25           C  
+ATOM    108  CD2 LEU A  15       6.436  -0.158  -4.271  1.00 84.25           C  
+ATOM    109  N   GLN A  16       6.097   5.109  -2.322  1.00 60.97           N  
+ATOM    110  CA  GLN A  16       7.090   5.953  -1.668  1.00 60.97           C  
+ATOM    111  C   GLN A  16       8.080   5.067  -0.916  1.00 60.97           C  
+ATOM    112  CB  GLN A  16       6.416   6.907  -0.669  1.00 60.97           C  
+ATOM    113  O   GLN A  16       9.283   5.391  -0.988  1.00 60.97           O  
+ATOM    114  CG  GLN A  16       5.662   8.048  -1.353  1.00 60.97           C  
+ATOM    115  CD  GLN A  16       5.321   9.172  -0.377  1.00 60.97           C  
+ATOM    116  NE2 GLN A  16       5.642  10.407  -0.708  1.00 60.97           N  
+ATOM    117  OE1 GLN A  16       4.760   9.002   0.692  1.00 60.97           O  
+ATOM    118  OXT GLN A  16       7.603   4.104  -0.284  1.00 60.97           O  
+TER     119      GLN A  16                                                      
+ENDMDL                                                                          
+END                                                                             

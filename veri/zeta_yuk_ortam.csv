@@ -1,0 +1,91 @@
+﻿seq_label,src,value,num,ph,q,ortam,sz_buffer_type,sz_buffer_mM,sz_added_salt_mM,sz_protein_conc_pct_wv,origin,entity_type
+lactoferrin,10.1021/acsabm.5c01534,+20,20.0,7.0,2.2953643917925834,okunmadi,,,,,text_table,single_protein
+lactoferrin,10.1021/acsabm.5c01534,+9.7,9.7,7.0,2.2953643917925834,okunmadi,,,,,text_table,single_protein
+beta-lactoglobulin,10.3390/molecules24112151,-8.63 ± 0.50,-8.63,7.0,-4.782558134347469,okunmadi,,,,,text_table,single_protein
+pea vicilin,10.1016/j.foodhyd.2023.109429,-33.7,-33.7,7.0,-1.6070863984016932,okunmadi,,,,,text_table,protein_family_fraction
+pea legumin,10.1016/j.foodhyd.2023.109429,-36.1,-36.1,7.0,-3.669902722857611,okunmadi,,,,,text_table,protein_family_fraction
+pea vicilin,10.1016/j.foodhyd.2023.109429,-6.94,-6.94,7.0,-1.6070863984016932,okunmadi,,,,,text_table,protein_family_fraction
+pea legumin,10.1016/j.foodhyd.2023.109429,-10.2,-10.2,7.0,-3.669902722857611,okunmadi,,,,,text_table,protein_family_fraction
+napin,10.1016/j.jcis.2020.09.039,-10.7,-10.7,7.0,6.8943345788596675,okunmadi,,,,,text_table,protein_family_fraction
+beta-casein,10.1016/j.foodhyd.2025.111797,-23.55,-23.55,7.0,-3.2478856370411693,okunmadi,,,,,text_table,single_protein
+beta-casein,10.1016/j.lwt.2020.110842,-20.9,-20.9,5.0,-0.3440106912571107,okunmadi,,,,,text_table,single_protein
+beta-casein,10.1016/j.lwt.2020.110842,-30.0,-30.0,7.0,-3.2478856370411693,okunmadi,,,,,text_table,single_protein
+beta-casein,10.1016/j.lwt.2020.110842,-32.9,-32.9,9.0,-4.362246724064791,okunmadi,,,,,text_table,single_protein
+beta-lactoglobulin,10.1016/j.foodhyd.2020.106132,-18.6,-18.6,7.0,-4.782558134347469,okunmadi,,,,,text_table,single_protein
+beta-lactoglobulin,10.1016/j.foodhyd.2020.106132,-18.7,-18.7,7.0,-4.782558134347469,okunmadi,,,,,text_table,single_protein
+pea legumin,10.1021/acs.jafc.3c01589,15.0,15.0,7.0,-3.669902722857611,okunmadi,,,,,text_table,protein_family_fraction
+pea vicilin,10.1021/acs.jafc.3c01589,14.0,14.0,7.0,-1.6070863984016932,okunmadi,,,,,text_table,protein_family_fraction
+beta-lactoglobulin,10.3390/ijms21249711,26.4,26.4,3.0,11.30674019530446,okunmadi,,,,,text_table,single_protein
+cruciferin,10.1016/j.jcis.2024.02.030,-8.7,-8.7,7.0,0.28697828660725516,tampon/tuz,sodium phosphate (NaH2PO4/Na2HPO4),20,,0.1,text_table,protein_family_fraction
+napin,10.1016/j.jcis.2024.02.030,-5.7,-5.7,7.0,6.8943345788596675,tampon/tuz,sodium phosphate (NaH2PO4/Na2HPO4),20,,0.1,text_table,protein_family_fraction
+beta-casein,10.1111/1471-0307.70105,-9.59,-9.59,6.7,-2.8802688670630006,tampon/tuz,sodium phosphate,10,,1,text_table,single_protein
+beta-casein,10.1111/1471-0307.70105,-9.06,-9.06,6.7,-2.8802688670630006,tampon/tuz,sodium phosphate,10,,1,text_table,single_protein
+flax conlinin,10.1016/j.jcis.2026.140820,-11 (approx.),-11.0,7.0,0.5892478758416808,su,,,,0.1,text_table,protein_family_fraction
+pea legumin,10.1016/j.foodhyd.2021.107165,28.95,28.95,3.0,16.216706771856895,okunmadi,,,,,figure,protein_family_fraction
+pea legumin,10.1016/j.foodhyd.2021.107165,13.72,13.72,4.0,8.375357110908327,okunmadi,,,,,figure,protein_family_fraction
+pea legumin,10.1016/j.foodhyd.2021.107165,3.08,3.08,5.0,-0.021873660619582652,okunmadi,,,,,figure,protein_family_fraction
+pea legumin,10.1016/j.foodhyd.2021.107165,-10.44,-10.44,6.0,-2.25747564922908,okunmadi,,,,,figure,protein_family_fraction
+pea legumin,10.1016/j.foodhyd.2021.107165,-25.99,-25.99,8.0,-4.494044177800084,okunmadi,,,,,figure,protein_family_fraction
+pea legumin,10.1016/j.foodhyd.2021.107165,-29.77,-29.77,9.0,-5.459600834315671,okunmadi,,,,,figure,protein_family_fraction
+pea legumin,10.1016/j.foodhyd.2021.107165,-31.37,-31.37,10.0,-7.605049644028164,okunmadi,,,,,figure,protein_family_fraction
+pea vicilin,10.1016/j.foodhyd.2021.107165,20.75,20.75,3.0,12.891614964940473,okunmadi,,,,,figure,protein_family_fraction
+pea vicilin,10.1016/j.foodhyd.2021.107165,12.05,12.05,4.0,6.482237234462157,okunmadi,,,,,figure,protein_family_fraction
+pea vicilin,10.1016/j.foodhyd.2021.107165,-5.3,-5.3,5.0,-0.07210445710841265,okunmadi,,,,,figure,protein_family_fraction
+pea vicilin,10.1016/j.foodhyd.2021.107165,-11.7,-11.7,6.0,-1.444292229446324,okunmadi,,,,,figure,protein_family_fraction
+pea vicilin,10.1016/j.foodhyd.2021.107165,-20.32,-20.32,7.0,-1.6070863984016932,okunmadi,,,,,figure,protein_family_fraction
+pea vicilin,10.1016/j.foodhyd.2021.107165,-22.45,-22.45,8.0,-1.717837426994811,okunmadi,,,,,figure,protein_family_fraction
+pea vicilin,10.1016/j.foodhyd.2021.107165,-22.29,-22.29,9.0,-2.335299345756631,okunmadi,,,,,figure,protein_family_fraction
+pea vicilin,10.1016/j.foodhyd.2021.107165,-23.24,-23.24,10.0,-4.638837506847068,okunmadi,,,,,figure,protein_family_fraction
+chickpea legumin,10.1016/j.foodhyd.2021.107165,29.92,29.92,3.0,14.860556602977127,okunmadi,,,,,figure,protein_family_fraction
+chickpea legumin,10.1016/j.foodhyd.2021.107165,18.1,18.1,4.0,7.594915406776997,okunmadi,,,,,figure,protein_family_fraction
+chickpea legumin,10.1016/j.foodhyd.2021.107165,6.04,6.04,5.0,-0.046773104587539194,okunmadi,,,,,figure,protein_family_fraction
+chickpea legumin,10.1016/j.foodhyd.2021.107165,-12.97,-12.97,6.0,-2.280279781652976,okunmadi,,,,,figure,protein_family_fraction
+chickpea legumin,10.1016/j.foodhyd.2021.107165,-21.41,-21.41,7.0,-4.117525309661869,okunmadi,,,,,figure,protein_family_fraction
+chickpea legumin,10.1016/j.foodhyd.2021.107165,-28.77,-28.77,8.0,-5.131974797472822,okunmadi,,,,,figure,protein_family_fraction
+chickpea legumin,10.1016/j.foodhyd.2021.107165,-32.35,-32.35,9.0,-6.090262404399926,okunmadi,,,,,figure,protein_family_fraction
+chickpea legumin,10.1016/j.foodhyd.2021.107165,-33.54,-33.54,10.0,-7.886401501976721,okunmadi,,,,,figure,protein_family_fraction
+ovotransferrin,pii s0268005x19305090,24.4,24.4,3.5,11.543558145070728,su,,,,,figure,single_protein
+ovotransferrin,pii s0268005x19305090,14.2,14.2,5.0,2.631051759831164,su,,,,,figure,single_protein
+ovotransferrin,pii s0268005x19305090,-7.1,-7.1,7.0,-0.07301098993686464,su,,,,,figure,single_protein
+ovotransferrin,pii s0268005x19305090,-13.2,-13.2,8.0,-1.761257456280878,su,,,,,figure,single_protein
+ovotransferrin,pii s0268005x19305090,-27.5,-27.5,9.0,-4.495181107243991,su,,,,,figure,single_protein
+ovotransferrin,pii s0268005x19305090,-30.6,-30.6,10.0,-8.149953425298484,su,,,,,figure,single_protein
+ovotransferrin,pii s0268005x19305090,-31.7,-31.7,11.0,-14.220918974037037,su,,,,,figure,single_protein
+ovotransferrin,pii s0268005x19305090,-31.8,-31.8,12.0,-17.4148331168724,su,,,,,figure,single_protein
+lysozyme,pii s0268005x19305090,8.5,8.5,7.0,6.087167206913913,su,,,,,figure,single_protein
+lysozyme,pii s0268005x19305090,7.5,7.5,8.0,4.051697299498142,su,,,,,figure,single_protein
+lysozyme,pii s0268005x19305090,6.5,6.5,9.0,0.3293598733349593,su,,,,,figure,single_protein
+lysozyme,pii s0268005x19305090,5.8,5.8,10.0,-2.7639300731151306,su,,,,,figure,single_protein
+lysozyme,pii s0268005x19305090,-13.2,-13.2,11.0,-6.680869801824052,su,,,,,figure,single_protein
+pea albumin,10.1016/j.foodres.2024.114380,19.9,19.9,3.0,6.863562466822251,su,,,,1 (10 mg protein/mL before ~10x dilution),figure,protein_family_fraction
+pea albumin,10.1016/j.foodres.2024.114380,9.0,9.0,4.0,4.577856818665247,su,,,,1 (10 mg protein/mL before ~10x dilution),figure,protein_family_fraction
+pea albumin,10.1016/j.foodres.2024.114380,2.8,2.8,4.5,3.5986189889826172,su,,,,1 (10 mg protein/mL before ~10x dilution),figure,protein_family_fraction
+pea albumin,10.1016/j.foodres.2024.114380,-0.2,-0.2,5.0,3.0386589247388707,su,,,,1 (10 mg protein/mL before ~10x dilution),figure,protein_family_fraction
+pea albumin,10.1016/j.foodres.2024.114380,-4.6,-4.6,6.0,2.6567962821288953,su,,,,1 (10 mg protein/mL before ~10x dilution),figure,protein_family_fraction
+pea albumin,10.1016/j.foodres.2024.114380,-8.6,-8.6,7.0,1.9036562987070322,su,,,,1 (10 mg protein/mL before ~10x dilution),figure,protein_family_fraction
+pea albumin,10.1016/j.foodres.2024.114380,-10.1,-10.1,7.5,0.39573657417942093,su,,,,1 (10 mg protein/mL before ~10x dilution),figure,protein_family_fraction
+pea albumin,10.1016/j.foodres.2024.114380,-12.0,-12.0,8.0,-2.978084108513933,su,,,,1 (10 mg protein/mL before ~10x dilution),figure,protein_family_fraction
+faba legumin,10.3390/foods12030521,25.49,25.49,2.0,14.42108837410865,belirsiz,,,,0.1,figure,protein_family_fraction
+faba legumin,10.3390/foods12030521,-15.06,-15.06,5.0,-0.5503614389937508,belirsiz,,,,0.1,figure,protein_family_fraction
+faba vicilin,10.3390/foods12030521,21.86,21.86,2.0,15.21492630280401,belirsiz,,,,0.1,figure,protein_family_fraction
+faba vicilin,10.3390/foods12030521,-24.4,-24.4,5.0,1.66121083419628,belirsiz,,,,0.1,figure,protein_family_fraction
+faba vicilin,10.3390/foods12030521,-18.8,-18.8,7.0,-1.329181659964885,belirsiz,,,,0.1,figure,protein_family_fraction
+pea legumin,10.1016/j.foodchem.2025.146782,26.2,26.2,3.0,16.216706771856895,tampon/tuz,sodium phosphate,10,,1.0,figure,protein_family_fraction
+pea legumin,10.1016/j.foodchem.2025.146782,20.2,20.2,4.0,8.375357110908327,tampon/tuz,sodium phosphate,10,,1.0,figure,protein_family_fraction
+pea legumin,10.1016/j.foodchem.2025.146782,1.02,1.02,5.0,-0.021873660619582652,tampon/tuz,sodium phosphate,10,,1.0,figure,protein_family_fraction
+pea legumin,10.1016/j.foodchem.2025.146782,-23.72,-23.72,8.0,-4.494044177800084,tampon/tuz,sodium phosphate,10,,1.0,figure,protein_family_fraction
+pea legumin,10.1016/j.foodchem.2025.146782,-24.74,-24.74,9.0,-5.459600834315671,tampon/tuz,sodium phosphate,10,,1.0,figure,protein_family_fraction
+pea vicilin,10.1016/j.foodchem.2025.146782,21.76,21.76,3.0,12.891614964940473,tampon/tuz,sodium phosphate,10,,1.0,figure,protein_family_fraction
+beta-casein,10.1016/j.foodhyd.2025.111797,4.33,4.33,3.79,5.837439960481479,okunmadi,,,,,figure,single_protein
+beta-casein,10.1016/j.foodhyd.2025.111797,-14.47,-14.47,4.99,-0.31820927300309665,okunmadi,,,,,figure,single_protein
+beta-casein,10.1016/j.foodhyd.2025.111797,-17.02,-17.02,5.5,-1.255803174663074,okunmadi,,,,,figure,single_protein
+beta-casein,10.1016/j.foodhyd.2025.111797,-19.67,-19.67,6.01,-1.8951402510839883,okunmadi,,,,,figure,single_protein
+beta-casein,10.1016/j.foodhyd.2025.111797,-23.61,-23.61,6.9,-3.136450189739829,okunmadi,,,,,figure,single_protein
+beta-casein,10.1016/j.foodhyd.2025.111797,-23.49,-23.49,8.08,-3.854835356022029,okunmadi,,,,,figure,single_protein
+beta-casein,10.1016/j.foodhyd.2025.111797,-22.8,-22.8,10.59,-8.67247325639333,okunmadi,,,,,figure,single_protein
+beta-casein,10.1016/j.foodhyd.2025.111797,8.89,8.89,2.91,9.156005263837164,okunmadi,,,,,figure,single_protein
+beta-casein,10.1016/j.foodhyd.2025.111797,-11.11,-11.11,4.07,4.086988469984973,okunmadi,,,,,figure,single_protein
+beta-casein,10.1016/j.foodhyd.2025.111797,-10.9,-10.9,4.95,-0.2108912062888431,okunmadi,,,,,figure,single_protein
+beta-casein,10.1016/j.foodhyd.2025.111797,-15.39,-15.39,6.91,-3.1481322075362006,okunmadi,,,,,figure,single_protein
+beta-casein,10.1016/j.foodhyd.2025.111797,-14.8,-14.8,7.94,-3.808442993309936,okunmadi,,,,,figure,single_protein
+beta-casein,10.1016/j.foodhyd.2025.111797,-15.4,-15.4,9.96,-6.247174676261288,okunmadi,,,,,figure,single_protein

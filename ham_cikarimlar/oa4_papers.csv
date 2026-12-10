@@ -1,0 +1,59 @@
+paper_id,doi,first_author,year,title,proteins,status,figure_ref,read_mode,method_summary,notes
+PMC11215759,10.1039/d4an00333k,Lu,2024,Characterization of recombinant human lactoferrin expressed in Komagataella phaffii,lactoferrin (recombinant human),numeric_extracted,,raw,"DSC Td apo/holo, purity",Table 4
+PMC12628292,10.1021/acsabm.5c01534,Hazt,2025,Heat-Induced Structural Changes in Lactoferrin for Enhanced Mucoadhesion,bovine lactoferrin,numeric_extracted,,raw,zeta of native LF; heated samples excluded,Td only quoted from literature
+PMC10399645,10.1016/j.foodhyd.2023.109064,Lin,2023,Encapsulation and stabilization of lactoferrin in polyelectrolyte ternary complexes,lactoferrin,modified_only,,raw,complexes; thermal stability,not schema property
+PMC7404694,10.3390/foods9070874,Brodkorb,2020,"Milk Processing Affects Structure, Bioavailability and Immunogenicity of beta-lactoglobulin",beta-lactoglobulin,no_data,,raw,review,no measured values
+PMC5704146,10.3390/foods6110102,Deeth,2017,Optimum Thermal Processing for Extended Shelf-Life (ESL) Milk,milk,no_data,,raw,review,not purified protein
+PMC8997899,10.3390/foods11071023,Simon,2022,The Effect of Heat Treatment on Cow's Milk Protein Profiles,milk proteins,no_data,,raw,whole milk SDS-PAGE,not purified
+PMC10123674,10.1021/acs.jpcb.3c00882,Weber,2023,Protein Stability - Analysis of Heat and Cold Denaturation without and with Unfolding Models,"lysozyme, beta-lactoglobulin",no_data,,raw,re-analysis of literature DSC curves,"data taken from refs, acidic/urea buffers"
+PMC7958567,10.1002/fsn3.2103,Cao,2021,Complexation of beta-lactoglobulin with gum arabic: Effect of heat treatment,beta-lactoglobulin,modified_only,,raw,complexes,unheated BLG zeta not checked in depth
+PMC10340197,10.3390/foods12132528,Kuang,2023,Thermal Behavior of Pea and Egg White Protein Mixtures,raw egg white,no_data,,raw,DSC of whole egg white/pea mixtures,"Td of OVT/lysozyme in whole egg white only, not purified"
+PMC9890359,10.5851/kosfa.2022.e58,Jung,2022,Optimization of Gelatin Extracting Condition from Korean Native Black Goat Skin and Quality Comparison with Commercial Gelatin,gelatin goat/fish/bovine/porcine,numeric_extracted,,raw,"Table 4 side by side gel strength, EAI, ESI, foaming",first author guessed from PMC title; verify
+PMC9818662,10.3390/foods12010127,,2023,Preparation of Gelatin from Broiler Chicken Stomach Collagen,gelatin chicken stomach,numeric_extracted,,raw,gel strength Bloom 6.67%,first author unverified
+PMC8950627,,,2022,The Solubility and Structures of Porcine Myofibrillar Proteins (amino acids / ionic strength),myofibrillar protein,no_data,,raw,MFP not purified myosin,"myofibrillar protein, solubility under treatments; skipped"
+PMC13356650,,,2026,Relationship between structural properties and functionality of common carp myofibrillar protein: high-intensity ultrasound,myofibrillar,modified_only,,raw,ultrasound,
+PMC9440060,10.1016/j.ultsonch.2022.106140,,2022,Improved water solubility of myofibrillar protein (ultrasound),myofibrillar,modified_only,,raw,,
+PMC12111596,10.3390/foods14101790,,2025,Preliminary Exploration on the Regulatory Mechanism (myofibrillar solubility),myofibrillar,modified_only,,raw,,
+PMC11381472,10.1016/j.ultsonch.2024.107025,,2024,Effects of ultrasound pretreatment on ... (alpha-lactalbumin?),,modified_only,,raw,,
+PMC9563734,10.3390/foods11193078,,2022,Preparation of Oxidized Starch/beta-Lactoglobulin ...,beta-lactoglobulin,modified_only,,raw,,
+PMC6767039,10.3390/molecules24183254,,2019,Development and Characterization of Whey Protein ...,whey,modified_only,,raw,,
+PMC12666511,10.1016/j.crfs.2025.101250,,2025,Enhanced delivery potential for lipophilic ...,,modified_only,,raw,,
+PMC7765394,10.3390/molecules25245943,,2020,Changes in Intestinal Permeability Ex Vivo ... (BLG emulsions),beta-lactoglobulin,no_data,,raw,,
+PMC12719203,10.1016/j.fochx.2025.103330,,2025,Characterization of cold plasma-induced ...,,modified_only,,raw,,
+PMC13205722,10.3390/foods15101636,,2026,Fabrication and Characterization of High Internal ... emulsions,,modified_only,,raw,,
+PMC11719661,10.3390/foods14010098,,2025,Construction of Pickering Double Emulsions Based on ...,,modified_only,,raw,,
+PMC6423336,10.1007/s13197-019-03669-x,,2019,Duck egg albumen: physicochemical and functional properties,egg albumen,no_data,,raw,not purified,
+PMC10658388,10.1016/j.heliyon.2023.e22061,,2023,Formation of amyloid fibrils from ovalbumin,ovalbumin,no_data,,raw,fibrils,
+PMC9304531,10.1007/s13197-022-05357-9,,2022,Characterization of ACE inhibitory ... camel (hydrolysate),camel casein,no_data,,raw,hydrolysate,
+PMC10060377,10.1016/j.ultsonch.2023.106369,,2023,Physical treatment synergized with nanoparticles ... foam,,no_data,,raw,,
+PMC13177403,10.1021/acsmaterialsau.5c00227,,2026,Influence of Precursor Composition on ... foam,,no_data,,raw,,
+PMC11993488,10.1007/s00253-025-13482-6,,2025,Mycotoxin-free Aspergillus oryzae strain ...,recombinant,no_data,,raw,"expression host, no property",
+PMC11431557,10.3390/foods13182901,,2024,Properties of Skin Collagen from Southern Catfish Fed with Raw and Cooked Food,collagen fish,numeric_extracted,,raw,Td by CD,first author not captured
+PMC7821778,10.17113/ftb.58.04.20.6734,,2020,Characterization of Collagen from Sakhalin Taimen Skin as Useful Biomass,collagen fish,numeric_extracted,Fig. 7 solubility succinylated only,raw,Td by viscosity; solubility only for succinylated,bovine Achilles collagen comparison Td ~4 C higher (no number)
+PMC6356396,10.3390/md17010025,,2019,Electrodialysis Extraction of Pufferfish Skin (Takifugu flavidus): A Promising Source of Collagen,collagen fish,numeric_extracted,Fig. 4B relative solubility vs pH; Fig 4A vs NaCl,raw,Td; relative solubility 37.9% minimum,pH of minimum not given in text
+PMC9562877,10.3390/foods11192985,,2022,Valorization of Fish Processing By-Products: silver carp scale collagen,collagen fish scale,numeric_extracted,,raw,Td by viscosity,
+PMC5450537,10.3390/md15050131,,2017,Hydrolysates of Fish Skin Collagen: An Opportunity for Valorizing Fish Industry Byproducts,collagen hydrolysate,no_data,,raw,review of hydrolysates,
+PMC9269230,10.3390/polym14132532,,2022,Collagen Membrane Derived from Fish Scales for Application in Bone Tissue Engineering,collagen,no_data,,raw,"membrane, biomedical",
+PMC12752535,10.1016/j.fochx.2025.103372,,2025,Effect of temperature on bighead carp ...,fish protein,no_data,,raw,,
+PMC13756299,10.1016/j.crfs.2026.101618,,2026,Food-relevant functional properties of the four major bovine casein fractions: A review,caseins,no_data,,raw,"review, secondary data only",candidate for citation chase
+PMC8800049,10.1016/j.crfs.2022.01.012,,2022,Interfacial rheology of sodium caseinate/high acyl gellan gum complexes,sodium caseinate,no_data,,raw,not individual casein,
+PMC11403417,10.1016/j.fochx.2024.101784,,2024,Oil-water interfacial behaviour of different caseins and stability of emulsions,"micellar casein, caseinate",no_data,,raw,"interfacial tension reported as surface pressure for casein preparations, not purified fractions",
+PMC7179417,10.3390/molecules25051184,,2020,Combination of High Hydrostatic Pressure ... phosvitin/egg yolk emulsion,egg yolk,modified_only,,raw,HHP treated,
+PMC12966801,10.1002/fsn3.71576,,2026,Comparative Study of Microwave and Ultrasound ... phosvitin,phosvitin,modified_only,,raw,treated,
+PMC10706570,10.3390/foods12234313,,2023,Effect and Mechanism of Soluble Starch on BSA ...,bovine serum albumin,modified_only,,raw,complexes,
+PMC10255380,10.3390/polym15112465,,2023,Role of Bovine Serum Albumin Addition in ... ,BSA,no_data,,raw,additive in material,
+PMC9842538,10.1016/j.crfs.2023.100433,,2023,The role of glycosylation in amyloid ...,,no_data,,raw,,
+PMC9562441,10.1016/j.aninu.2022.07.009,,2022,Identifying the shortfalls of crude protein ...,,no_data,,raw,,
+PMC11372621,10.1016/j.bbrep.2024.101806,,2024,Eggshell membrane and its major components,,no_data,,raw,,
+PMC10304805,10.3390/polym15122618,,2023,Scaffold chemical model based on collagen,,no_data,,raw,,
+PMC6600512,10.3390/molecules24112151,,2019,"Interactions between beta-Lactoglobulin and 3,3'-Diindolylmethane in Model System",beta-lactoglobulin,numeric_extracted,,raw,"zeta of free BLG, Table 1",
+PMC2253409,10.1110/ps.04982905,,2005,Stability of HAMLET - A kinetically trapped alpha-lactalbumin oleic acid complex,alpha-lactalbumin,no_data,,raw,Tm differences apo/holo discussed qualitatively in text; values not captured,Tm midpoints probably in figures/tables; not extracted
+PMC7563771,10.3390/biom10091262,,2020,Effects of Protein Unfolding on Aggregation and Gelation in Lysozyme Solutions,lysozyme,no_data,,raw,"gelation phase diagram, no schema properties in text",
+PMC6170290,10.1007/s10068-018-0375-4,,2018,Fucoidan improves the structural integrity ...,,no_data,,raw,,
+PMC5018512,10.5851/kosfa.2016.36.4.516,,2016,Hydrolysis by Alcalase Improves Hypoallergenic ...,,modified_only,,raw,hydrolysate,
+PMC5327394,10.1038/srep43020,,2017,Proteomic analysis and cross species comparison of casein fractions,caseins,no_data,,raw,proteomics,
+PMC5534520,,,2017,"Anticancer activity of cow, sheep, goat, mare, donkey and camel milk",milk,no_data,,raw,,
+PMC11280915,10.3390/polym16141995,,2024,Biocompatible Preparation of Beta-Lactoglobulin/Chondroitin Sulfate Carrier Nanoparticles,beta-lactoglobulin,modified_only,,raw,heated NPs,
+PMC9344013,10.3389/fnut.2022.965600,,2022,Formation mechanism of binary complex based on beta-lactoglobulin and propylene glycol alginate,beta-lactoglobulin,modified_only,,raw,BLG nanoparticles heated,
+PMC11910463,10.1007/s10616-025-00741-7,,2025,Functional changes in beta-lactoglobulin ...,beta-lactoglobulin,no_data,,raw,,
+PMC12840740,10.3390/gels12010064,,2026,Development of Human Serum Albumin-Based Hydrogels,albumin,modified_only,,raw,,

@@ -1,0 +1,12 @@
+paper_id,doi,figure,page,what_it_shows,x_axis,y_axis,series,conditions
+10.1016/j.foodhyd.2019.105226,10.1016/j.foodhyd.2019.105226,Fig. 5,13,electrophoretic mobility of vicilin vs pH (pI),pH 3.5-6.0,electrophoretic mobility,BGN vicilin,"0.5% w/v, 100 mM NaCl, room temp"
+10.1016/j.foodhyd.2019.105226,10.1016/j.foodhyd.2019.105226,Fig. 6,13,vicilin solubility vs NaCl,NaCl 0.05-0.5 M,"solubility, %",BGN vicilin,"pH 7, 11% w/v, 3350 g 30 min"
+10.1016/j.foodhyd.2019.105226,10.1016/j.foodhyd.2019.105226,Fig. 7,14,DSC thermograms of vicilin,"temperature, C",heat flow,no salt; 200 mM NaCl,"11% w/v, 10 C/min"
+10.1016/j.foodhyd.2019.105226,10.1016/j.foodhyd.2019.105226,Fig. 8,15,G' of vicilin gels during heating-hold-cooling (inset: inversion test),time/temperature,"G', G'', tan delta",5.5-12.8% and 3.7% protein,"pH 7, 200 mM NaCl, 1% strain 1 Hz"
+10.1016/j.foodhyd.2019.105226,10.1016/j.foodhyd.2019.105226,Fig. 11,16,G' and critical strain vs vicilin concentration (fractal scaling),"protein conc, %","G' (20C), gamma0",extraction batches,"pH 7, 200 mM NaCl"
+10.1016/j.foodhyd.2021.107190,10.1016/j.foodhyd.2021.107190,Fig. 4B,7,relative protein surface hydrophobicity,sample,relative surface hydrophobicity (ANSA slope),"EP-BGC, MP-BGC, VIC-RF, LEG-RF, ALB-RF","0.005-0.04% protein, 20 mM Na phosphate pH 7"
+10.1016/j.foodhyd.2021.107190,10.1016/j.foodhyd.2021.107190,Fig. 5A,7,air-water surface pressure isotherm,time,"surface pressure, mN/m","EP-BGC, MP-BGC, VIC-RF, LEG-RF, ALB-RF","0.1% protein, 20C"
+10.1016/j.foodhyd.2021.107190,10.1016/j.foodhyd.2021.107190,Fig. 5B,7,surface dilatational elastic modulus vs amplitude,deformation amplitude 3-30%,"Ed', mN/m",same five samples,"0.1%, 0.02 Hz"
+10.1016/j.foodhyd.2021.107190,10.1016/j.foodhyd.2021.107190,Fig. 7A,10,foam overrun,sample,overrun %,"five samples, 0.1 and 1%",(text values recorded for most)
+10.1016/j.foodhyd.2021.107190,10.1016/j.foodhyd.2021.107190,Fig. 7B,10,foam half-life,sample,"half-life, min","five samples, 0.1 and 1%",(text values recorded for some)
+10.1016/j.foodhyd.2021.107190,10.1016/j.foodhyd.2021.107190,Fig. 8,11,"d3,2 vs protein conc (with/without SDS)",protein 0.2-2%,"d3,2, um","EP-BGC, MP-BGC","10% oil, stripped rapeseed oil"

@@ -1,0 +1,16 @@
+protein,n_meas,n_src,meas_med,meas_min,meas_max,calc_precursor,calc_mature,err_mature
+amaranth 11S,1,1,4.5,4.5,4.5,7.06,6.79,2.29
+beta-casein,2,2,4.65,4.5,4.8,5.05,4.34,-0.31
+beta-casein goat,1,1,4.0,4.0,4.0,5.05,4.34,0.34
+beta-lactoglobulin,4,2,5.1,4.7,5.4,4.65,4.55,-0.55
+chickpea legumin,2,1,5.16,5.0,5.33,6.62,6.51,1.35
+faba legumin,1,1,5.0,5.0,5.0,5.32,5.32,0.32
+flax conlinin,1,1,4.25,4.25,4.25,7.48,7.48,3.23
+lysozyme,1,1,10.4,10.4,10.4,9.14,9.11,-1.29
+ovotransferrin,2,2,5.76,5.31,6.2,7.05,6.94,1.18
+pea albumin,1,1,5.0,5.0,5.0,7.0,4.71,-0.29
+pea legumin,3,3,5.26,4.95,7.0,5.88,5.76,0.5
+pea vicilin,5,4,4.9,4.6,5.0,5.1,5.05,0.15
+phaseolin,1,1,4.8,4.8,4.8,5.08,4.92,0.12
+soy glycinin,1,1,5.25,5.25,5.25,5.75,5.23,-0.02
+sunflower 11S,2,1,5.1,4.75,5.45,8.02,7.83,2.73

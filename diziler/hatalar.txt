@@ -1,0 +1,16 @@
+AlphaFold modeli alinamadi: A0ABI0NXB9 (beta-lactoglobulin): HTTP Error 404: Not Found
+AlphaFold modeli alinamadi: A0ABI0NQA2 (alphas1-casein): HTTP Error 404: Not Found
+AlphaFold modeli alinamadi: A0ABI0NRQ1 (alphas1-casein): HTTP Error 404: Not Found
+AlphaFold modeli alinamadi: A0ABI0NXU7 (alphas1-casein): HTTP Error 404: Not Found
+AlphaFold modeli alinamadi: A0ABI0NYD1 (alphas1-casein): HTTP Error 404: Not Found
+AlphaFold modeli alinamadi: A0ABI0P3W2 (alphas1-casein): HTTP Error 404: Not Found
+AlphaFold modeli alinamadi: A0ABI0NLQ8 (kappa-casein): HTTP Error 404: Not Found
+AlphaFold modeli alinamadi: A0ABI0NVY6 (serum albumin): HTTP Error 404: Not Found
+AlphaFold modeli alinamadi: A0ACM7D354 (chickpea legumin): HTTP Error 404: Not Found
+AlphaFold modeli alinamadi: A0ACM7D383 (chickpea legumin): HTTP Error 404: Not Found
+AlphaFold modeli alinamadi: Q7M1N2 (lupin conglutin (white)): HTTP Error 404: Not Found
+UniProt'ta kayit yok: hemp edestin ((protein_name:"edestin") AND (organism_name:"Cannabis sativa"))
+AlphaFold modeli alinamadi: A0ABQ8DWX3 (cruciferin): HTTP Error 404: Not Found
+AlphaFold modeli alinamadi: Q7DMQ7 (napin): HTTP Error 404: Not Found
+AlphaFold modeli alinamadi: A0A8M1P791 (sesame 11S): HTTP Error 404: Not Found
+UniProt'ta kayit yok: quinoa 11S ((protein_name:"11S globulin") AND (organism_name:"Chenopodium quinoa"))

@@ -1,0 +1,8 @@
+paper_id,doi,figure,page,what_it_shows,x_axis,y_axis,series,conditions
+10.3390/ijms11124973,10.3390/ijms11124973,Fig. 3,11,solubility of pea protein isolates vs pH,"pH 3.0,5.0,7.0,8.0","solubility, g/kg total protein","L1, L2, L3, Maja, Calvedon, Miracle of America isolates; commercial isolate","0.1% protein in water, 1 h, 17000 g 15 min, Bradford; mean of 3"
+10.3390/ijms11124973,10.3390/ijms11124973,Fig. 4,12,EAI of pea protein isolates vs pH,"pH 3.0,5.0,7.0,8.0","EAI, m2/g",six genotype isolates; commercial isolate,"0.1% protein, sunflower oil 25% v/v, 1 min homogenization"
+10.3390/ijms11124973,10.3390/ijms11124973,Fig. 5,13,ESI of pea protein isolates vs pH,"pH 3.0,5.0,7.0,8.0","ESI, min",six genotype isolates; commercial isolate,"0.1% protein, sunflower oil 25% v/v"
+10.3390/ijms11124973,10.3390/ijms11124973,Fig. 6,14,foaming capacity vs pH,"pH 3.0,5.0,7.0,8.0","FC, %",six genotype isolates; commercial isolate,"0.1% protein, air bubbling 15 s"
+10.3390/ijms11124973,10.3390/ijms11124973,Fig. 7,14,foam stability (3 min) vs pH,"pH 3.0,5.0,7.0,8.0","FS, %",six genotype isolates; commercial isolate,"0.1% protein, volume after 3 min"
+10.1111/j.1742-4658.2005.05099.x,10.1111/j.1742-4658.2005.05099.x,Fig. 2A,4,Tm of variants vs secreted yield per OD600 (values duplicated in Table 1/2),Tm (C),secreted yield relative to WT,WT and variants,P. pastoris small-scale expression
+10.1111/j.1742-4658.2005.05099.x,10.1111/j.1742-4658.2005.05099.x,Fig. 4,5,thermal denaturation of F57I and W64R by ANS fluorescence (Tm in text/Table 1),"temperature, C",% ANS fluorescence at 475 nm,"F57I, W64R, WT","pH 6.0, 50 mM K phosphate, 0.5 M NaCl, 360 uM ANS"

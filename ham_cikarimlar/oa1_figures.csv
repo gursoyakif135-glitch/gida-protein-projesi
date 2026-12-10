@@ -1,0 +1,11 @@
+paper_id,doi,figure,page,what_it_shows,x_axis,y_axis,series,conditions
+PMC12661424,10.1016/j.crfs.2025.101242,Fig. 6,,solubility of 6 blue lupin isolates and commercial isolate vs pH,pH 2-9,solubility %,"LPI-1,2,4,7,9,11; C-LPI","5 mg protein/mL, BCA, 5000 g 15 min, overnight 4 C"
+PMC12661424,10.1016/j.crfs.2025.101242,Fig. 4,,DSC thermograms of lupin isolates and flours,temperature C,heat flow W/g,"LPI, FL, C-LPI","25-110 C, 5 C/min"
+PMC9180897,10.3390/foods11111646,Fig. 4a,,solubility of lupin isolates vs pH,pH 2-10,solubility %,"LPI-pH7/IP, pH7/UF, pH2/IP, pH2/UF","5 g/L, Kjeldahl, 15000 g 30 min"
+PMC12843633,10.3390/molecules31020381,Fig. 5a,,pea albumin solubility vs pH,"pH 3,5,7,9",solubility %,single series,"1% albumin, BCA"
+PMC12843633,10.3390/molecules31020381,"Fig. 6a,c",,pea albumin FC/FS and EAI/ESI vs pH,"pH 3,5,7,9","FC, FS, EAI, ESI",single series,10000 rpm 2 min; 25% oil
+PMC9265867,10.3390/foods11131820,Fig. 1b,,"solubility and surface hydrophobicity of flax isolate, globulin, albumin",sample,"solubility %, H0","FPI, FG, FA",0.1% in 50 mM PBS pH 6.8
+PMC9265867,10.3390/foods11131820,"Fig. 2b,d",,foaming capacity and stability of flax fractions,sample,"foam volume, % remaining","FPI, FG, FA","1% w/v, 10000 rpm 2 min, 30 min"
+PMC9265867,10.3390/foods11131820,Fig. 4c,,EAI and ESI of flax fractions,sample,"EAI m2/g, ESI %","FPI, FG, FA","1% w/v, 0.25 oil fraction"
+PMC9367811,10.3390/foods11152308,Fig. 3A-C,,"EAI, ESI, FC/FS of untreated conalbumin vs oxidised",treatment,"EAI, ESI, FC, FS","native CA vs AAPH-CA, acrolein-CA",2 mg/mL
+PMC9741183,10.3390/foods11233784,Fig. 2A,,oil-water interfacial tension of pea albumin vs time,time s,interfacial tension mN/m,pH 3-7,"pendant drop, sunflower oil"

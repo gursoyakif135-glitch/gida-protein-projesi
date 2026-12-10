@@ -1,0 +1,22 @@
+paper_id,doi,first_author,year,title,proteins,status,figure_ref,read_mode,method_summary,notes
+PMC6021715,10.1002/fsn3.646,Ma,2018,Ultrasound-induced changes in structural and physicochemical properties of beta-lactoglobulin,BLG,numeric_extracted,,raw,"solubility pH7 1%; zeta, H0 vs ultrasound",untreated zeta/H0 only in tables not read
+PMC8774648,10.3390/foods11020165,Li,2022,Effects of Baicalein and Chrysin on the Structure and Functional Properties of BLG,BLG,numeric_extracted,,raw,PSH by ANS; foaming ability,foaming control values not read
+PMC7766286,10.3390/ijms21249711,Golebiowski,2020,Isolation and Self-Association Studies of Beta-Lactoglobulin,BLG,numeric_extracted,,raw,zeta potential vs pH in 4 media,
+PMC8465387,10.3390/foods10092231,Haller,2021,Molecular Analytical Assessment of Thermally Precipitated alpha-Lactalbumin after Resolubilization,alpha-lactalbumin,numeric_extracted,,raw,DSC native reference,refolded samples not recorded; solubility of refolded is modified
+PMC9562651,10.3390/foods11192992,Agoua,2022,Impact of Electric Arcs and Pulsed Electric Fields on Functional Properties of BLG,"BLG (98%, Davisco)",figure_only,Fig. 2-5,raw,"foaming capacity/stability, emulsifying capacity/stability of native BLG",native values only in figures; text quotes treated samples only
+PMC5302320,10.3390/foods4020229,Saalfeld,2015,Combined Effect of HHP and Calcium Salts on BLG,BLG,figure_only,Fig. 2,raw,solubility of native BLG in CaCl2 0-4.2 M,
+PMC8234016,10.3390/foods10061426,Kurz,2021,Particulated BLG at air/water and oil/water interfaces,BLG particles,modified_only,,raw,,heat-induced particles; no native values read
+PMC7504125,10.3390/foods,Wang,2020,BLG and Gum Arabic complexes,BLG,no_data,,raw,,pI 5.1-5.2 only cited from literature
+PMC5035327,10.1007/s12033-016-9960-z,Loch,2016,Engineered BLG produced in E. coli,recombinant BLG,no_data,,raw,,purification/biophysics; no functional values found
+PMC9029924,10.3390/gels8040228,Hundschell,2022,Influence of levan on thermally induced gel formation of BLG,BLG,no_data,,raw,,searched for Td/min gel conc/zeta; none found (not read in full)
+PMC10574873,10.3390/polym15193970,Noskov,2023,Dynamic surface properties of alpha-lactalbumin fibril dispersions,alpha-la fibrils,no_data,,raw,,"fibrils, modified"
+PMC9857781,10.3390/foods,Plant vs dairy,2023,Plant protein versus dairy proteins: pH dependency,dairy proteins,figure_only,Fig. 7,raw,solubility vs pH,already in pilot; solubility only in figure
+PMC7730217,10.3390/molecules25235774,Li,2020,Simultaneous ultrasound and heat enhance functional properties of glycosylated lactoferrin,lactoferrin,modified_only,,raw,,conjugates; native LF numbers not found in text
+PMC6321047,10.3390/molecules23123291,Liu,2018,Lactoferrin-hyaluronic acid conjugates,lactoferrin,modified_only,,raw,,
+PMC11719685,10.3390/foods14010082,Tao,2025,Lactoferrin-EPA during emulsification,lactoferrin (95%),no_data,,raw,,"LTF-EPA emulsions, no native control"
+PMC12965356,10.5851/kosfa.2024.e135,Luo,2025,Coacervates of lactoferrin with resistant dextrin,lactoferrin,figure_only,Fig. 5B,raw,,EAI/ESI of LF only in figure
+10.1016/j.foodhyd.2020.106132,10.1016/j.foodhyd.2020.106132,Keppler,2020,Physicochemical and emulsifying properties of engineered BLG variants,BLG / lactoferrin,no_fulltext,,,,publisher page refused fetch; not in PMC
+10.1016/j.foodres.2022.112131,10.1016/j.foodres.2022.112131,Aro,2022,Production of bovine BLG and ovalbumin by Trichoderma reesei,BLG / lactoferrin,no_fulltext,,,,publisher page refused fetch; not in PMC
+10.1016/j.foodhyd.2025.111192,10.1016/j.foodhyd.2025.111192,Pan,2025,Heat-set gelation of milk- and fermentation-derived BLG variants,BLG / lactoferrin,no_fulltext,,,,publisher page refused fetch; not in PMC
+10.1016/j.foodhyd.2026.113719,10.1016/j.foodhyd.2026.113719,ten Voorde,2026,Heat-set gelation of bovine and recombinant BLG variants A and B,BLG / lactoferrin,no_fulltext,,,,publisher page refused fetch; not in PMC
+10.1016/j.ultsonch.2022.106110,10.1016/j.ultsonch.2022.106110,Zhang,2022,Ultrasound-assisted lactoferrin-EGCG conjugates,BLG / lactoferrin,no_fulltext,,,,publisher page refused fetch; not in PMC

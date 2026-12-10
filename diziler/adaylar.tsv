@@ -1,0 +1,240 @@
+etiket	accession	reviewed	protein_adi	organizma	uzunluk	gen	alphafold_dosyasi
+beta-lactoglobulin	P02754	evet	Beta-lactoglobulin	Bos taurus	178	LGB	AF-P02754-F1-model_v6.pdb
+beta-lactoglobulin	A0A3Q1M701	hayir	Beta-lactoglobulin	Bos taurus	236	PAEP	AF-A0A3Q1M701-F1-model_v6.pdb
+beta-lactoglobulin	A0ABI0NXB9	hayir	Beta-lactoglobulin	Bos taurus	252	PAEP	
+beta-lactoglobulin	A0AAF6Z0B1	hayir	Beta-lactoglobulin	Bos taurus	314	PAEP	AF-A0AAF6Z0B1-F1-model_v6.pdb
+beta-lactoglobulin	B5B0D4	hayir	Beta-lactoglobulin	Bos taurus	178		AF-B5B0D4-F1-model_v6.pdb
+beta-lactoglobulin	A0A4W2DRY6	hayir	Beta-lactoglobulin	Bos indicus x Bos taurus	236	LOC113901792	AF-A0A4W2DRY6-F1-model_v6.pdb
+beta-lactoglobulin	A0A4W2BVI6	hayir	Beta-lactoglobulin	Bos indicus x Bos taurus	178	LOC113901792	AF-A0A4W2BVI6-F1-model_v6.pdb
+beta-lactoglobulin	Q6LCS7	hayir	Beta lactoglobulin A	Bos taurus	16		AF-Q6LCS7-F1-model_v6.pdb
+alpha-lactalbumin	P00711	evet	Alpha-lactalbumin	Bos taurus	142	LALBA	AF-P00711-F1-model_v6.pdb
+alpha-lactalbumin	G9G9X6	hayir	Alpha-lactalbumin	Bos taurus	142	LALBA	AF-G9G9X6-F1-model_v6.pdb
+alpha-lactalbumin	B6V3I5	hayir	Alpha-lactalbumin	Bos taurus	142		AF-B6V3I5-F1-model_v6.pdb
+alpha-lactalbumin	Q28049	hayir	Alpha-lactalbumin	Bos taurus	123	alfaLA	AF-Q28049-F1-model_v6.pdb
+alpha-lactalbumin	A0A4W2EMQ2	hayir	Alpha-lactalbumin	Bos indicus x Bos taurus	184	LALBA	AF-A0A4W2EMQ2-F1-model_v6.pdb
+alpha-lactalbumin	A0A4W2EMQ5	hayir	Alpha-lactalbumin	Bos indicus x Bos taurus	171	LALBA	AF-A0A4W2EMQ5-F1-model_v6.pdb
+alpha-lactalbumin	A0A4W2CWH8	hayir	Alpha-lactalbumin	Bos indicus x Bos taurus	171	LALBA	AF-A0A4W2CWH8-F1-model_v6.pdb
+alpha-lactalbumin	A0A452DI34	hayir	Alpha-lactalbumin	Bos taurus	171	LALBA	AF-A0A452DI34-F1-model_v6.pdb
+alpha-lactalbumin camel	P00710	evet	Alpha-lactalbumin	Camelus dromedarius	123	LALBA	AF-P00710-F1-model_v6.pdb
+alpha-lactalbumin camel	A0A5N4DFK4	hayir	Alpha-lactalbumin	Camelus dromedarius	142		AF-A0A5N4DFK4-F1-model_v6.pdb
+alpha-lactalbumin camel	Q8WMP6	hayir	Alpha-lactalbumin	Camelus dromedarius	16	lalba	AF-Q8WMP6-F1-model_v6.pdb
+beta-casein	P02666	evet	Beta-casein	Bos taurus	224	CSN2	AF-P02666-F1-model_v6.pdb
+beta-casein	A0A452DHW7	hayir	Beta-casein	Bos taurus	259	CSN2	AF-A0A452DHW7-F1-model_v6.pdb
+beta-casein	T1T0C1	hayir	Beta-casein	Bos taurus	224	csn2	AF-T1T0C1-F1-model_v6.pdb
+beta-casein	A0A1Y0KDJ6	hayir	Beta-casein	Bos indicus x Bos taurus	224		AF-A0A1Y0KDJ6-F1-model_v6.pdb
+beta-casein	A0A4W2EW77	hayir	Beta-casein	Bos indicus x Bos taurus	259	CSN2	AF-A0A4W2EW77-F1-model_v6.pdb
+beta-casein	A0AAA9T9Y7	hayir	Beta-casein	Bos taurus	251	CSN2	AF-A0AAA9T9Y7-F1-model_v6.pdb
+beta-casein goat	P33048	evet	Beta-casein	Capra hircus	222	CSN2	AF-P33048-F1-model_v6.pdb
+beta-casein goat	A0A7S5YGU7	hayir	Beta-casein	Capra hircus	222	CSN2	AF-A0A7S5YGU7-F1-model_v6.pdb
+beta-casein goat	A0A7S6C9R8	hayir	Beta-casein	Capra hircus	222	CSN2	AF-A0A7S6C9R8-F1-model_v6.pdb
+beta-casein goat	A0A7S6C8Q8	hayir	Beta-casein	Capra hircus	222	CSN2	AF-A0A7S6C8Q8-F1-model_v6.pdb
+beta-casein goat	A0A7S6C9X0	hayir	Beta-casein	Capra hircus	222	CSN2	AF-A0A7S6C9X0-F1-model_v6.pdb
+beta-casein goat	A0A452FK23	hayir	Beta-casein	Capra hircus	228		AF-A0A452FK23-F1-model_v6.pdb
+beta-casein goat	A5JQD5	hayir	Beta-casein	Capra hircus	188		AF-A5JQD5-F1-model_v6.pdb
+beta-casein goat	Q5YD57	hayir	Beta-casein	Capra hircus	98	CSN2	AF-Q5YD57-F1-model_v6.pdb
+alphas1-casein	P02662	evet	Alpha-S1-casein	Bos taurus	214	CSN1S1	AF-P02662-F1-model_v6.pdb
+alphas1-casein	B5B3R8	hayir	Alpha-S1-casein	Bos taurus	214	CSN1S1	AF-B5B3R8-F1-model_v6.pdb
+alphas1-casein	A0ABI0NQA2	hayir	Alpha-S1-casein	Bos taurus	224	CSN1S1	
+alphas1-casein	A0A3Q1MJE5	hayir	Alpha-S1-casein	Bos taurus	205	CSN1S1	AF-A0A3Q1MJE5-F1-model_v6.pdb
+alphas1-casein	A0ABI0NRQ1	hayir	Alpha-S1-casein	Bos taurus	200	CSN1S1	
+alphas1-casein	A0ABI0NXU7	hayir	Alpha-S1-casein	Bos taurus	206	CSN1S1	
+alphas1-casein	A0ABI0NYD1	hayir	Alpha-S1-casein	Bos taurus	206	CSN1S1	
+alphas1-casein	A0ABI0P3W2	hayir	Alpha-S1-casein	Bos taurus	201	CSN1S1	
+kappa-casein	P02668	evet	Kappa-casein	Bos taurus	190	CSN3	AF-P02668-F1-model_v6.pdb
+kappa-casein	B2Z898	hayir	Kappa-casein	Bos taurus	53		AF-B2Z898-F1-model_v6.pdb
+kappa-casein	A0A140T8A9	hayir	Kappa-casein	Bos taurus	179	CSN3	AF-A0A140T8A9-F1-model_v6.pdb
+kappa-casein	A0A4W2EW68	hayir	Kappa-casein	Bos indicus x Bos taurus	179		AF-A0A4W2EW68-F1-model_v6.pdb
+kappa-casein	Q9N258	hayir	Kappa-casein	Bos indicus x Bos taurus	160	CSN3	AF-Q9N258-F1-model_v6.pdb
+kappa-casein	Q9N273	hayir	Kappa-casein	Bos indicus x Bos taurus	160	CSN3	AF-Q9N273-F1-model_v6.pdb
+kappa-casein	A0A4W2EWS5	hayir	Kappa-casein	Bos indicus x Bos taurus	190		AF-A0A4W2EWS5-F1-model_v6.pdb
+kappa-casein	A0ABI0NLQ8	hayir	Kappa-casein	Bos taurus	236	CSN3	
+serum albumin	P02769	evet	Albumin	Bos taurus	607	ALB	AF-P02769-F1-model_v6.pdb
+serum albumin	G3MYZ3	evet	Afamin	Bos taurus	604	AFM	AF-G3MYZ3-F1-model_v6.pdb
+serum albumin	Q32PF6	evet	D site-binding protein	Bos taurus	325	DBP	AF-Q32PF6-F1-model_v6.pdb
+serum albumin	A0A140T897	hayir	Albumin	Bos taurus	607	ALB	AF-A0A140T897-F1-model_v6.pdb
+serum albumin	B0JYQ0	hayir	Albumin	Bos taurus	607	ALB	AF-B0JYQ0-F1-model_v6.pdb
+serum albumin	A0A3Q1N6I8	hayir	Albumin domain-containing protein	Bos taurus	554	LOC100140503	AF-A0A3Q1N6I8-F1-model_v6.pdb
+serum albumin	A0ABI0NVY6	hayir	Albumin domain-containing protein	Bos taurus	525	LOC100140503	
+serum albumin	A0A4W2DDL5	hayir	Albumin	Bos indicus x Bos taurus	598	ALB	AF-A0A4W2DDL5-F1-model_v6.pdb
+lactoferrin	P24627	evet	Lactotransferrin	Bos taurus	708	LTF	AF-P24627-F1-model_v6.pdb
+lactoferrin	A0AAA9S1J3	hayir	Lactotransferrin	Bos taurus	726	LTF	AF-A0AAA9S1J3-F1-model_v6.pdb
+lactoferrin	A0A4W2BW88	hayir	Lactotransferrin	Bos indicus x Bos taurus	708	LTF	AF-A0A4W2BW88-F1-model_v6.pdb
+lactoferrin	A0AAA9SUD5	hayir	Lactotransferrin	Bos taurus	712	LTF	AF-A0AAA9SUD5-F1-model_v6.pdb
+lactoferrin	B3VTM3	hayir	Lactotransferrin	Bos taurus	708		AF-B3VTM3-F1-model_v6.pdb
+lactoferrin	B9VPZ5	hayir	Lactotransferrin	Bos taurus	708	LF	AF-B9VPZ5-F1-model_v6.pdb
+lactoferrin	A5HLY3	hayir	Lactotransferrin	Bos indicus x Bos taurus	708		AF-A5HLY3-F1-model_v6.pdb
+lactoferrin	J7K1V4	hayir	Lactotransferrin	Bos indicus x Bos taurus	708		AF-J7K1V4-F1-model_v6.pdb
+ovalbumin	P01012	evet	Ovalbumin	Gallus gallus	386	SERPINB14	AF-P01012-F1-model_v6.pdb
+ovalbumin	P01014	evet	Ovalbumin-related protein Y	Gallus gallus	388	SERPINB14B	AF-P01014-F1-model_v6.pdb
+ovalbumin	P01013	evet	Ovalbumin-related protein X	Gallus gallus	232	SERPINB14C	AF-P01013-F1-model_v6.pdb
+ovalbumin	R9TNA6	hayir	Ovalbumin-related protein X	Gallus gallus gallus	402	OVALX	AF-R9TNA6-F1-model_v6.pdb
+ovalbumin	A0A411G5W6	hayir	Ovalbumin	Gallus gallus	386		AF-A0A411G5W6-F1-model_v6.pdb
+ovalbumin	I0J178	hayir	Ovalbumin-related Y	Gallus gallus	388	oval-Y	AF-I0J178-F1-model_v6.pdb
+ovalbumin	I0J179	hayir	Ovalbumin-related Y	Gallus gallus	388	oval-Y	AF-I0J179-F1-model_v6.pdb
+ovalbumin	A0A8V0YAS0	hayir	Ovalbumin-related protein X (SERPINB14C)	Gallus gallus	447	OVALX	AF-A0A8V0YAS0-F1-model_v6.pdb
+ovotransferrin	P02789	evet	Ovotransferrin	Gallus gallus	705		AF-P02789-F1-model_v6.pdb
+ovotransferrin	A0A8V0ZZF1	hayir	Ovotransferrin	Gallus gallus	702	TF	AF-A0A8V0ZZF1-F1-model_v6.pdb
+ovotransferrin	A0A8V0YZW3	hayir	Ovotransferrin	Gallus gallus	703	MELTF	AF-A0A8V0YZW3-F1-model_v6.pdb
+ovotransferrin	A0A8V0YZW8	hayir	Ovotransferrin	Gallus gallus	744	MELTF	AF-A0A8V0YZW8-F1-model_v6.pdb
+ovotransferrin	A0A8V0YZX7	hayir	Ovotransferrin	Gallus gallus	738	MELTF	AF-A0A8V0YZX7-F1-model_v6.pdb
+ovotransferrin	A0A8V0ZFT0	hayir	Ovotransferrin	Gallus gallus	738	SXPH	AF-A0A8V0ZFT0-F1-model_v6.pdb
+ovotransferrin	A0A8V0Z797	hayir	Ovotransferrin	Gallus gallus	756	MELTF	AF-A0A8V0Z797-F1-model_v6.pdb
+ovotransferrin	A0A8V0ZFT5	hayir	Ovotransferrin	Gallus gallus	731	SXPH	AF-A0A8V0ZFT5-F1-model_v6.pdb
+lysozyme	P00698	evet	Lysozyme C	Gallus gallus	147	LYZ	AF-P00698-F1-model_v6.pdb
+ovomucoid	P01005	evet	Ovomucoid	Gallus gallus	210		AF-P01005-F1-model_v6.pdb
+ovomucoid	A0A8V0Y5Z7	hayir	Ovomucoid	Gallus gallus	99		AF-A0A8V0Y5Z7-F1-model_v6.pdb
+ovomucoid	A0A8V0YWT3	hayir	Ovomucoid	Gallus gallus	97	LOC101749628	AF-A0A8V0YWT3-F1-model_v6.pdb
+ovomucoid	A0A1L1S0V0	hayir	Ovomucoid	Gallus gallus	195	LOC101749502	AF-A0A1L1S0V0-F1-model_v6.pdb
+ovomucoid	A0A8V0YRS8	hayir	Ovomucoid	Gallus gallus	81	LOC101749628	AF-A0A8V0YRS8-F1-model_v6.pdb
+ovomucoid	B6V1G0	hayir	Ovomucoid	Gallus gallus	210		AF-B6V1G0-F1-model_v6.pdb
+ovomucoid	A0A8V0YWT8	hayir	Ovomucoid	Gallus gallus	73	LOC101749628	AF-A0A8V0YWT8-F1-model_v6.pdb
+ovomucoid	Q75PY2	hayir	Ovomucoid	Gallus gallus	19	OM	AF-Q75PY2-F1-model_v6.pdb
+pea legumin	P02857	evet	Legumin A	Pisum sativum	517	LEGA	AF-P02857-F1-model_v6.pdb
+pea legumin	P15838	evet	Legumin A2	Pisum sativum	520	LEGA2	AF-P15838-F1-model_v6.pdb
+pea legumin	P05693	evet	Legumin K	Pisum sativum	350	LEGK	AF-P05693-F1-model_v6.pdb
+pea legumin	P05692	evet	Legumin J	Pisum sativum	503	LEGJ	AF-P05692-F1-model_v6.pdb
+pea legumin	P14594	evet	Legumin B	Pisum sativum	338	LEGB	AF-P14594-F1-model_v6.pdb
+pea legumin	A0A9D5AY78	hayir	Legumin A2	Pisum sativum	520		AF-A0A9D5AY78-F1-model_v6.pdb
+pea legumin	O24294	hayir	Legumin (Minor small)	Pisum sativum	566	legS	AF-O24294-F1-model_v6.pdb
+pea legumin	Q41036	hayir	Pea (P.sativum) legumin subunit pair mRNA	Pisum sativum	216		AF-Q41036-F1-model_v6.pdb
+pea vicilin	P13918	evet	Vicilin	Pisum sativum	459		AF-P13918-F1-model_v6.pdb
+pea vicilin	P02856	evet	Vicilin, 14 kDa component	Pisum sativum	124		AF-P02856-F1-model_v6.pdb
+pea vicilin	D3VND7	hayir	Vicilin 47k	Pisum sativum	438	vc-2	AF-D3VND7-F1-model_v6.pdb
+pea vicilin	D3VND9	hayir	Vicilin 47k	Pisum sativum	437	vc-2	AF-D3VND9-F1-model_v6.pdb
+pea vicilin	D3VNE1	hayir	Vicilin 47k	Pisum sativum	438	vc-2	AF-D3VNE1-F1-model_v6.pdb
+pea vicilin	Q43626	hayir	Vicilin 47k	Pisum sativum	438	vicK	AF-Q43626-F1-model_v6.pdb
+pea vicilin	D3VNE0	hayir	Vicilin 47k	Pisum sativum	441	vc-2	AF-D3VNE0-F1-model_v6.pdb
+pea vicilin	D3VNE2	hayir	Vicilin 47k	Pisum sativum	438	vc-2	AF-D3VNE2-F1-model_v6.pdb
+pea convicilin	P13915	evet	Convicilin	Pisum sativum	571	CVCA	AF-P13915-F1-model_v6.pdb
+pea convicilin	P13919	evet	Convicilin	Pisum sativum	386	CVCB	AF-P13919-F1-model_v6.pdb
+pea convicilin	Q9M3X6	hayir	Convicilin	Pisum sativum	613	cvc	AF-Q9M3X6-F1-model_v6.pdb
+pea albumin	P62928	evet	Albumin-1 C	Pisum sativum	130		AF-P62928-F1-model_v6.pdb
+pea albumin	P62929	evet	Albumin-1 D	Pisum sativum	130		AF-P62929-F1-model_v6.pdb
+pea albumin	P62931	evet	Albumin-1 F	Pisum sativum	130		AF-P62931-F1-model_v6.pdb
+pea albumin	P08688	evet	Albumin-2	Pisum sativum	231		AF-P08688-F1-model_v6.pdb
+pea albumin	P62926	evet	Albumin-1 A	Pisum sativum	130		AF-P62926-F1-model_v6.pdb
+pea albumin	P62927	evet	Albumin-1 B	Pisum sativum	130		AF-P62927-F1-model_v6.pdb
+pea albumin	P62930	evet	Albumin-1 E	Pisum sativum	130		AF-P62930-F1-model_v6.pdb
+pea albumin	A0A9D5BIC6	hayir	Albumin-2	Pisum sativum	231		AF-A0A9D5BIC6-F1-model_v6.pdb
+faba legumin	P05190	evet	Legumin type B	Vicia faba	484	LEB4	AF-P05190-F1-model_v6.pdb
+faba legumin	P16079	evet	Legumin type B	Vicia faba	329	LEB6	AF-P16079-F1-model_v6.pdb
+faba legumin	P16080	evet	Legumin type B	Vicia faba	335	LEB7	AF-P16080-F1-model_v6.pdb
+faba legumin	P16078	evet	Legumin type B	Vicia faba	335	LEB2	AF-P16078-F1-model_v6.pdb
+faba legumin	Q03971	hayir	Legumin type B	Vicia faba var. minor	497	LeA1	AF-Q03971-F1-model_v6.pdb
+faba legumin	Q43673	hayir	Legumin type B	Vicia faba var. minor	564	LelB3	AF-Q43673-F1-model_v6.pdb
+faba legumin	Q99304	hayir	Legumin type B	Vicia faba var. minor	500	LeA2	AF-Q99304-F1-model_v6.pdb
+faba legumin	A0AAV0YDX4	hayir	Legumin type B	Vicia faba	556		AF-A0AAV0YDX4-F1-model_v6.pdb
+faba vicilin	P08438	evet	Vicilin	Vicia faba	463		AF-P08438-F1-model_v6.pdb
+chickpea legumin	Q9SMJ4	evet	Legumin	Cicer arietinum	496	leg3	AF-Q9SMJ4-F1-model_v6.pdb
+chickpea legumin	A0ACM7D354	hayir	Legumin	Cicer arietinum	500	LEG	
+chickpea legumin	A0ACM7D383	hayir	Legumin type B	Cicer arietinum	551	LOC101489055	
+chickpea legumin	A0A1S2XVG1	hayir	Legumin J-like	Cicer arietinum	532	LOC101501269	AF-A0A1S2XVG1-F1-model_v6.pdb
+chickpea legumin	A0A1S2XSB9	hayir	Legumin A-like	Cicer arietinum	518	LOC101489278	AF-A0A1S2XSB9-F1-model_v6.pdb
+soy glycinin	P11828	evet	Glycinin G3	Glycine max	481	GY3	AF-P11828-F1-model_v6.pdb
+soy glycinin	P04776	evet	Glycinin G1	Glycine max	495	GY1	AF-P04776-F1-model_v6.pdb
+soy glycinin	P04405	evet	Glycinin G2	Glycine max	485	GY2	AF-P04405-F1-model_v6.pdb
+soy glycinin	P02858	evet	Glycinin G4	Glycine max	563	GY4	AF-P02858-F1-model_v6.pdb
+soy glycinin	P04347	evet	Glycinin G5	Glycine max	516	GY5	AF-P04347-F1-model_v6.pdb
+soy glycinin	I2E8E1	hayir	A5A4B3 glycinin	Glycine max	141		AF-I2E8E1-F1-model_v6.pdb
+soy glycinin	I2E8D7	hayir	A5A4B3 glycinin	Glycine max	141		AF-I2E8D7-F1-model_v6.pdb
+soy glycinin	A0A0R0KRW0	hayir	Glycinin subunit G2	Glycine max	387	GY1	AF-A0A0R0KRW0-F1-model_v6.pdb
+soy beta-conglycinin	P25974	evet	Beta-conglycinin beta subunit 1	Glycine max	439	CG-4	AF-P25974-F1-model_v6.pdb
+soy beta-conglycinin	P11827	evet	Beta-conglycinin alpha' subunit	Glycine max	621	CG-1	AF-P11827-F1-model_v6.pdb
+soy beta-conglycinin	P0DO16	evet	Beta-conglycinin alpha subunit 1	Glycine max	605	CG-3	AF-P0DO16-F1-model_v6.pdb
+soy beta-conglycinin	P0DO15	evet	Beta-conglycinin alpha subunit 2	Glycine max	605	CG-2	AF-P0DO15-F1-model_v6.pdb
+soy beta-conglycinin	F7J077	evet	Beta-conglycinin beta subunit 2	Glycine max	439	CG-4	AF-F7J077-F1-model_v6.pdb
+soy beta-conglycinin	F7J075	hayir	Beta-conglycinin alpha subunit	Glycine max	605	CG-alpha-1	AF-F7J075-F1-model_v6.pdb
+soy beta-conglycinin	Q93VL9	hayir	Beta-conglycinin beta-subunit	Glycine max	439		AF-Q93VL9-F1-model_v6.pdb
+soy beta-conglycinin	Q948X9	hayir	Beta-conglycinin alpha-subunit	Glycine max	623		AF-Q948X9-F1-model_v6.pdb
+peanut arachin	Q647H2	evet	Arachin Ahy-3	Arachis hypogaea	484		AF-Q647H2-F1-model_v6.pdb
+peanut arachin	P20780	evet	Arachin 21 kDa protein	Arachis hypogaea	176		AF-P20780-F1-model_v6.pdb
+peanut arachin	P04149	evet	Arachin 25 kDa protein	Arachis hypogaea	201		AF-P04149-F1-model_v6.pdb
+peanut arachin	A1DZF0	hayir	Arachin 6	Arachis hypogaea	529		AF-A1DZF0-F1-model_v6.pdb
+peanut arachin	Q647H4	hayir	Arachin Ahy-1	Arachis hypogaea	536		AF-Q647H4-F1-model_v6.pdb
+peanut arachin	Q5I6T2	hayir	Arachin Ahy-4	Arachis hypogaea	531		AF-Q5I6T2-F1-model_v6.pdb
+peanut arachin	B5TYU1	hayir	Arachin Arah3 isoform	Arachis hypogaea	530		AF-B5TYU1-F1-model_v6.pdb
+peanut arachin	Q647H3	hayir	Arachin Ahy-2	Arachis hypogaea	537		AF-Q647H3-F1-model_v6.pdb
+peanut conarachin	Q647H1	hayir	Conarachin	Arachis hypogaea	662		AF-Q647H1-F1-model_v6.pdb
+peanut conarachin	Q6PSU6	hayir	Conarachin	Arachis hypogaea	303		AF-Q6PSU6-F1-model_v6.pdb
+peanut conarachin	G0Y6W7	hayir	Conarachin	Arachis hypogaea	300		AF-G0Y6W7-F1-model_v6.pdb
+peanut conarachin	Q6PSU4	hayir	Conarachin	Arachis hypogaea	428		AF-Q6PSU4-F1-model_v6.pdb
+peanut conarachin	Q6PSU5	hayir	Conarachin	Arachis hypogaea	299		AF-Q6PSU5-F1-model_v6.pdb
+peanut conarachin	E9LFE7	hayir	7S conarachin	Arachis hypogaea	141		AF-E9LFE7-F1-model_v6.pdb
+lupin conglutin (blue)	Q42369	evet	Gamma conglutin 1	Lupinus angustifolius	449		AF-Q42369-F1-model_v6.pdb
+lupin conglutin (blue)	F5B8V8	evet	Conglutin alpha 3	Lupinus angustifolius	585		AF-F5B8V8-F1-model_v6.pdb
+lupin conglutin (blue)	F5B8V7	evet	Conglutin alpha 2	Lupinus angustifolius	643		AF-F5B8V7-F1-model_v6.pdb
+lupin conglutin (blue)	F5B8V6	evet	Conglutin alpha 1	Lupinus angustifolius	506	CONALPHA	AF-F5B8V6-F1-model_v6.pdb
+lupin conglutin (blue)	F5B8W8	evet	Conglutin delta 1	Lupinus angustifolius	152		AF-F5B8W8-F1-model_v6.pdb
+lupin conglutin (blue)	F5B8W7	evet	Gamma conglutin 2	Lupinus angustifolius	445		AF-F5B8W7-F1-model_v6.pdb
+lupin conglutin (blue)	F5B8V9	evet	Conglutin beta 1	Lupinus angustifolius	611	BETA1	AF-F5B8V9-F1-model_v6.pdb
+lupin conglutin (blue)	F5B8W3	evet	Conglutin beta 5	Lupinus angustifolius	637	BETA5	AF-F5B8W3-F1-model_v6.pdb
+lupin conglutin (white)	Q9FSH9	evet	Gamma conglutin 1	Lupinus albus	452	Cgamma	AF-Q9FSH9-F1-model_v6.pdb
+lupin conglutin (white)	Q9FEX1	evet	Gamma conglutin 2	Lupinus albus	448		AF-Q9FEX1-F1-model_v6.pdb
+lupin conglutin (white)	Q6EBC1	evet	Conglutin beta 2	Lupinus albus	533		AF-Q6EBC1-F1-model_v6.pdb
+lupin conglutin (white)	Q53HY0	evet	Conglutin beta 1	Lupinus albus	531		AF-Q53HY0-F1-model_v6.pdb
+lupin conglutin (white)	Q7M1N2	hayir	Conglutin gamma	Lupinus albus	40		
+lupin conglutin (white)	A0A6A4QF29	hayir	Conglutin beta 1	Lupinus albus	362		AF-A0A6A4QF29-F1-model_v6.pdb
+lupin conglutin (white)	A0A6A4QF89	hayir	Conglutin beta 6	Lupinus albus	373		AF-A0A6A4QF89-F1-model_v6.pdb
+lupin conglutin (white)	A0A6A4QEG6	hayir	Conglutin beta 5	Lupinus albus	522		AF-A0A6A4QEG6-F1-model_v6.pdb
+cruciferin	P11090	evet	Cruciferin	Brassica napus	488	CRUA	AF-P11090-F1-model_v6.pdb
+cruciferin	P33522	evet	Cruciferin CRU4	Brassica napus	465	CRU4	AF-P33522-F1-model_v6.pdb
+cruciferin	P33523	evet	Cruciferin BnC1	Brassica napus	490	BnC1	AF-P33523-F1-model_v6.pdb
+cruciferin	P33524	evet	Cruciferin BnC2	Brassica napus	496	BnC2	AF-P33524-F1-model_v6.pdb
+cruciferin	P33525	evet	Cruciferin CRU1	Brassica napus	509	CRU1	AF-P33525-F1-model_v6.pdb
+cruciferin	A0ABQ8DWX3	hayir	Cruciferin (DUF506)	Brassica napus	301		
+napin	P24565	evet	Napin-1A	Brassica napus	110		AF-P24565-F1-model_v6.pdb
+napin	P17333	evet	Napin	Brassica napus	180	NAP1	AF-P17333-F1-model_v6.pdb
+napin	P01090	evet	Napin-2	Brassica napus	178		AF-P01090-F1-model_v6.pdb
+napin	P27740	evet	Napin-B	Brassica napus	178	NAPB	AF-P27740-F1-model_v6.pdb
+napin	P09893	evet	Napin embryo-specific	Brassica napus	186		AF-P09893-F1-model_v6.pdb
+napin	P80208	evet	Napin-3	Brassica napus	125		AF-P80208-F1-model_v6.pdb
+napin	P01091	evet	Napin-1	Brassica napus	133		AF-P01091-F1-model_v6.pdb
+napin	Q7DMQ7	hayir	Napin	Brassica napus	180		
+sunflower 11S	P19084	evet	11S globulin seed storage protein G3	Helianthus annuus	493	HAG3	AF-P19084-F1-model_v6.pdb
+sunflower 11S	A0A251UCD5	hayir	Putative 11S globulin subunit beta	Helianthus annuus	512	11SB	AF-A0A251UCD5-F1-model_v6.pdb
+sunflower 2S albumin	P15461	evet	2S seed storage protein	Helianthus annuus	295	HAG5	AF-P15461-F1-model_v6.pdb
+sunflower 2S albumin	A0A251TMX5	hayir	Putative bifunctional inhibitor/lipid-transfer protein/seed storage 2S albumin superfamily protein	Helianthus annuus	209		AF-A0A251TMX5-F1-model_v6.pdb
+sunflower 2S albumin	A0A251V0S9	hayir	Plant lipid transfer protein/Par allergen	Helianthus annuus	198		AF-A0A251V0S9-F1-model_v6.pdb
+sunflower 2S albumin	A0A251TPH8	hayir	Plant lipid transfer protein/Par allergen	Helianthus annuus	207		AF-A0A251TPH8-F1-model_v6.pdb
+sunflower 2S albumin	A0A251TLI8	hayir	Bifunctional inhibitor/plant lipid transfer protein/seed storage helical	Helianthus annuus	218		AF-A0A251TLI8-F1-model_v6.pdb
+sunflower 2S albumin	A0A251VRI3	hayir	Bifunctional inhibitor/plant lipid transfer protein/seed storage helical	Helianthus annuus	230	EDA4	AF-A0A251VRI3-F1-model_v6.pdb
+sunflower 2S albumin	Q39928	hayir	2S albumin	Helianthus annuus	323		AF-Q39928-F1-model_v6.pdb
+sunflower 2S albumin	Q8GUD8	hayir	Basic 2S albumin	Helianthus annuus	285	ba	AF-Q8GUD8-F1-model_v6.pdb
+flax conlinin	Q8LPD3	hayir	Conlinin	Linum usitatissimum	168	cnl2	AF-Q8LPD3-F1-model_v6.pdb
+flax conlinin	Q8LPD4	hayir	Conlinin	Linum usitatissimum	169	cnl1	AF-Q8LPD4-F1-model_v6.pdb
+sesame 11S	Q9XHP0	evet	11S globulin seed storage protein 2	Sesamum indicum	459		AF-Q9XHP0-F1-model_v6.pdb
+sesame 11S	Q9AUD2	hayir	11S globulin	Sesamum indicum	497		AF-Q9AUD2-F1-model_v6.pdb
+sesame 11S	Q2XSW6	hayir	11S globulin isoform 4	Sesamum indicum	469		AF-Q2XSW6-F1-model_v6.pdb
+sesame 11S	Q2XSW7	hayir	11S globulin isoform 3	Sesamum indicum	491		AF-Q2XSW7-F1-model_v6.pdb
+sesame 11S	A0A8M1P791	hayir	11S globulin subunit beta-like precursor	Sesamum indicum	497	LOC105171779	
+patatin	P15478	evet	Patatin-T5	Solanum tuberosum	386		AF-P15478-F1-model_v6.pdb
+patatin	P15477	evet	Patatin-B2	Solanum tuberosum	386	PATB2	AF-P15477-F1-model_v6.pdb
+patatin	Q3YJS9	evet	Probable inactive patatin-3-Kuras 1	Solanum tuberosum	374	pat3-k1	AF-Q3YJS9-F1-model_v6.pdb
+patatin	Q3YJT5	evet	Patatin-05	Solanum tuberosum	387	pat1-k1	AF-Q3YJT5-F1-model_v6.pdb
+patatin	Q2MY60	evet	Patatin-02	Solanum tuberosum	387		AF-Q2MY60-F1-model_v6.pdb
+patatin	Q2MY43	evet	Patatin-08	Solanum tuberosum	387		AF-Q2MY43-F1-model_v6.pdb
+patatin	Q2MY45	evet	Patatin-06	Solanum tuberosum	386		AF-Q2MY45-F1-model_v6.pdb
+patatin	Q2MY48	evet	Patatin-03	Solanum tuberosum	387		AF-Q2MY48-F1-model_v6.pdb
+RuBisCO large chain	P00875	evet	Ribulose bisphosphate carboxylase large chain	Spinacia oleracea	475	rbcL	AF-P00875-F1-model_v6.pdb
+RuBisCO large chain	Q9S932	hayir	Ribulose bisphosphate carboxylase large chain (RuBisCO large subunit)	Spinacia oleracea	16		AF-Q9S932-F1-model_v6.pdb
+RuBisCO small chain	Q7M1Q6	hayir	Ribulose-bisphosphate carboxylase small chain	Spinacia oleracea	20		AF-Q7M1Q6-F1-model_v6.pdb
+phaseolin	P07219	evet	Phaseolin, alpha-type	Phaseolus vulgaris	436		AF-P07219-F1-model_v6.pdb
+phaseolin	P02853	evet	Phaseolin, beta-type	Phaseolus vulgaris	421		AF-P02853-F1-model_v6.pdb
+phaseolin	Q43632	hayir	Phaseolin	Phaseolus vulgaris	421	Phs	AF-Q43632-F1-model_v6.pdb
+phaseolin	Q43633	hayir	Phaseolin	Phaseolus vulgaris	430	Phs	AF-Q43633-F1-model_v6.pdb
+phaseolin	X5CHX2	hayir	Alpha-phaseolin	Phaseolus vulgaris	430	Phs	AF-X5CHX2-F1-model_v6.pdb
+phaseolin	X5CN36	hayir	Alpha-phaseolin	Phaseolus vulgaris	430	Phs	AF-X5CN36-F1-model_v6.pdb
+phaseolin	X5D5D7	hayir	Alpha-phaseolin	Phaseolus vulgaris	430	Phs	AF-X5D5D7-F1-model_v6.pdb
+phaseolin	X5CHV7	hayir	Alpha-phaseolin	Phaseolus vulgaris	430	Phs	AF-X5CHV7-F1-model_v6.pdb
+mung bean 8S	Q198W3	hayir	8S globulin beta isoform	Vigna radiata	453	8SGb	AF-Q198W3-F1-model_v6.pdb
+mung bean 8S	Q198W4	hayir	8S globulin alpha' isoform	Vigna radiata	453		AF-Q198W4-F1-model_v6.pdb
+mung bean 8S	B1NPN8	hayir	8S globulin alpha subunit	Vigna radiata	454	8SGa	AF-B1NPN8-F1-model_v6.pdb
+mung bean 8S	Q198W5	hayir	8S globulin alpha isoform	Vigna radiata	454		AF-Q198W5-F1-model_v6.pdb
+zein	P04706	evet	Glutelin-2	Zea mays	223		AF-P04706-F1-model_v6.pdb
+zein	P04700	evet	22 kDa alpha-zein 16	Zea mays	263	AZS22-16	AF-P04700-F1-model_v6.pdb
+zein	P06673	evet	Zein-beta	Zea mays	180		AF-P06673-F1-model_v6.pdb
+zein	P08031	evet	16 kDa gamma-zein	Zea mays	183		AF-P08031-F1-model_v6.pdb
+zein	P06679	evet	22 kDa alpha-zein 8b	Zea mays	261	AZS22-8b	AF-P06679-F1-model_v6.pdb
+zein	P05815	evet	Zein-alpha B49	Zea mays	122		AF-P05815-F1-model_v6.pdb
+zein	P02859	evet	Zein-alpha A30	Zea mays	234		AF-P02859-F1-model_v6.pdb
+zein	P08416	evet	Zein-alpha GZ19AB11	Zea mays	234		AF-P08416-F1-model_v6.pdb

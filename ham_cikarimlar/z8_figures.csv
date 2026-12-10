@@ -1,0 +1,19 @@
+paper_id,doi,figure,page,what_it_shows,x_axis,y_axis,series,conditions
+Agric. Biol. Chem. 46(7):1923-1924 (1982),,Fig. 1,1,Gel hardness of 11S gels,"heating time (min, 0-20)","hardness (kg.w, Texturometer)","2.5, 5, 7.5, 10% protein; 1% and 2% agar","35 mM K phosphate pH 7.6, 0.4 M NaCl, boiling water"
+Agric. Biol. Chem. 46(7):1923-1924 (1982),,Fig. 2,2,Turbidity (A600 vs 750 ref) of 11S gels,heating time (min),absorbance 600 nm,"2.5, 5, 7.5, 10% protein; native 11S 5%",same as Fig.1
+10.1016/j.lwt.2023.115368,10.1016/j.lwt.2023.115368,Fig. 1A,3,Particle size and PDI of 11S solution,"treatment (control, heated, TS at 40/60/80C)",particle size nm; PDI,control = untreated,"0.1% 11S, 10 mM phosphate pH 7.0"
+10.1016/j.lwt.2023.115368,10.1016/j.lwt.2023.115368,Fig. 1B,4,Turbidity A600 of 11S solution,treatment,absorbance 600 nm,control = untreated,1% 11S pH 7.0
+10.1016/j.lwt.2023.115368,10.1016/j.lwt.2023.115368,Fig. 1C,4,Free sulfhydryl content of 11S,treatment,free SH (umol/g),control = untreated,pH 8.0 Ellman
+10.1016/j.lwt.2023.115368,10.1016/j.lwt.2023.115368,Fig. 1D,4,Surface hydrophobicity (ANS) of 11S,treatment,surface hydrophobicity index,control = untreated (1207.1 in text),pH 7.0
+10.1016/j.lwt.2023.115368,10.1016/j.lwt.2023.115368,Fig. 2A/B,5,"Interfacial pressure of 11S at oil-water over 3 h (heating A, thermosonication B)",time (s),interfacial pressure (mN/m),"control, 40/60/80C heated or TS","1% 11S, 0.1 M phosphate pH 7.0, corn oil"
+10.1016/j.lwt.2023.115368,10.1016/j.lwt.2023.115368,Fig. 3A,5,Droplet size and PDI of 11S emulsions,treatment,emulsion particle size nm; PDI,control = untreated,"1% protein, 25% corn oil, pH 7.0"
+10.1016/j.lwt.2023.115368,10.1016/j.lwt.2023.115368,Fig. 3B,5,Interfacial protein content of 11S emulsions,treatment,interfacial protein %,control = untreated,as Fig. 3A
+10.1016/j.lwt.2023.115368,10.1016/j.lwt.2023.115368,Fig. 5A,6,Apparent viscosity of control and heated 11S emulsions,shear rate 1-100 1/s,viscosity Pa s,"control, 40/60/80C",25C; control 0.048 Pa s in text
+10.1016/j.lwt.2023.115368,10.1016/j.lwt.2023.115368,Fig. 6A/B,7,Turbiscan stability index of 11S emulsions over 12 h and 21 d,time,TSI,"control, heated, TS",4C storage
+10.1016/j.foodhyd.2026.113645,10.1016/j.foodhyd.2026.113645,Fig. 3A,5,Surface pressure vs time (EDGE ms and ADT) for rBLG variants,"time (s, log)",surface pressure (mN/m),"rBLG, rBLG-SH, rBLG-SS, rBLG-C","air-water, 20 g/L (16.3 g/L rBLG-C), 10 mM phosphate pH 7, 20C"
+10.1016/j.foodhyd.2026.113645,10.1016/j.foodhyd.2026.113645,Fig. 3B,5,Initial surface pressure increase rate,variant,mN/m per ms (first 3 points),4 variants,as Fig. 3A
+10.1016/j.foodhyd.2026.113645,10.1016/j.foodhyd.2026.113645,Fig. 4,6,Elastic dilatational modulus Ed vs amplitude,deformation amplitude 3-50%,Ed (mN/m),4 variants,"1 g/L, air-water, 0.02 Hz, 20C"
+10.1016/j.foodhyd.2026.113645,10.1016/j.foodhyd.2026.113645,Fig. 6A-D,7,"GSD moduli Et1L, Udt2, Et4, Udt3 vs deformation",deformation amplitude (%),modulus mN/m or dissipated energy,4 variants,"1 g/L, 0.02 Hz"
+10.1016/j.foodhyd.2026.113645,10.1016/j.foodhyd.2026.113645,Fig. 7A,8,Time to 160 mL foam vs concentration (foamability),protein conc. 0.1-1 g/L,t160mL (s),4 variants,"Foamscan, 250 mL/min air, pH 7"
+10.1016/j.foodhyd.2026.113645,10.1016/j.foodhyd.2026.113645,Fig. 7B,8,Foam half-life t1/2 vs concentration,protein conc. 0.1-1 g/L,t1/2 (s),4 variants,Foamscan
+10.1016/j.foodhyd.2026.113645,10.1016/j.foodhyd.2026.113645,Fig. 7C,8,Mean foam bubble size at 1 g/L,variant,bubble diameter,4 variants,1 g/L immediately after sparging

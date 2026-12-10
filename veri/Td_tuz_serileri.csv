@@ -1,0 +1,5 @@
+﻿yazar,yil,protein,etiket,tur,pH,tuz_araligi,n,Td_dusuk_tuz,Td_yuksek_tuz,fark,egim_C_per_10kat,I_mi,src
+Lakemond,2001,glycinin,soy glycinin,protein_family_fraction,7.6,22-177,3,84.0,89.0,5.0,5.5,True,10.18174/194046
+Zhang,2025,legumin,pea legumin,protein_family_fraction,7.0,22-422,3,84.0,92.8,8.8,6.8,True,10.1016/j.foodhyd.2025.111548
+Zhang,2025,vicilin,pea vicilin,protein_family_fraction,7.0,22-422,4,77.1,89.9,12.8,10.0,True,10.1016/j.foodhyd.2025.111548
+O'Kane,2004,vicilin,pea vicilin,protein_family_fraction,7.6,30-500,6,70.8,84.5,13.7,10.4,True,10.18174/40538

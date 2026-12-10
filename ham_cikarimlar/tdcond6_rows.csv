@@ -1,0 +1,43 @@
+satir,src,first_author,year,protein,value,pH,salt_type,salt_mM,protein_conc_pct,method,notes,quote
+95,10.1016/j.fochx.2025.103078,Chukwuejim,2025,vicilin,92.61,,,,,DSC maximum Td (onset To 80.56),WLVL; white lupin vicilin fraction; protein content % wet basis used as purity,Maximum T_d_ (°C)
+100,10.1016/j.fochx.2025.103078,Chukwuejim,2025,vicilin,102.45,,,,,DSC maximum Td (onset To 98.75),BLVL; blue lupin vicilin fraction; protein content % wet basis used as purity,Maximum T_d_ (°C)
+105,10.1016/j.fochx.2025.103078,Chukwuejim,2025,legumin,106.17,,,,,DSC maximum Td (onset To 99.17),WLLEG; white lupin legumin fraction; protein content % wet basis used as purity,Maximum T_d_ (°C)
+110,10.1016/j.fochx.2025.103078,Chukwuejim,2025,legumin,88.15,,,,,DSC maximum Td (onset To 72.17),BLLEG; blue lupin legumin fraction; protein content % wet basis used as purity,Maximum T_d_ (°C)
+134,mspace-1ed17aec-30e2-4ddb-8f3d-bd9156d455d3,Mundi,2012,phaseolin (kidney bean globulin fraction),~90,,,,,"DSC, vicilin (conditions not seen)",abstract; vicilin from kidney bean; approximate,denaturation temperature at around 90oC
+137,10.1111/ijfs.17287,Oluwajuyitan,2024,legumin,51.73,7,,,,DSC peak Td; onset 50.00,Table 3; read on the open Oxford Academic page via fetch summary; solubility curve only in Fig. 4a,
+138,10.1111/ijfs.17287,Oluwajuyitan,2024,vicilin,77.19,7,,,,DSC peak Td; onset 73.77,Table 3; read on the open Oxford Academic page via fetch summary; solubility curve only in Fig. 4a,
+197,10.1016/j.fochx.2022.100205,Deb,2022,banana peel albumin,82.08,,,,,"DSC peak temperature Tp, heating from 25 C",off-group Osborne fraction; low Tp for prolamin/glutelin,Table 3 Tp (C)
+201,10.1016/j.fochx.2022.100205,Deb,2022,banana peel globulin,74.12,,,,,"DSC peak temperature Tp, heating from 25 C",off-group Osborne fraction; low Tp for prolamin/glutelin,Table 3 Tp (C)
+205,10.1016/j.fochx.2022.100205,Deb,2022,banana peel prolamin,30.31,,,,,"DSC peak temperature Tp, heating from 25 C",off-group Osborne fraction; low Tp for prolamin/glutelin,Table 3 Tp (C)
+209,10.1016/j.fochx.2022.100205,Deb,2022,banana peel glutelin,48.70,,,,,"DSC peak temperature Tp, heating from 25 C",off-group Osborne fraction; low Tp for prolamin/glutelin,Table 3 Tp (C)
+212,10.1016/j.fochx.2026.104551,Yuan,2026,pomegranate seed albumin,165.0,,,,,"DSC, 20-200 C under N2, Td",Osborne fraction,Table 1 Td
+215,10.1016/j.fochx.2026.104551,Yuan,2026,pomegranate seed globulin,150.8,,,,,"DSC, 20-200 C under N2, Td",Osborne fraction,Table 1 Td
+221,10.1016/j.fochx.2026.104551,Yuan,2026,pomegranate seed glutelin,163.2,,,,,"DSC, 20-200 C under N2, Td",Osborne fraction,Table 1 Td
+273,10.3390/foods13182901,,2024,collagen,35.20 ± 0.11,,,,,"CD at 221 nm heated 1 C/min, Td = point of max slope",native-extracted pepsin-soluble collagen; catfish fed raw food,RF group (35.20 ± 0.11 °C)
+274,10.3390/foods13182901,,2024,collagen,34.51 ± 0.25,,,,,"CD at 221 nm, 1 C/min",catfish fed cooked food,CF group (34.51 ± 0.25 °C)
+275,10.17113/ftb.58.04.20.6734,,2020,collagen,27.3 (approx.),,acetic acid,100 (0.1 M acid solvent),,"temperature causing 50% decrease in viscosity, Cannon-Fenske viscometer, 0.1 M acetic acid",untreated collagen; 'approx.' in text,denaturation temperature ... was calculated at approx. 27.3 °C
+276,10.3390/md17010025,,2019,collagen,28.4 ± 2.5,,,,,"viscosity vs temperature, Td at half viscosity",native collagen,"T_d = 28.4 ± 2.5 °C, Figure 3A"
+277,10.3390/foods11192985,,2022,collagen,30.37,,,,,viscosity half of initial,native collagen from scales,T_d of SCSC was 30.37 °C
+287,10.18174/28230,Gonzalez-Perez,2003,helianthinin,90.1,8.5,,10,,"DSC 1-4 mg/ml, I=10 mM, 1 C/min",Ch3 Table 1; dHcal 440 kJ/mol; salt_mM is ionic strength,11S: Td 90.1 ± 0.7
+288,10.18174/28230,Gonzalez-Perez,2003,helianthinin,66.4,8.5,,10,,"DSC 1-4 mg/ml, I=10 mM, 1 C/min",Ch3 Table 1; salt_mM is ionic strength,7S: Td 66.4 ± 1.1
+291,10.18174/28230,Gonzalez-Perez,2003,sunflower protein isolate,99.7,,,,,"DSC, conditions pH/salt not stated in summary",whole isolate from Ch2 Table 2; control only,Td 99.7 ± 0.2
+773,10.1016/j.foodhyd.2024.110792,Shen,2025,lentil globulin fraction,83.0,7,phosphate buffer,20,10,"DSC 10% w/w, 5 C/min, 20-140 C; first peak",globulin fraction = legumin+vicilin mix; purity Dumas N x5.7; onset 71.8 C,Table 1 DSC first peak
+776,10.1016/j.foodhyd.2024.110792,Shen,2025,faba bean globulin fraction,86.7,7,phosphate buffer,20,10,"DSC 10% w/w, 5 C/min, 20-140 C; first peak",globulin fraction = legumin+vicilin mix; purity Dumas N x5.7; onset 73.7 C,Table 1 DSC first peak
+779,10.1016/j.foodhyd.2024.110792,Shen,2025,chickpea globulin fraction,77.7,7,phosphate buffer,20,10,"DSC 10% w/w, 5 C/min, 20-140 C; first peak",globulin fraction = legumin+vicilin mix; purity Dumas N x5.7; onset 74.5 C,Table 1 DSC first peak
+782,10.1016/j.foodhyd.2024.110792,Shen,2025,lentil albumin fraction,75.5,7,phosphate buffer,20,10,"DSC 10% w/w, 5 C/min, 20-140 C; first peak",albumin fraction; purity Dumas N x5.7; onset 69.5 C,Table 1 DSC first peak
+785,10.1016/j.foodhyd.2024.110792,Shen,2025,faba bean albumin fraction,76.9,7,phosphate buffer,20,10,"DSC 10% w/w, 5 C/min, 20-140 C; first peak",albumin fraction; purity Dumas N x5.7; onset 72.5 C,Table 1 DSC first peak
+788,10.1016/j.foodhyd.2024.110792,Shen,2025,chickpea albumin fraction,75.1,7,phosphate buffer,20,10,"DSC 10% w/w, 5 C/min, 20-140 C; first peak",albumin fraction; purity Dumas N x5.7; onset 61.7 C,Table 1 DSC first peak
+794,10.1016/j.foodhyd.2025.111546,Shen,2025,faba bean globulin,87.7,,phosphate buffer,20,10,DSC 10% w/w 5 C/min; vicilin peak,native; vicilin peak,peaks at 87.7 C (vicilins)
+795,10.1016/j.foodhyd.2025.111546,Shen,2025,faba bean globulin,98.2,,phosphate buffer,20,10,DSC 10% w/w 5 C/min; legumin peak,native; legumin peak; onset 93.4,98.2 C (legumins)
+796,10.1016/j.foodhyd.2023.108885,Yang,2023,mung bean globulin,79.4,7,phosphate buffer,20,5,DSC 5% protein 5 C/min; Tpeak,"globulin fraction (legumin+vicilin, SEC peaks 660 and 258 kDa)",Table 2 Tpeak
+799,10.1016/j.foodhyd.2023.108885,Yang,2023,mung bean albumin,76.6,7,phosphate buffer,20,5,DSC 5% protein 5 C/min; Tpeak,albumin fraction,Table 2 Tpeak
+827,10.14989/doctor.k12368,Prak,2006,glycinin,92.9,7.6,NaCl,400,0.05,"DSC, 0.5 mg/ml in 35 mM sodium phosphate pH 7.6 + 0.4 M NaCl",native; Prak Ch.I; 11S all five subunits; one sharp peak,Tm
+828,10.14989/doctor.k12368,Prak,2006,glycinin,87.2,7.6,NaCl,400,0.05,"DSC, 0.5 mg/ml in 35 mM sodium phosphate pH 7.6 + 0.4 M NaCl",native; Prak Ch.I; A3B4-glycinin,Tm
+829,10.14989/doctor.k12368,Prak,2006,glycinin,77.0; 95.0,7.6,NaCl,400,0.05,"DSC, 0.5 mg/ml in 35 mM sodium phosphate pH 7.6 + 0.4 M NaCl","native; Prak Ch.I; group I glycinin, two peaks",Tm
+830,10.14989/doctor.k12368,Prak,2006,proglycinin,78.1,,,,0.1,"DSC 1 mg/ml, 1 C/min 30-110 C; buffer not stated; onset 66.5",recombinant proglycinin (E. coli); Prak Ch.II; A1aB1b-proglycinin,Tm
+831,10.14989/doctor.k12368,Prak,2006,proglycinin,78.0,,,,0.1,"DSC 1 mg/ml, 1 C/min 30-110 C; buffer not stated; onset 69.7",recombinant proglycinin (E. coli); Prak Ch.II; A3B4-proglycinin,Tm
+832,10.14989/doctor.k12368,Prak,2006,proglycinin,73.3,,,,0.1,"DSC 1 mg/ml, 1 C/min 30-110 C; buffer not stated; onset 65.5",recombinant proglycinin (E. coli); Prak Ch.II; A2B1a-proglycinin,Tm
+833,10.14989/doctor.k12368,Prak,2006,proglycinin,73.9,,,,0.1,"DSC 1 mg/ml, 1 C/min 30-110 C; buffer not stated; onset 65.0",recombinant proglycinin (E. coli); Prak Ch.II; A5A4B3-proglycinin,Tm
+860,10.26461/06.02,Abirached,2011,glycinin,96,,,,,"DSC TA Q100, endotherm peak; buffer not stated in summary; +-1",11S fraction (7S shows glycinin contamination); WebFetch summary,11S: one endotherm at 96 C
+864,10.26461/06.02,Abirached,2011,beta-conglycinin,87,,,,,DSC first peak; second peak 102 attributed to glycinin contamination,7S fraction contaminated with glycinin; purity not given,7S 87+-8 and 102+-10
+911,10.3390/foods10092231,Haller,2021,alpha-lactalbumin,64.2,,,,5,"DSC, 10 C 5 min then 3 C/min to 85 C; peak temperature of native calcium-bound alpha-la standard",native reference of a resolubilisation study; pH of DSC sample not recorded (DIW),peak denaturation temperature of native calcium-bound α-la was determined at 64.2

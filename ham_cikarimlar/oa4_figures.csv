@@ -1,0 +1,5 @@
+paper_id,doi,figure,page,what_it_shows,x_axis,y_axis,series,conditions
+PMC6356396,10.3390/md17010025,Fig. 4B,,Relative solubility of pufferfish (Takifugu flavidus) skin collagen across pH; text gives only the minimum (37.9 ± 0.01%) and 82.1% at pH<=3,pH,relative solubility (% of pH 3.0 protein content),single curve,"native collagen 0.16 mg/mL in 0.5 M acetic acid, pH adjusted"
+PMC6356396,10.3390/md17010025,Fig. 4A,,Relative solubility of pufferfish skin collagen vs NaCl concentration; text gives ranges only,NaCl (g/100 mL),relative solubility (%),single curve,"0.5 M acetic acid, collagen 0.16 mg/mL"
+PMC7821778,10.17113/ftb.58.04.20.6734,Fig. 3,,Viscosity vs temperature of Sakhalin taimen skin collagen and bovine Achilles collagen (Td 27.3 approx. for taimen in text; bovine only relative),temperature (C),relative viscosity (%),taimen collagen; bovine Achilles tendon collagen,"0.1 M acetic acid, untreated collagen"
+PMC6356396,10.3390/md17010025,Fig. 3A,,Viscosity vs temperature of pufferfish skin collagen (Td 28.4 in text); full curve not tabulated,temperature (C),relative viscosity,single curve,native collagen

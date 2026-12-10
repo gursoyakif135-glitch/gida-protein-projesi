@@ -1,0 +1,271 @@
+protein,species,canonical_protein,canonical_species,entity_type,seq_label,accessions,confidence,reason
+Bambara globulin,Vigna subterranea (Bambara groundnut),globulin fraction,Vigna subterranea,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+Beetroot leaf protein concentrate (RuBisCO-rich),Beta vulgaris subsp. vulgaris (beetroot leaves),RuBisCO-rich leaf protein concentrate,Beta vulgaris,isolate_or_concentrate,,,high,"Leaf concentrate, mixed composition"
+C-phycocyanin,"Arthrospira (spirulina), presumed",C-phycocyanin,Arthrospira platensis,single_protein,,,high,"Pigment protein, no sequence label available"
+C-phycocyanin,Arthrospira platensis,C-phycocyanin,Arthrospira platensis,single_protein,,,high,"Pigment protein, no sequence label available"
+Kale leaf protein concentrate (RuBisCO-rich),Brassica oleracea var. sabellica,RuBisCO-rich leaf protein concentrate,Brassica oleracea,isolate_or_concentrate,,,high,"Leaf concentrate, mixed composition"
+Lucerne leaf protein concentrate (RuBisCO-rich),Medicago sativa,RuBisCO-rich leaf protein concentrate,Medicago sativa,isolate_or_concentrate,,,high,"Leaf concentrate, mixed composition"
+Mangold leaf protein concentrate (RuBisCO-rich),Beta vulgaris subsp. vulgaris var. cicla,RuBisCO-rich leaf protein concentrate,Beta vulgaris,isolate_or_concentrate,,,high,"Leaf concentrate, mixed composition"
+"RuBisCO (spinach, acid-precipitation/alkaline redispersion RA)",Spinacia oleracea,RuBisCO,Spinacia oleracea,single_protein,,,medium,"Spinach RuBisCO holoenzyme; sequence labels only per chain, so none assigned"
+"RuBisCO (spinach, ultrafiltration extract RU)",Spinacia oleracea,RuBisCO,Spinacia oleracea,single_protein,,,medium,"Spinach RuBisCO holoenzyme; sequence labels only per chain, so none assigned"
+RuBisCO-enriched duckweed protein concentrate,Lemna gibba,RuBisCO-rich leaf protein concentrate,Lemna gibba,isolate_or_concentrate,,,high,"Leaf concentrate, mixed composition"
+"RuBisCO-rich grass protein concentrate, acid-precipitated",Lolium perenne (New Zealand ryegrass),RuBisCO-rich leaf protein concentrate,Lolium perenne,isolate_or_concentrate,,,high,"Leaf concentrate, mixed composition"
+"RuBisCO-rich grass protein concentrate, enzyme-treated",Lolium perenne (New Zealand ryegrass),RuBisCO-rich leaf protein concentrate,Lolium perenne,isolate_or_concentrate,,,high,"Leaf concentrate, mixed composition"
+RuBisCO-rich leaf soluble protein concentrate (LSPC),Beta vulgaris (sugar beet leaves),RuBisCO-rich leaf protein concentrate,Beta vulgaris,isolate_or_concentrate,,,high,"Leaf concentrate, mixed composition"
+RuBisCO-rich legume grass protein concentrate LGT1,legume grass (not specified further),RuBisCO-rich leaf protein concentrate,,isolate_or_concentrate,,,high,"Leaf concentrate, mixed composition"
+RuBisCO-rich legume grass protein concentrate LGT2,legume grass (not specified further),RuBisCO-rich leaf protein concentrate,,isolate_or_concentrate,,,high,"Leaf concentrate, mixed composition"
+Rubisco,Spinacia oleracea,RuBisCO,Spinacia oleracea,single_protein,,,medium,"Spinach RuBisCO holoenzyme; sequence labels only per chain, so none assigned"
+"Rubisco (RU, ultrafiltration)",spinach (Spinacia oleracea),RuBisCO,Spinacia oleracea,single_protein,,,medium,"Spinach RuBisCO holoenzyme; sequence labels only per chain, so none assigned"
+Rubisco-enriched leaf protein concentrate (BrLPC),Brassica oleracea var. italica (broccoli),RuBisCO-rich leaf protein concentrate,Brassica oleracea,isolate_or_concentrate,,,high,"Leaf concentrate, mixed composition"
+Rubisco-enriched leaf protein concentrate (CbLPC),cabbage (Brassicaceae),RuBisCO-rich leaf protein concentrate,Brassica oleracea,isolate_or_concentrate,,,high,"Leaf concentrate, mixed composition"
+Rubisco-enriched leaf protein concentrate (RaLPC),radish (Brassicaceae),RuBisCO-rich leaf protein concentrate,Raphanus sativus,isolate_or_concentrate,,,high,"Leaf concentrate, mixed composition"
+"Rubisco-enriched leaf protein concentrates (BrLPC, CbLPC, RaLPC; range over the three)","Brassicaceae (broccoli, cabbage, radish)",RuBisCO-rich leaf protein concentrate,,isolate_or_concentrate,,,high,"Leaf concentrate, mixed composition"
+Spinach leaf protein concentrate (RuBisCO-rich),Spinacia oleracea,RuBisCO-rich leaf protein concentrate,Spinacia oleracea,isolate_or_concentrate,,,high,"Leaf concentrate, mixed composition"
+Sugarbeet leaf protein concentrate (RuBisCO-rich),Beta vulgaris subsp. vulgaris var. Lombok (sugarbeet leaves),RuBisCO-rich leaf protein concentrate,Beta vulgaris,isolate_or_concentrate,,,high,"Leaf concentrate, mixed composition"
+albumin,Lupinus albus,albumin fraction,Lupinus albus,mixed_fraction,,,high,"Osborne albumin fraction, several proteins"
+albumin,Lupinus angustifolius,albumin fraction,Lupinus angustifolius,mixed_fraction,,,high,"Osborne albumin fraction, several proteins"
+albumin,Pisum sativum (green pea),albumin fraction,Pisum sativum,mixed_fraction,,,high,"Osborne albumin fraction, several proteins"
+albumin,Pisum sativum (yellow pea),albumin fraction,Pisum sativum,mixed_fraction,,,high,"Osborne albumin fraction, several proteins"
+alpha-lactalbumin,Bos taurus,alpha-lactalbumin,Bos taurus,single_protein,alpha-lactalbumin,P00711,high,Bovine alpha-lactalbumin
+alpha-lactalbumin,Bos taurus (cow),alpha-lactalbumin,Bos taurus,single_protein,alpha-lactalbumin,P00711,high,Bovine alpha-lactalbumin
+alpha-lactalbumin,Camelus dromedarius,alpha-lactalbumin,Camelus dromedarius,single_protein,alpha-lactalbumin camel,P00710,high,Camel alpha-lactalbumin
+alpha-lactalbumin,Camelus dromedarius (camel),alpha-lactalbumin,Camelus dromedarius,single_protein,alpha-lactalbumin camel,P00710,high,Camel alpha-lactalbumin
+alpha-lactalbumin,bovine,alpha-lactalbumin,Bos taurus,single_protein,alpha-lactalbumin,P00711,high,Bovine alpha-lactalbumin
+alpha-lactalbumin,camel,alpha-lactalbumin,Camelus dromedarius,single_protein,alpha-lactalbumin camel,P00710,high,Camel alpha-lactalbumin
+alphas1-casein,"Bos taurus (recombinant, K. phaffii)",alphaS1-casein (recombinant),Bos taurus,recombinant_or_variant,alphas1-casein,P02662,medium,Recombinant bovine alphaS1-casein
+alphas1-casein,"Bos taurus (recombinant, bacterial host)",alphaS1-casein (recombinant),Bos taurus,recombinant_or_variant,alphas1-casein,P02662,medium,Recombinant bovine alphaS1-casein
+amaranth 11S globulin,Amaranthus hypochondriacus,11S globulin,Amaranthus hypochondriacus,protein_family_fraction,amaranth 11S,,medium,Amaranth 11S globulin
+arachin,Arachis hypogaea,arachin (11S globulin),Arachis hypogaea,protein_family_fraction,peanut arachin,,high,Peanut 11S arachin
+arachin,Arachis hypogaea (peanut),arachin (11S globulin),Arachis hypogaea,protein_family_fraction,peanut arachin,,high,Peanut 11S arachin
+banana peel albumin,Musa (banana peel),albumin fraction,Musa sp.,mixed_fraction,,,high,"Osborne albumin fraction, several proteins"
+banana peel globulin,Musa (banana peel),globulin fraction,Musa sp.,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+banana peel glutelin,Musa (banana peel),glutelin fraction,Musa sp.,mixed_fraction,,,high,"Osborne glutelin fraction, several proteins"
+banana peel prolamin,Musa (banana peel),prolamin fraction,Musa sp.,mixed_fraction,,,high,"Osborne prolamin fraction, several proteins"
+beta-casein,Bos taurus,beta-casein,Bos taurus,single_protein,beta-casein,P02666,high,Bovine beta-casein
+beta-casein,Bos taurus (Holstein milk),beta-casein,Bos taurus,single_protein,beta-casein,P02666,high,Bovine beta-casein
+beta-casein,Bos taurus (Holstein),beta-casein,Bos taurus,single_protein,beta-casein,P02666,high,Bovine beta-casein
+beta-casein,Bos taurus (cow),beta-casein,Bos taurus,single_protein,beta-casein,P02666,high,Bovine beta-casein
+beta-casein,"Bos taurus (milk, Sigma C6905)",beta-casein,Bos taurus,single_protein,beta-casein,P02666,high,Bovine beta-casein
+beta-casein,"Bos taurus A2 (recombinant, microbial host not named; Fermify GmbH precision fermentation)",beta-casein (recombinant),Bos taurus,recombinant_or_variant,beta-casein,P02666,medium,Recombinant bovine A2 beta-casein
+beta-casein,Camelus dromedarius,beta-casein,Camelus dromedarius,single_protein,,,medium,Camel beta-casein; no camel sequence label
+beta-casein,Camelus dromedarius (milk),beta-casein,Camelus dromedarius,single_protein,,,medium,Camel beta-casein; no camel sequence label
+beta-casein,Capra hircus (goat),beta-casein,Capra hircus,single_protein,beta-casein goat,P33048,high,Goat beta-casein
+beta-casein,bovine,beta-casein,Bos taurus,single_protein,beta-casein,P02666,high,Bovine beta-casein
+beta-casein,cow (milk beta-casein; species implied bovine),beta-casein,Bos taurus,single_protein,beta-casein,P02666,high,Bovine beta-casein
+beta-casein (A2 fraction),goat,beta-casein,Capra hircus,single_protein,beta-casein goat,P33048,medium,Goat beta-casein
+beta-conglycinin,Glycine max,beta-conglycinin (7S globulin),Glycine max,protein_family_fraction,soy beta-conglycinin,,high,Soy 7S beta-conglycinin subunits
+beta-lactoglobulin,Bos taurus,beta-lactoglobulin,Bos taurus,single_protein,beta-lactoglobulin,P02754,high,Bovine beta-lactoglobulin
+beta-lactoglobulin,"Bos taurus (milk, Sigma)",beta-lactoglobulin,Bos taurus,single_protein,beta-lactoglobulin,P02754,high,Bovine beta-lactoglobulin
+beta-lactoglobulin,"Bos taurus (milk, variant A)",beta-lactoglobulin variant A,Bos taurus,recombinant_or_variant,beta-lactoglobulin,P02754,medium,Natural bovine BLG genetic variant A
+beta-lactoglobulin,"Bos taurus (milk, variant B)",beta-lactoglobulin variant B,Bos taurus,recombinant_or_variant,beta-lactoglobulin,P02754,medium,Natural bovine BLG genetic variant B
+beta-lactoglobulin,"Bos taurus (milk, variant C)",beta-lactoglobulin variant C,Bos taurus,recombinant_or_variant,beta-lactoglobulin,P02754,medium,Natural bovine BLG genetic variant C
+beta-lactoglobulin,"Bos taurus (recombinant, E. coli Origami B(DE3))",beta-lactoglobulin (recombinant),Bos taurus,recombinant_or_variant,beta-lactoglobulin,P02754,medium,Recombinant bovine BLG
+beta-lactoglobulin,"Bos taurus sequence (isoform A, modified N-terminus) expressed in Pichia pastoris",beta-lactoglobulin variant A,Bos taurus,recombinant_or_variant,beta-lactoglobulin,P02754,medium,Recombinant bovine BLG variant A
+beta-lactoglobulin,"Bos taurus variant A (recombinant, Komagataella phaffii = Pichia pastoris)",beta-lactoglobulin variant A,Bos taurus,recombinant_or_variant,beta-lactoglobulin,P02754,medium,Recombinant bovine BLG variant A
+beta-lactoglobulin,bovine,beta-lactoglobulin,Bos taurus,single_protein,beta-lactoglobulin,P02754,high,Bovine beta-lactoglobulin
+beta-lactoglobulin,bovine sequence (recombinant),beta-lactoglobulin (recombinant),Bos taurus,recombinant_or_variant,beta-lactoglobulin,P02754,medium,Recombinant bovine BLG
+beta-lactoglobulin (isoform A),Bos taurus,beta-lactoglobulin variant A,Bos taurus,recombinant_or_variant,beta-lactoglobulin,P02754,medium,Natural bovine BLG genetic variant A
+beta-lactoglobulin (isoform B),Bos taurus,beta-lactoglobulin variant B,Bos taurus,recombinant_or_variant,beta-lactoglobulin,P02754,medium,Natural bovine BLG genetic variant B
+beta-lactoglobulin (recombinant variant),"Bos taurus sequence, expressed in E. coli",beta-lactoglobulin (recombinant),Bos taurus,recombinant_or_variant,beta-lactoglobulin,P02754,medium,Recombinant bovine BLG
+beta-lactoglobulin (recombinant),"Bos taurus sequence, expressed in Pichia pastoris",beta-lactoglobulin (recombinant),Bos taurus,recombinant_or_variant,beta-lactoglobulin,P02754,medium,Recombinant bovine BLG
+"beta-lactoglobulin (recombinant, precision-fermentation) cysteine variant rBLG-C","bovine BLG B sequence, recombinant (host per paper)",beta-lactoglobulin cysteine variant rBLG-C,Bos taurus,recombinant_or_variant,beta-lactoglobulin,,low,Engineered BLG B cysteine variant; sequence differs by mutation
+"beta-lactoglobulin (recombinant, precision-fermentation) cysteine variant rBLG-SH","bovine BLG B sequence, recombinant (host per paper)",beta-lactoglobulin cysteine variant rBLG-SH,Bos taurus,recombinant_or_variant,beta-lactoglobulin,,low,Engineered BLG B cysteine variant; sequence differs by mutation
+"beta-lactoglobulin (recombinant, precision-fermentation) cysteine variant rBLG-SS","bovine BLG B sequence, recombinant (host per paper)",beta-lactoglobulin cysteine variant rBLG-SS,Bos taurus,recombinant_or_variant,beta-lactoglobulin,,low,Engineered BLG B cysteine variant; sequence differs by mutation
+"beta-lactoglobulin (recombinant, precision-fermentation) wild-type like","bovine BLG B sequence, recombinant (host per paper)",beta-lactoglobulin (recombinant),Bos taurus,recombinant_or_variant,beta-lactoglobulin,P02754,medium,Recombinant wild-type-like BLG B
+blue lupin protein isolate,Lupinus angustifolius,blue lupin protein isolate,Lupinus angustifolius,isolate_or_concentrate,,,high,"Protein isolate, mixed composition"
+bovine whole casein,Bos taurus (cow),whole casein,Bos taurus,mixed_fraction,,,high,All caseins together
+broccoli leaf protein concentrate (RuBisCo-enriched),Brassica oleracea var. italica,RuBisCO-rich leaf protein concentrate,Brassica oleracea,isolate_or_concentrate,,,high,"Leaf concentrate, mixed composition"
+cabbage leaf protein concentrate (RuBisCo-enriched),Brassica oleracea var. capitata,RuBisCO-rich leaf protein concentrate,Brassica oleracea,isolate_or_concentrate,,,high,"Leaf concentrate, mixed composition"
+chickpea albumin,Cicer arietinum,albumin fraction,Cicer arietinum,mixed_fraction,,,high,"Osborne albumin fraction, several proteins"
+chickpea albumin fraction,chickpea,albumin fraction,Cicer arietinum,mixed_fraction,,,high,"Osborne albumin fraction, several proteins"
+chickpea globulin,Cicer arietinum,globulin fraction,Cicer arietinum,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+chickpea globulin fraction,chickpea,globulin fraction,Cicer arietinum,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+chickpea globulins,Cicer arietinum,globulin fraction,Cicer arietinum,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+chickpea glutelin,Cicer arietinum,glutelin fraction,Cicer arietinum,mixed_fraction,,,high,"Osborne glutelin fraction, several proteins"
+chickpea protein isolate,Cicer arietinum,chickpea protein isolate,Cicer arietinum,isolate_or_concentrate,,,high,"Protein isolate, mixed composition"
+collagen,fish scale (silver carp),collagen,Hypophthalmichthys molitrix,protein_family_fraction,,,medium,"Fish collagen, several chains; no label"
+collagen,fish skin (Sakhalin taimen),collagen,Parahucho perryi,protein_family_fraction,,,medium,"Fish collagen, several chains; no label"
+collagen,fish skin (pufferfish Takifugu flavidus),collagen,Takifugu flavidus,protein_family_fraction,,,medium,"Fish collagen, several chains; no label"
+collagen,"fish skin (southern catfish, fed cooked food)",collagen,Silurus meridionalis,protein_family_fraction,,,medium,"Fish collagen, several chains; no label"
+collagen,"fish skin (southern catfish, fed raw food)",collagen,Silurus meridionalis,protein_family_fraction,,,medium,"Fish collagen, several chains; no label"
+conarachin,Arachis hypogaea,conarachin (7S globulin),Arachis hypogaea,protein_family_fraction,peanut conarachin,,medium,Peanut conarachin fraction
+conarachin,Arachis hypogaea (peanut),conarachin (7S globulin),Arachis hypogaea,protein_family_fraction,peanut conarachin,,medium,Peanut conarachin fraction
+cruciferin,Brassica napus,cruciferin (11S globulin),Brassica napus,protein_family_fraction,cruciferin,,high,Rapeseed 11S cruciferin
+cruciferin,Brassica napus (cv. Alizze),cruciferin (11S globulin),Brassica napus,protein_family_fraction,cruciferin,,high,Rapeseed 11S cruciferin
+cruciferin,Brassica napus (rapeseed),cruciferin (11S globulin),Brassica napus,protein_family_fraction,cruciferin,,high,Rapeseed 11S cruciferin
+cruciferin:napin mixture 1:1,Brassica napus,cruciferin:napin mixture,Brassica napus,mixed_fraction,,,high,Defined blend of two rapeseed protein classes
+cruciferin:napin mixture 1:3,Brassica napus,cruciferin:napin mixture,Brassica napus,mixed_fraction,,,high,Defined blend of two rapeseed protein classes
+cruciferin:napin mixture 3:1,Brassica napus,cruciferin:napin mixture,Brassica napus,mixed_fraction,,,high,Defined blend of two rapeseed protein classes
+edestin (hemp 11S-enriched fraction),Cannabis sativa,edestin (11S globulin),Cannabis sativa,protein_family_fraction,hemp edestin,,high,Hemp 11S edestin
+egg white,Gallus gallus,egg white protein,Gallus gallus,mixed_fraction,,,high,"Whole egg white, many proteins"
+egg white protein (reference),Gallus gallus,egg white protein,Gallus gallus,mixed_fraction,,,high,"Whole egg white, many proteins"
+faba bean albumin fraction,faba bean,albumin fraction,Vicia faba,mixed_fraction,,,high,"Osborne albumin fraction, several proteins"
+faba bean globulin,Vicia faba,globulin fraction,Vicia faba,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+faba bean globulin fraction,faba bean,globulin fraction,Vicia faba,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+faba bean globulins,Vicia faba,globulin fraction,Vicia faba,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+faba bean protein isolate,Vicia faba,faba bean protein isolate,Vicia faba,isolate_or_concentrate,,,high,"Protein isolate, mixed composition"
+flaxseed albumin,"Linum usitatissimum (dehulled, Longya 13)",albumin fraction,Linum usitatissimum,mixed_fraction,,,high,"Osborne albumin fraction, several proteins"
+"flaxseed albumin (conlinin, 2S)","flaxseed (Linum usitatissimum, cv. Zhangya 2#)",2S albumin (conlinin),Linum usitatissimum,protein_family_fraction,flax conlinin,,medium,Flax 2S conlinin
+flaxseed globulin,"Linum usitatissimum (dehulled, Longya 13)",globulin fraction,Linum usitatissimum,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+flaxseed globulin (11S-type),"flaxseed (Linum usitatissimum, cv. Zhangya 2#)",11S globulin,Linum usitatissimum,protein_family_fraction,,,medium,Flax 11S-type globulin; no label
+flaxseed protein isolate,Linum usitatissimum,flaxseed protein isolate,Linum usitatissimum,isolate_or_concentrate,,,high,"Protein isolate, mixed composition"
+flaxseed protein isolate,"Linum usitatissimum (dehulled, Longya 13)",flaxseed protein isolate,Linum usitatissimum,isolate_or_concentrate,,,high,"Protein isolate, mixed composition"
+gelatin,bovine bone (commercial I),gelatin,Bos taurus,other,,,high,Denatured collagen product
+gelatin,bovine hide (commercial I),gelatin,Bos taurus,other,,,high,Denatured collagen product
+gelatin,chicken (broiler) stomach,gelatin,Gallus gallus,other,,,high,Denatured collagen product
+gelatin,fish skin (commercial I),gelatin,,other,,,high,Denatured collagen product
+gelatin,fish skin (commercial II),gelatin,,other,,,high,Denatured collagen product
+gelatin,goat skin (Korean native black),gelatin,Capra hircus,other,,,high,Denatured collagen product
+gelatin,porcine skin (commercial I),gelatin,Sus scrofa,other,,,high,Denatured collagen product
+gelatin,porcine skin (commercial II),gelatin,Sus scrofa,other,,,high,Denatured collagen product
+globulin,Lupinus albus,globulin fraction,Lupinus albus,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+globulin,Lupinus angustifolius,globulin fraction,Lupinus angustifolius,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+globulin,Pisum sativum (green pea),globulin fraction,Pisum sativum,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+globulin,Pisum sativum (yellow pea),globulin fraction,Pisum sativum,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+globulin,Vigna subterranea (Bambara groundnut),globulin fraction,Vigna subterranea,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+globulin fraction,Cicer arietinum (chickpea),globulin fraction,Cicer arietinum,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+globulin fraction,Pisum sativum (green pea),globulin fraction,Pisum sativum,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+glutelin,Lupinus albus,glutelin fraction,Lupinus albus,mixed_fraction,,,high,"Osborne glutelin fraction, several proteins"
+glutelin,Lupinus angustifolius,glutelin fraction,Lupinus angustifolius,mixed_fraction,,,high,"Osborne glutelin fraction, several proteins"
+glycinin,Glycine max,glycinin (11S globulin),Glycine max,protein_family_fraction,soy glycinin,,high,"Soy 11S glycinin, several subunits"
+glycinin,soybean,glycinin (11S globulin),Glycine max,protein_family_fraction,soy glycinin,,high,"Soy 11S glycinin, several subunits"
+glycinin,soybean (Glycine max var. Tsuru-no-ko),glycinin (11S globulin),Glycine max,protein_family_fraction,soy glycinin,,high,"Soy 11S glycinin, several subunits"
+glycinin,soybean (Glycine max),glycinin (11S globulin),Glycine max,protein_family_fraction,soy glycinin,,high,"Soy 11S glycinin, several subunits"
+glycinin (11S),Glycine max (soy),glycinin (11S globulin),Glycine max,protein_family_fraction,soy glycinin,,high,"Soy 11S glycinin, several subunits"
+"glycinin A3B4 (purified from mutant soybean line, native)",Glycine max,glycinin A3B4,Glycine max,single_protein,soy glycinin,P04347,medium,A3B4 subunit corresponds to glycinin G5
+green pea globulin,Pisum sativum,globulin fraction,Pisum sativum,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+helianthinin,Helianthus annuus,helianthinin (11S globulin),Helianthus annuus,protein_family_fraction,sunflower 11S,,high,Sunflower 11S helianthinin
+hemp 2S albumin,Cannabis sativa,2S albumin,Cannabis sativa,protein_family_fraction,,,medium,Hemp 2S albumin; no label
+hemp 2S albumin-enriched fraction,Cannabis sativa,2S albumin,Cannabis sativa,protein_family_fraction,,,medium,Hemp 2S albumin; no label
+hemp 7S globulin,Cannabis sativa,7S globulin,Cannabis sativa,protein_family_fraction,,,medium,Hemp 7S globulin; no label
+hemp edestin,Cannabis sativa,edestin (11S globulin),Cannabis sativa,protein_family_fraction,hemp edestin,,high,Hemp 11S edestin
+hemp protein isolate,Cannabis sativa,hemp protein isolate,Cannabis sativa,isolate_or_concentrate,,,high,"Protein isolate, mixed composition"
+lactoferrin,bovine,lactoferrin,Bos taurus,single_protein,lactoferrin,P24627,high,Bovine lactoferrin
+lactoferrin,human (milk),lactoferrin,Homo sapiens,single_protein,,,high,Human lactoferrin; no human sequence label
+lactoferrin,human (recombinant),lactoferrin (recombinant),Homo sapiens,recombinant_or_variant,,,high,Recombinant human lactoferrin; no human label
+leaf protein concentrates (six sources),six leafy biomass sources,RuBisCO-rich leaf protein concentrate,,isolate_or_concentrate,,,low,Pooled range over six unspecified sources
+legumin,Cicer arietinum,legumin (11S globulin),Cicer arietinum,protein_family_fraction,chickpea legumin,,high,Legumin 11S globulin
+legumin,Cicer arietinum (chickpea),legumin (11S globulin),Cicer arietinum,protein_family_fraction,chickpea legumin,,high,Legumin 11S globulin
+legumin,Pisum sativum,legumin (11S globulin),Pisum sativum,protein_family_fraction,pea legumin,,high,Legumin 11S globulin
+legumin,Pisum sativum (green pea),legumin (11S globulin),Pisum sativum,protein_family_fraction,pea legumin,,high,Legumin 11S globulin
+legumin,Vicia faba,legumin (11S globulin),Vicia faba,protein_family_fraction,faba legumin,,high,Legumin 11S globulin
+legumin,Vigna subterranea (Bambara groundnut),legumin (11S globulin),Vigna subterranea,protein_family_fraction,,,medium,Legumin 11S globulin; no same-species label
+legumin,blue lupin,legumin (11S globulin),Lupinus angustifolius,protein_family_fraction,,,medium,Legumin 11S globulin; no same-species label
+legumin,white lupin,legumin (11S globulin),Lupinus albus,protein_family_fraction,,,medium,Legumin 11S globulin; no same-species label
+legumin,white lupin / blue lupin,legumin (11S globulin),Lupinus albus / Lupinus angustifolius,protein_family_fraction,,,low,Species ambiguous lupin mix
+lentil albumin fraction,lentil,albumin fraction,Lens culinaris,mixed_fraction,,,high,"Osborne albumin fraction, several proteins"
+lentil globulin fraction,lentil,globulin fraction,Lens culinaris,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+lentil globulins,Lens culinaris,globulin fraction,Lens culinaris,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+lentil protein isolate,Lens culinaris,lentil protein isolate,Lens culinaris,isolate_or_concentrate,,,high,"Protein isolate, mixed composition"
+livetins,Gallus gallus (hen egg yolk),livetins,Gallus gallus,mixed_fraction,,,high,"Egg yolk water-soluble fraction, several proteins"
+livetins (IgY-rich water-soluble egg yolk fraction),Gallus gallus (hen),livetins,Gallus gallus,mixed_fraction,,,high,"Egg yolk water-soluble fraction, several proteins"
+lupin acid-soluble fraction (fraction 3),Lupinus luteus (AluProt-CGNA),lupin protein extract,Lupinus luteus,mixed_fraction,,,low,"Unspecified lupin fraction, several classes"
+lupin albumin fraction (BLAlb),blue lupin (Lupinus angustifolius),albumin fraction,Lupinus angustifolius,mixed_fraction,,,high,"Osborne albumin fraction, several proteins"
+lupin albumin fraction (WLAlb),white lupin (Lupinus albus),albumin fraction,Lupinus albus,mixed_fraction,,,high,"Osborne albumin fraction, several proteins"
+lupin alkaline extract (fraction 1),Lupinus luteus (AluProt-CGNA),lupin protein extract,Lupinus luteus,mixed_fraction,,,low,"Unspecified lupin fraction, several classes"
+lupin globulin fraction (BLGlo),blue lupin (Lupinus angustifolius),globulin fraction,Lupinus angustifolius,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+lupin globulin fraction (WLGlo),white lupin (Lupinus albus),globulin fraction,Lupinus albus,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+lupin glutelin fraction (BLGlu),blue lupin (Lupinus angustifolius),glutelin fraction,Lupinus angustifolius,mixed_fraction,,,high,"Osborne glutelin fraction, several proteins"
+lupin glutelin fraction (WLGlu),white lupin (Lupinus albus),glutelin fraction,Lupinus albus,mixed_fraction,,,high,"Osborne glutelin fraction, several proteins"
+lupin protein isolate,Lupinus albus,lupin protein isolate,Lupinus albus,isolate_or_concentrate,,,high,"Protein isolate, mixed composition"
+lupin protein isolate,Lupinus luteus (AluProt-CGNA),lupin protein isolate,Lupinus luteus,isolate_or_concentrate,,,high,"Protein isolate, mixed composition"
+"lupin protein isolate (AluProt-CGNA, fraction 2)",Lupinus luteus,lupin protein isolate,Lupinus luteus,isolate_or_concentrate,,,high,"Protein isolate, mixed composition"
+lysozyme,Gallus gallus,lysozyme C,Gallus gallus,single_protein,lysozyme,P00698,high,Hen egg-white lysozyme
+micellar casein,Bos taurus (cow),micellar casein,Bos taurus,isolate_or_concentrate,,,high,"Casein preparation, several caseins"
+micellar casein concentrate,bovine,micellar casein,Bos taurus,isolate_or_concentrate,,,high,"Casein preparation, several caseins"
+mung bean albumin,Vigna radiata,albumin fraction,Vigna radiata,mixed_fraction,,,high,"Osborne albumin fraction, several proteins"
+mung bean globulin,Vigna radiata,globulin fraction,Vigna radiata,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+napin,Brassica napus,2S albumin (napin),Brassica napus,protein_family_fraction,napin,,high,Rapeseed 2S napin
+napin,Brassica napus (cv. Alizze),2S albumin (napin),Brassica napus,protein_family_fraction,napin,,high,Rapeseed 2S napin
+napin,Brassica napus (rapeseed),2S albumin (napin),Brassica napus,protein_family_fraction,napin,,high,Rapeseed 2S napin
+ovalbumin,Gallus gallus,ovalbumin,Gallus gallus,single_protein,ovalbumin,P01012,high,Hen ovalbumin
+ovomucin,Gallus gallus,ovomucin,Gallus gallus,protein_family_fraction,ovomucin,,medium,Ovomucin subunit complex; label includes mucins
+ovomucin,chicken (Gallus gallus),ovomucin,Gallus gallus,protein_family_fraction,ovomucin,,medium,Ovomucin subunit complex; label includes mucins
+ovotransferrin,Gallus gallus,ovotransferrin,Gallus gallus,single_protein,ovotransferrin,P02789,high,Hen ovotransferrin
+ovotransferrin,chicken (egg white),ovotransferrin,Gallus gallus,single_protein,ovotransferrin,P02789,high,Hen ovotransferrin
+patatin,Solanum tuberosum,patatin,Solanum tuberosum,protein_family_fraction,patatin,,high,Potato patatin isoforms
+patatin (patatin-rich commercial isolate),Solanum tuberosum,patatin-rich potato isolate,Solanum tuberosum,isolate_or_concentrate,,,medium,Commercial isolate enriched in patatin
+pea albumin,Pisum sativum,albumin fraction,Pisum sativum,mixed_fraction,,,medium,"Osborne albumin fraction, several proteins"
+pea albumin (PA1+PA2 extract),Pisum sativum,pea albumin PA1+PA2 (2S albumin),Pisum sativum,protein_family_fraction,pea albumin,,medium,PA1 and PA2 albumins mixture
+pea albumin (PA1+PA2 mix),Pisum sativum,pea albumin PA1+PA2 (2S albumin),Pisum sativum,protein_family_fraction,pea albumin,,medium,PA1 and PA2 albumins mixture
+pea albumin PA1,Pisum sativum,pea albumin PA1,Pisum sativum,protein_family_fraction,pea albumin,,medium,PA1 albumin gene family
+pea albumin PA2,Pisum sativum,pea albumin PA2,Pisum sativum,protein_family_fraction,pea albumin,,medium,PA2 albumin
+pea albumin isolate (PA),Pisum sativum,albumin fraction,Pisum sativum,mixed_fraction,,,medium,"Osborne albumin fraction, several proteins"
+pea albumin-rich fraction,Pisum sativum,albumin fraction,Pisum sativum,mixed_fraction,,,medium,"Osborne albumin fraction, several proteins"
+pea albumin-rich fraction,Pisum sativum (pea),albumin fraction,Pisum sativum,mixed_fraction,,,medium,"Osborne albumin fraction, several proteins"
+pea globulin,Pisum sativum,globulin fraction,Pisum sativum,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+pea globulin-rich fraction,Pisum sativum,globulin fraction,Pisum sativum,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+pea globulin-rich fraction,Pisum sativum (pea),globulin fraction,Pisum sativum,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+pea legumin,Pisum sativum,legumin (11S globulin),Pisum sativum,protein_family_fraction,pea legumin,,high,Legumin 11S globulin
+pea protein concentrate,Pisum sativum,pea protein concentrate,Pisum sativum,isolate_or_concentrate,,,high,Pea concentrate
+pea protein concentrate,Pisum sativum (yellow pea),pea protein concentrate,Pisum sativum,isolate_or_concentrate,,,high,Pea concentrate
+"pea protein concentrate (PPCn, neutral extraction; globulins+albumins)",Pisum sativum,pea protein concentrate,Pisum sativum,isolate_or_concentrate,,,high,Pea concentrate
+pea protein concentrate (mildly fractionated),Pisum sativum (pea),pea protein concentrate,Pisum sativum,isolate_or_concentrate,,,high,Pea concentrate
+"pea protein concentrate (neutral extraction, PPCn; mainly globulins+albumins)",yellow pea (Pisum sativum),pea protein concentrate,Pisum sativum,isolate_or_concentrate,,,high,Pea concentrate
+pea protein isolate,Pisum sativum,pea protein isolate,Pisum sativum,isolate_or_concentrate,,,high,Pea isolate
+"pea protein isolate, isoelectric precipitation (PPIp; globulins)",Pisum sativum,pea protein isolate,Pisum sativum,isolate_or_concentrate,,,high,Pea isolate
+pea vicilin,Pisum sativum,vicilin (7S globulin),Pisum sativum,protein_family_fraction,pea vicilin,,high,Vicilin 7S globulin
+phaseolin (kidney bean globulin fraction),Phaseolus vulgaris (red kidney bean),phaseolin (7S globulin),Phaseolus vulgaris,protein_family_fraction,phaseolin,,high,Kidney bean phaseolin
+phosvitin,Gallus gallus,phosvitin,Gallus gallus,single_protein,phosvitin/vitellogenin,P02845,medium,Phosvitin is a Vitellogenin-2 cleavage product
+pomegranate seed albumin,Punica granatum (pomegranate seed),albumin fraction,Punica granatum,mixed_fraction,,,high,"Osborne albumin fraction, several proteins"
+pomegranate seed globulin,Punica granatum (pomegranate seed),globulin fraction,Punica granatum,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+pomegranate seed glutelin,Punica granatum (pomegranate seed),glutelin fraction,Punica granatum,mixed_fraction,,,high,"Osborne glutelin fraction, several proteins"
+pomegranate seed prolamin,Punica granatum (pomegranate seed),prolamin fraction,Punica granatum,mixed_fraction,,,high,"Osborne prolamin fraction, several proteins"
+potato protease inhibitors (PI-rich commercial isolate),Solanum tuberosum,potato protease inhibitor isolate,Solanum tuberosum,isolate_or_concentrate,,,medium,Inhibitor-rich commercial isolate
+potato protein isolate,Solanum tuberosum,potato protein isolate,Solanum tuberosum,isolate_or_concentrate,,,high,Isolate with patatin and inhibitors
+"potato protein isolate (Solanic 300, PPI)",Solanum tuberosum,potato protein isolate,Solanum tuberosum,isolate_or_concentrate,,,high,Isolate with patatin and inhibitors
+proglycinin,soybean (Glycine max),proglycinin A1aB1b,Glycine max,recombinant_or_variant,soy glycinin,P04776,medium,Recombinant A1aB1b proglycinin equals glycinin G1
+"proglycinin, all five recombinant species (E. coli)",Glycine max,proglycinin (recombinant),Glycine max,recombinant_or_variant,soy glycinin,,medium,Recombinant E. coli proglycinin subunits; same class and species
+radish leaf protein concentrate (RuBisCo-enriched),Raphanus sativus,RuBisCO-rich leaf protein concentrate,Raphanus sativus,isolate_or_concentrate,,,high,"Leaf concentrate, mixed composition"
+rapeseed protein mixture (napin:cruciferin 1:1),Brassica napus (rapeseed),cruciferin:napin mixture,Brassica napus,mixed_fraction,,,high,Defined blend of two rapeseed protein classes
+"recombinant bovine alphaS1-casein (rCN, crude fraction)","Bos taurus (recombinant, expressed in Komagataella phaffii)",alphaS1-casein (recombinant),Bos taurus,recombinant_or_variant,alphas1-casein,,medium,Recombinant bovine alphaS1-casein
+"recombinant bovine alphaS1-casein (rCN, purified)","Bos taurus (recombinant, expressed in Komagataella phaffii)",alphaS1-casein (recombinant),Bos taurus,recombinant_or_variant,alphas1-casein,P02662,medium,Recombinant bovine alphaS1-casein
+rice bran albumin,Oryza sativa (rice bran),albumin fraction,Oryza sativa,mixed_fraction,,,high,"Osborne albumin fraction, several proteins"
+rice bran globulin,Oryza sativa (rice bran),globulin fraction,Oryza sativa,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+rice bran glutelin,Oryza sativa (rice bran),glutelin fraction,Oryza sativa,mixed_fraction,,,high,"Osborne glutelin fraction, several proteins"
+rice bran prolamin,Oryza sativa (rice bran),prolamin fraction,Oryza sativa,mixed_fraction,,,high,"Osborne prolamin fraction, several proteins"
+rice bran protein concentrate,Oryza sativa (rice bran),rice bran protein concentrate,Oryza sativa,isolate_or_concentrate,,,high,"Protein concentrate, mixed composition"
+sesame albumin,Sesamum indicum,albumin fraction,Sesamum indicum,mixed_fraction,,,high,"Osborne albumin fraction, several proteins"
+sesame globulin,Sesamum indicum,globulin fraction,Sesamum indicum,mixed_fraction,,,high,"Osborne globulin fraction, several proteins"
+sodium caseinate,Bos taurus,caseinate,Bos taurus,isolate_or_concentrate,,,high,"Casein preparation, several caseins"
+sodium caseinate,Camelus dromedarius,caseinate,Camelus dromedarius,isolate_or_concentrate,,,high,"Casein preparation, several caseins"
+soy glycinin/beta-conglycinin mixture,Glycine max,glycinin/beta-conglycinin mixture,Glycine max,mixed_fraction,,,high,Two protein classes mixed
+soy protein (commercial reference),Glycine max,soy protein isolate,Glycine max,isolate_or_concentrate,,,high,Commercial soy isolate
+soy protein isolate,Glycine max,soy protein isolate,Glycine max,isolate_or_concentrate,,,high,Commercial soy isolate
+soy protein isolate (commercial control),Glycine max,soy protein isolate,Glycine max,isolate_or_concentrate,,,high,Commercial soy isolate
+soy protein isolate (commercial reference),Glycine max,soy protein isolate,Glycine max,isolate_or_concentrate,,,high,Commercial soy isolate
+"sunflower albumin (2S, SFA)",Helianthus annuus,2S albumin,Helianthus annuus,protein_family_fraction,sunflower 2S albumin,,medium,Sunflower 2S albumin
+sunflower protein isolate,Helianthus annuus,sunflower protein isolate,Helianthus annuus,isolate_or_concentrate,,,high,"Protein isolate, mixed composition"
+vicilin,Cicer arietinum,vicilin (7S globulin),Cicer arietinum,protein_family_fraction,,,medium,Vicilin 7S globulin; no same-species label
+vicilin,Cicer arietinum (chickpea),vicilin (7S globulin),Cicer arietinum,protein_family_fraction,,,medium,Vicilin 7S globulin; no same-species label
+vicilin,Pisum sativum,vicilin (7S globulin),Pisum sativum,protein_family_fraction,pea vicilin,,high,Vicilin 7S globulin
+vicilin,Pisum sativum (green pea),vicilin (7S globulin),Pisum sativum,protein_family_fraction,pea vicilin,,high,Vicilin 7S globulin
+vicilin,Vicia faba,vicilin (7S globulin),Vicia faba,protein_family_fraction,faba vicilin,,high,Vicilin 7S globulin
+vicilin,Vigna subterranea (Bambara groundnut),vicilin (7S globulin),Vigna subterranea,protein_family_fraction,,,medium,Vicilin 7S globulin; no same-species label
+vicilin,blue lupin,vicilin (7S globulin),Lupinus angustifolius,protein_family_fraction,,,medium,Vicilin 7S globulin; no same-species label
+vicilin,white lupin,vicilin (7S globulin),Lupinus albus,protein_family_fraction,,,medium,Vicilin 7S globulin; no same-species label
+vicilin,white lupin / blue lupin,vicilin (7S globulin),Lupinus albus / Lupinus angustifolius,protein_family_fraction,,,low,Species ambiguous lupin mix
+vicilin (beta-vignin),Vigna unguiculata,vicilin (7S globulin),Vigna unguiculata,protein_family_fraction,cowpea vicilin,,high,Vicilin 7S globulin
+whey protein,Bos taurus,whey protein,Bos taurus,mixed_fraction,,,high,"Whey, several protein classes"
+whey protein,Camelus dromedarius,whey protein,Camelus dromedarius,mixed_fraction,,,high,"Whey, several protein classes"
+whey protein (sweet whey),Bos taurus,whey protein,Bos taurus,mixed_fraction,,,high,"Whey, several protein classes"
+whey protein (sweet whey),Camelus dromedarius,whey protein,Camelus dromedarius,mixed_fraction,,,high,"Whey, several protein classes"
+whey protein isolate,bovine,whey protein isolate,Bos taurus,isolate_or_concentrate,,,high,"Whey isolate, several proteins"
+whey protein isolate (BLG-rich),Bos taurus (whey protein isolate),whey protein isolate,Bos taurus,isolate_or_concentrate,,,medium,"BLG-rich whey isolate, not pure"
+whole casein,bovine,whole casein,Bos taurus,mixed_fraction,,,high,All caseins together
+11S globulin (legumin),Vicia faba,legumin (11S globulin),Vicia faba,protein_family_fraction,faba legumin,,high,added by hand after final digitising batches
+7S globulin (vicilin),Vicia faba,vicilin (7S globulin),Vicia faba,protein_family_fraction,faba vicilin,,high,added by hand after final digitising batches
+albumin,Pisum sativum,albumin fraction,Pisum sativum,mixed_fraction,,,high,added by hand after final digitising batches
+"collagen (type I, skin)",Takifugu flavidus,collagen type I,Takifugu flavidus,other,,,high,added by hand after final digitising batches
+conalbumin (ovotransferrin),Gallus gallus (egg white),ovotransferrin,Gallus gallus,single_protein,ovotransferrin,,high,added by hand after final digitising batches
+fava bean protein isolate,Vicia faba,protein isolate,Vicia faba,isolate_or_concentrate,,,high,added by hand after final digitising batches
+lupin protein isolate,Lupinus angustifolius (blue lupin),protein isolate,Lupinus angustifolius,isolate_or_concentrate,,,high,added by hand after final digitising batches
+lupin protein isolate (commercial),Lupinus angustifolius (blue lupin),protein isolate,Lupinus angustifolius,isolate_or_concentrate,,,high,added by hand after final digitising batches
+pomegranate seed albumin fraction,Punica granatum,albumin fraction,Punica granatum,mixed_fraction,,,high,added by hand after final digitising batches
+pomegranate seed crude protein extract,Punica granatum,crude protein extract,Punica granatum,mixed_fraction,,,high,added by hand after final digitising batches
+pomegranate seed globulin fraction,Punica granatum,globulin fraction,Punica granatum,mixed_fraction,,,high,added by hand after final digitising batches
+pomegranate seed glutelin fraction,Punica granatum,glutelin fraction,Punica granatum,mixed_fraction,,,high,added by hand after final digitising batches
+pomegranate seed prolamin fraction,Punica granatum,prolamin fraction,Punica granatum,mixed_fraction,,,high,added by hand after final digitising batches
+soy 7S/11S globulin mixture (11S-30),Glycine max,7S/11S globulin mixture,Glycine max,mixed_fraction,,,high,added by hand after final digitising batches
+soy 7S/11S globulin mixture (11S-45),Glycine max,7S/11S globulin mixture,Glycine max,mixed_fraction,,,high,added by hand after final digitising batches
+soy 7S/11S globulin mixture (11S-90),Glycine max,7S/11S globulin mixture,Glycine max,mixed_fraction,,,high,added by hand after final digitising batches

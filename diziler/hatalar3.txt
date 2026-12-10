@@ -1,0 +1,1 @@
+ek aramada kayit yok: hemp edestin ((protein_name:edestin) AND (organism_id:3483))

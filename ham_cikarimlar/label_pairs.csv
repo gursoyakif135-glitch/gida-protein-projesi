@@ -1,0 +1,255 @@
+protein,species,n,purity,example_doi,notes
+Bambara globulin,Vigna subterranea (Bambara groundnut),3,89,10.1111/ijfs.17254,"Globulin = salt-extracted mixed fraction, approx. 70% vicilin plus some legumin. Value stated in text only; supernatant after centrifugation was heated so actua"
+Beetroot leaf protein concentrate (RuBisCO-rich),Beta vulgaris subsp. vulgaris (beetroot leaves),7,87.8,10.1016/j.lwt.2023.114962,"mean +- SD, n=3; LPC mixture; Table 2 checked against rendered page"
+C-phycocyanin,"Arthrospira (spirulina), presumed",2,,10.1016/j.foodhyd.2025.111798,PC-Urea 0 M control (no urea); color-active content 38.4 w/w%; value given with ~ in text
+C-phycocyanin,Arthrospira platensis,5,77.8;79.1;83.7,10.3390/foods11091296,"purity_pct = Kjeldahl protein content of freeze-dried powder (Table 1); extraction swelling (S-CP); CP content 10.9-15.3 wt%, A620/A280 purity 1.66 for HPCD-CP;"
+Kale leaf protein concentrate (RuBisCO-rich),Brassica oleracea var. sabellica,7,72.2,10.1016/j.lwt.2023.114962,"mean +- SD, n=3; LPC mixture; Table 2 checked against rendered page"
+Lucerne leaf protein concentrate (RuBisCO-rich),Medicago sativa,7,67.2,10.1016/j.lwt.2023.114962,"mean +- SD, n=3; LPC mixture; Table 2 checked against rendered page"
+Mangold leaf protein concentrate (RuBisCO-rich),Beta vulgaris subsp. vulgaris var. cicla,7,83.4,10.1016/j.lwt.2023.114962,"mean +- SD, n=3; LPC mixture; Table 2 checked against rendered page"
+"RuBisCO (spinach, acid-precipitation/alkaline redispersion RA)",Spinacia oleracea,1,90.7,10.1016/j.foodhyd.2024.110783,"Harsher extraction; purity = protein content. pH 7 only, no pH profile."
+"RuBisCO (spinach, ultrafiltration extract RU)",Spinacia oleracea,1,78.6,10.1016/j.foodhyd.2024.110783,Purity = protein content (not RuBisCO purity).
+RuBisCO-enriched duckweed protein concentrate,Lemna gibba,1,67.2,10.1021/acsfoodscitech.1c00009,Purity = % protein on dry matter (Dumas N x5.8). Solubility plotted relative to maximum in Fig. 5; 100% reference not defined clearly. pI from curve ~5; minimum
+"RuBisCO-rich grass protein concentrate, acid-precipitated",Lolium perenne (New Zealand ryegrass),2,54.69,10.3390/foods10020331,Authors state concentrate is NOT purified RuBisCO (protein N x5.83). Low purity; ATP synthase etc. possible. Full pH curve only in Fig. 3. pH 10/12 values state
+"RuBisCO-rich grass protein concentrate, enzyme-treated",Lolium perenne (New Zealand ryegrass),4,44,10.3390/foods10020331,Authors state concentrate is NOT purified RuBisCO (protein N x5.83). Low purity; ATP synthase etc. possible. Full pH curve only in Fig. 3. pH 10/12 values state
+RuBisCO-rich leaf soluble protein concentrate (LSPC),Beta vulgaris (sugar beet leaves),4,69.3,10.18174/421994,LSPC dispersion; purity_pct = total protein w/w db (N x 5.23); soy isolate 27% under same conditions; ionic strength given as I=0.01 M (ionic species not stated
+RuBisCO-rich legume grass protein concentrate LGT1,legume grass (not specified further),6,66.19,10.1007/s11947-026-04220-5,"Not purified RuBisCO (concentrate). +/-0.09; minimum, Fig. 3A shows pH 3-8; native condition solvent not stated"
+RuBisCO-rich legume grass protein concentrate LGT2,legume grass (not specified further),6,66.61,10.1007/s11947-026-04220-5,"Not purified RuBisCO (concentrate). +/-0.81; minimum, Fig. 3A"
+Rubisco,Spinacia oleracea,10,78.6,10.1016/j.foodhyd.2024.110783,"RU sample = ultrafiltration Rubisco extract, 78.6% protein; SDS-PAGE shows large (~50 kDa) and small (~15 kDa) subunits as main bands, Rubisco share of protein "
+"Rubisco (RU, ultrafiltration)",spinach (Spinacia oleracea),4,78.6,10.1016/j.foodhyd.2024.110783,"RU = mildly extracted native Rubisco; RA (alkali-treated, denatured) series skipped"
+Rubisco-enriched leaf protein concentrate (BrLPC),Brassica oleracea var. italica (broccoli),1,70.92 (amino acid basis),10.1016/j.foodhyd.2024.109887,Table 2 (checked on page); dried powder; enthalpy 7.09 ± 0.48 J/g protein; Rubisco 66.94% of proteins by proteomics. Extraction used ultrasound (sonication of l
+Rubisco-enriched leaf protein concentrate (CbLPC),cabbage (Brassicaceae),1,71.28 (amino acid basis),10.1016/j.foodhyd.2024.109887,Table 2 (checked on page); dried powder; enthalpy 7.12 ± 0.34 J/g protein; Rubisco 66.94% of proteins by proteomics. Extraction used ultrasound (sonication of l
+Rubisco-enriched leaf protein concentrate (RaLPC),radish (Brassicaceae),1,70.98 (amino acid basis),10.1016/j.foodhyd.2024.109887,Table 2 (checked on page); dried powder; enthalpy 2.16 ± 0.12 J/g protein; Rubisco 66.94% of proteins by proteomics. Extraction used ultrasound (sonication of l
+"Rubisco-enriched leaf protein concentrates (BrLPC, CbLPC, RaLPC; range over the three)","Brassicaceae (broccoli, cabbage, radish)",4,"70.92 (BrLPC) / 71.28 (CbLPC) / 70.98 (RaLPC), based on amino acid profile",10.1016/j.foodhyd.2024.109887,Stated jointly for the three LPCs; IEP also stated as about pH 4. Per-species curves only in Fig 2A.
+Spinach leaf protein concentrate (RuBisCO-rich),Spinacia oleracea,7,80.8,10.1016/j.lwt.2023.114962,"mean +- SD, n=3; LPC mixture; Table 2 checked against rendered page"
+Sugarbeet leaf protein concentrate (RuBisCO-rich),Beta vulgaris subsp. vulgaris var. Lombok (sugarbeet leaves),7,75.9,10.1016/j.lwt.2023.114962,"mean +- SD, n=3; LPC mixture; Table 2 checked against rendered page"
+albumin,Lupinus albus,5,81.04,10.1002/sfp2.70062,WLAlb: white lupin albumin (water-soluble supernatant after dialysis of 2% NaCl extract). Table 3 caption says WLPI/BLPI but columns are the six fractions. Mean
+albumin,Lupinus angustifolius,6,65.98,10.1002/sfp2.70062,BLAlb: blue lupin albumin. Table 3 caption says WLPI/BLPI but columns are the six fractions. Mean +/- SD reported (SD 11.72).
+albumin,Pisum sativum (green pea),29,95.84,,sample code PA; mean±SD; values >100% as printed; page image checked (Table 2)
+albumin,Pisum sativum (yellow pea),12,52.0,10.1016/j.foodhyd.2021.107456,Td=peak temperature; Tonset 81.8±0.0 C; dH 1.8±0.1 J/g protein; text says GLB-RF Td 82.3 and PPC 85 C; Table 2 page image checked
+alpha-lactalbumin,Bos taurus,4,85;89,10.3390/foods10092231,native reference of a resolubilisation study; pH of DSC sample not recorded (DIW)
+alpha-lactalbumin,Bos taurus (cow),3,89.88,,"Table 2 25C column = unheated control; verified against rendered page 26. Bovine Ala-B, apo-form; Table letters like 'ba' are Tukey/homogeneous-subset markers. "
+alpha-lactalbumin,Camelus dromedarius,4,91.2,10.1016/j.foodhyd.2021.107470,camel origin; +-SD given in text
+alpha-lactalbumin,Camelus dromedarius (camel),3,76.0,,Table 2 25C column = unheated control; verified against rendered page 26. Protein conc is the 2 g/L stock before oil addition. Camel apo-form alpha-lactalbumin 
+alpha-lactalbumin,bovine,3,89.9,,"diamond with line through it; protein purity = protein content by N x 6.38 (camel, purified by UF) / USP standard (bovine, 898.8 g/kg); stock 2 g/L, heated 15 m"
+alpha-lactalbumin,camel,3,76,,"diamond fully visible; protein purity = protein content by N x 6.38 (camel, purified by UF) / USP standard (bovine, 898.8 g/kg); stock 2 g/L, heated 15 min at 2"
+alphas1-casein,"Bos taurus (recombinant, K. phaffii)",5,29;72;74,10.1016/j.lwt.2026.120190,"recombinant alphas1-casein genetic variant A expressed in Komagataella phaffii (yeast), unphosphorylated, minor O-glycosylation; native bovine comparison not me"
+alphas1-casein,"Bos taurus (recombinant, bacterial host)",4,91.46;96.4,10.1016/j.jcis.2026.140130,"recombinant alphas1-casein variant B (RCB), bacterial host (host species not named in text), lacks phosphorylation; no native bovine alphas1-casein measured in "
+amaranth 11S globulin,Amaranthus hypochondriacus,13,95,10.3390/foods12030461,solubility there 8%; pI not given numerically
+arachin,Arachis hypogaea,19,82.05,10.1016/j.fochx.2024.101390,untreated control; purity = protein content N x 5.46
+arachin,Arachis hypogaea (peanut),2,,10.1016/j.lwt.2020.109790,"Non-ultrasound control sample (paper calls it alkali soluble/acid precipitation control, but Methods describe ammonium-sulfate fractionation without ultrasound)"
+banana peel albumin,Musa (banana peel),4,,10.1016/j.fochx.2022.100205,off-group Osborne fraction; purity not stated
+banana peel globulin,Musa (banana peel),4,,10.1016/j.fochx.2022.100205,off-group Osborne fraction; purity not stated
+banana peel glutelin,Musa (banana peel),4,,10.1016/j.fochx.2022.100205,off-group Osborne fraction; purity not stated
+banana peel prolamin,Musa (banana peel),4,,10.1016/j.fochx.2022.100205,off-group Osborne fraction; purity not stated
+beta-casein,Bos taurus,10,72.4;98,10.1016/j.foodhyd.2021.107470,bovine origin; +-SD given in text
+beta-casein,Bos taurus (Holstein milk),11,72.4,10.1016/j.lwt.2020.110842,native bovine comparator; Table 3 read from rendered page 7; +/-1.9
+beta-casein,Bos taurus (Holstein),6,80.86;82.33,10.1111/1471-0307.70105,"A1 beta-casein genetic variant (native, purified from milk; differs His/Pro at position 67). Purity is protein content of powder; RP-HPLC beta-CN 2.92 mg/mL and"
+beta-casein,Bos taurus (cow),7,84.44;93-96,10.1016/j.fochx.2025.102543,"CBCN; purity RP-HPLC 84.44/91.97 (cow/goat), Kjeldahl beta-CN content 80.52%; solution in 0.1 M PBS pH 7.2-7.6 at 5 mg/mL stock, assay pH/conc for this property"
+beta-casein,"Bos taurus (milk, Sigma C6905)",9,>=98,10.1016/j.foodhyd.2025.111797,"native comparator; native sample dissolved and heated 70C 10 min as part of sample prep (Sec 2.2.1.2); value from text, Fig. 3 shows the curve; methods list pH "
+beta-casein,"Bos taurus A2 (recombinant, microbial host not named; Fermify GmbH precision fermentation)",10,>=75,10.1016/j.foodhyd.2025.111797,"recombinant bovine beta-casein A2 variant, microbial host (not named), no phosphorylation expected; purity min 75%, impurities may affect results; supplied as a"
+beta-casein,Camelus dromedarius,10,81.5,10.1016/j.foodhyd.2021.107470,camel origin; +-SD given in text
+beta-casein,Camelus dromedarius (milk),12,81.5,10.1016/j.lwt.2020.110842,camel beta-casein (cold-extracted native); Table 3 read from rendered page 7; +/-0.5
+beta-casein,Capra hircus (goat),10,63.8;91.97,10.1016/j.fochx.2025.102543,"GBCN; purity RP-HPLC 84.44/91.97 (cow/goat), Kjeldahl beta-CN content 76.84%; solution in 0.1 M PBS pH 7.2-7.6 at 5 mg/mL stock, assay pH/conc for this property"
+beta-casein,bovine,33,">=98 (supplier, Sigma C6905)",10.1016/j.foodhyd.2025.111797,blue square centroid; x is plotted pH (axis-calibrated)
+beta-casein,cow (milk beta-casein; species implied bovine),1,>98,10.3389/frsfm.2022.1008965,"read via WebFetch summary; unit is retention of foam volume, not standard foam stability; 5 g/L"
+beta-casein (A2 fraction),goat,3,,10.5851/kosfa.2017.37.6.940,"1 g in 100 mL water, pH adjusted with HCl/NaOH, stirred 1 h; no added salt; fraction enriched not pure"
+beta-conglycinin,Glycine max,12,82.37;93.32;~60,10.3390/gels8020079,pH not stated in summary; paper DOI unverified
+beta-lactoglobulin,Bos taurus,83,85;94.0 ± 1.1;94.6 ± 1.2;95,10.1016/j.foodhyd.2020.105981,Table 1 (checked against rendered page 4). Table 1a row 0.1%; identical to Table 1b pH 7.0 row so pH 7.0.
+beta-lactoglobulin,"Bos taurus (milk, Sigma)",1,,10.1007/s12033-016-9960-z,native comparator for recombinant L1A/I2S BLG in same paper
+beta-lactoglobulin,"Bos taurus (milk, variant A)",3,~90,10.1016/j.foodhyd.2025.111192,native milk-derived beta-lactoglobulin variant A (mβ-LG A); reference native comparator for fermentation-derived fβ-LG A; +/-0.5; Table 2 checked against render
+beta-lactoglobulin,"Bos taurus (milk, variant B)",3,~90,10.1016/j.foodhyd.2025.111192,native milk-derived beta-lactoglobulin variant B (mβ-LG B); +/-0.2; Table 2 checked against rendered page 4
+beta-lactoglobulin,"Bos taurus (milk, variant C)",3,~90,10.1016/j.foodhyd.2025.111192,native milk-derived beta-lactoglobulin variant C (mβ-LG C); +/-0.2; Table 2 checked against rendered page 4
+beta-lactoglobulin,"Bos taurus (recombinant, E. coli Origami B(DE3))",1,<=90,10.1007/s12033-016-9960-z,"recombinant bovine BLG isoform B, host E. coli Origami B (DE3) co-expressing DsbC; variant L1A/I2S (sBlgB#2) to allow Met0 cleavage; native comparator Sigma mil"
+beta-lactoglobulin,"Bos taurus sequence (isoform A, modified N-terminus) expressed in Pichia pastoris",2,22.4 ± 0.2;67.1 ± 0.7,10.1007/s11947-024-03414-z,"RECOMBINANT, host Pichia pastoris (yBLG), natural isoform A with N-terminal modification AKEEGVSLEKR and truncated forms; 22.4% protein, 53% carbohydrate (manna"
+beta-lactoglobulin,"Bos taurus variant A (recombinant, Komagataella phaffii = Pichia pastoris)",9,80-90,10.1016/j.foodhyd.2025.111192,"recombinant fβ-LG variant A with N-terminal extension: EAEA 53%, AEA 8%, A 26%, other 13%; sample fβ-LG PS; protein 80-90 wt% of powder, mannans <3.17 wt% pre-d"
+beta-lactoglobulin,bovine,1,90,10.3390/molecules24112151,protein conc given as 50 uM; buffer molarity not stated; mixed variants A/B
+beta-lactoglobulin,bovine sequence (recombinant),4,,10.1016/j.foodhyd.2026.113645,recombinant BLG isoform B (resembles bovine BLG B) produced in E. coli Origami B(DE3); wild-type sequence. Table 1 checked against rendered page 3. Values origi
+beta-lactoglobulin (isoform A),Bos taurus,5,94.6,10.1007/s11947-024-03414-z,grey square marker centroid; x is protein conc mg/mL (protein_conc_pct = mg/mL /10); same bBLG A data re-plotted in Fig. 6B
+beta-lactoglobulin (isoform B),Bos taurus,5,94.0,10.1007/s11947-024-03414-z,green circle marker centroid; x in mg/mL; same bBLG B data re-plotted in Fig. 3B (green diamonds)
+beta-lactoglobulin (recombinant variant),"Bos taurus sequence, expressed in E. coli",8,>90,10.1007/s11947-024-03414-z,"recombinant, E. coli-expressed, purified; teal square; x in mg/mL (recombinant conc. corrected for dilution per paper); points at 0.1 and 0.25 mg/mL skipped (ov"
+beta-lactoglobulin (recombinant),"Bos taurus sequence, expressed in Pichia pastoris",5,72,10.1007/s11947-024-03414-z,"recombinant, purple circle centroid; yBLG has modified N-terminus, ~72 wt% BLG (67.1 measured), enriched not pure; x in mg/mL"
+"beta-lactoglobulin (recombinant, precision-fermentation) cysteine variant rBLG-C","bovine BLG B sequence, recombinant (host per paper)",4,,10.1016/j.foodhyd.2026.113645,"x_value in g/L; protein_conc_pct = g/L/10; recombinant; variant with edited cysteines (rBLG-SH free thiol, -SS outer disulphide, -C no cysteines); figure adapte"
+"beta-lactoglobulin (recombinant, precision-fermentation) cysteine variant rBLG-SH","bovine BLG B sequence, recombinant (host per paper)",3,,10.1016/j.foodhyd.2026.113645,"x_value in g/L; protein_conc_pct = g/L/10; recombinant; variant with edited cysteines (rBLG-SH free thiol, -SS outer disulphide, -C no cysteines); figure adapte"
+"beta-lactoglobulin (recombinant, precision-fermentation) cysteine variant rBLG-SS","bovine BLG B sequence, recombinant (host per paper)",3,,10.1016/j.foodhyd.2026.113645,"x_value in g/L; protein_conc_pct = g/L/10; recombinant; variant with edited cysteines (rBLG-SH free thiol, -SS outer disulphide, -C no cysteines); figure adapte"
+"beta-lactoglobulin (recombinant, precision-fermentation) wild-type like","bovine BLG B sequence, recombinant (host per paper)",2,,10.1016/j.foodhyd.2026.113645,x_value in g/L; protein_conc_pct = g/L/10; recombinant; figure adapted from Hoppenreijs 2024; marker centroid; y axis calibrated from label glyph centres (no ti
+blue lupin protein isolate,Lupinus angustifolius,4,85.1;92.1,10.1016/j.crfs.2025.101242,"LPI-7 (NS 18-14); peak 2 (alpha-conglutin); protein by Dumas N x 6.25 (wet basis); whole isolate; hydration water only, no buffer"
+bovine whole casein,Bos taurus (cow),4,,10.5851/kosfa.2017.37.6.940,"control: bovine whole casein (Sigma), name protein=bovine whole casein"
+broccoli leaf protein concentrate (RuBisCo-enriched),Brassica oleracea var. italica,8,70.92,10.1016/j.foodhyd.2024.109887,"triangle marker bbox centre via colour mask; y calibrated on gridline rows (axis ticks not detectable), rmse 0.02"
+cabbage leaf protein concentrate (RuBisCo-enriched),Brassica oleracea var. capitata,9,71.28,10.1016/j.foodhyd.2024.109887,"triangle marker bbox centre via colour mask; y calibrated on gridline rows (axis ticks not detectable), rmse 0.02"
+chickpea albumin,Cicer arietinum,2,,10.3390/polym15010110,"IP close to 4.5 for all fractions (TE, ALB, GLO, GLU) per text"
+chickpea albumin fraction,chickpea,3,55.5,10.1016/j.foodhyd.2024.110792,albumin fraction; purity Dumas N x5.7
+chickpea globulin,Cicer arietinum,11,89.01,10.1016/j.foodhyd.2021.107165,"CG fraction; protein content 89.01% (N x 6.25, Table 1). SEC composition: 11.79% aggregates, 47.35% legumin, 40.87% vicilin (SEC). Native (freeze-dried, not hea"
+chickpea globulin fraction,chickpea,5,79.7,10.1016/j.foodhyd.2024.110792,globulin fraction = legumin+vicilin mix; purity Dumas N x5.7
+chickpea globulins,Cicer arietinum,3,,10.1016/j.foodhyd.2025.111245,"globulin extract (protein 79.7-88.6 wt% across the three globulin extracts, per-sample value in suppl. Table S1 not available); chickpea globulin extract; Table"
+chickpea glutelin,Cicer arietinum,2,,10.3390/polym15010110,glutelin fraction
+chickpea protein isolate,Cicer arietinum,14,66.5,10.1016/j.foodhyd.2025.111245,"whole protein extract used as control next to globulin fraction (globulins plus albumins plus starch/fibre; protein 66.5-85.2 wt% across extracts, chickpea 66.5"
+collagen,fish scale (silver carp),1,,10.3390/foods11192985,native collagen from scales
+collagen,fish skin (Sakhalin taimen),1,,10.17113/ftb.58.04.20.6734,untreated collagen; 'approx.' in text
+collagen,fish skin (pufferfish Takifugu flavidus),1,,10.3390/md17010025,native collagen
+collagen,"fish skin (southern catfish, fed cooked food)",1,,10.3390/foods13182901,catfish fed cooked food
+collagen,"fish skin (southern catfish, fed raw food)",1,,10.3390/foods13182901,native-extracted pepsin-soluble collagen; catfish fed raw food
+conarachin,Arachis hypogaea,1,86.23,10.1016/j.fochx.2024.101390,untreated control (abstract); purity = protein content N x 5.46
+conarachin,Arachis hypogaea (peanut),2,,10.1016/j.lwt.2020.109790,"Non-ultrasound control sample (paper calls it alkali soluble/acid precipitation control, but Methods describe ammonium-sulfate fractionation without ultrasound)"
+cruciferin,Brassica napus,7,80.2;>99,10.3390/plants5030036,enthalpy 1.1 J/g; no peak at pH 3.2
+cruciferin,Brassica napus (cv. Alizze),10,80.2,10.1016/j.jcis.2024.02.030,Cruciferin-rich extract (12S globulin); contains ~3.8% napin by SEC; remaining mass includes lipids (oleosomes) per text. Table 1 (rendered page checked). SD 2.
+cruciferin,Brassica napus (rapeseed),3,80.2,10.1016/j.foodhyd.2022.108300,Native-like mild-extraction cruciferin isolate; paper contrasts with 21.5% for acid-precipitated cruciferin from another study (not recorded). Temp of stirring 
+cruciferin:napin mixture 1:1,Brassica napus,2,,10.1016/j.foodhyd.2022.108300,"bar top, outlined bars; mixture of cruciferin and napin isolates at C:N w/w ratio; Fig10A text gives only 400-420 for mixtures"
+cruciferin:napin mixture 1:3,Brassica napus,2,,10.1016/j.foodhyd.2022.108300,"bar top, outlined bars; mixture of cruciferin and napin isolates at C:N w/w ratio; Fig10A text gives only 400-420 for mixtures"
+cruciferin:napin mixture 3:1,Brassica napus,2,,10.1016/j.foodhyd.2022.108300,"bar top, outlined bars; mixture of cruciferin and napin isolates at C:N w/w ratio; Fig10A text gives only 400-420 for mixtures"
+edestin (hemp 11S-enriched fraction),Cannabis sativa,1,87.23,10.3390/molecules27031059,Range 30-60% stated jointly for hemp protein isolate and 11S at pH 3.0; falls significantly at pH 5.0-9.0 (no number). Protein purity from Table 1 proximate ana
+egg white,Gallus gallus,1,,10.1002/fsn3.676,"Only the egg-white control is in scope (paper is about skipjack tuna roe concentrates, not in group). pH of unadjusted control dispersion not stated. Full pH 2-"
+egg white protein (reference),Gallus gallus,2,84.2,10.1016/j.lwt.2023.114962,reference protein; EEST; conc 0.1 mg/ml; whole egg white isolate
+faba bean albumin fraction,faba bean,3,59.7,10.1016/j.foodhyd.2024.110792,albumin fraction; purity Dumas N x5.7
+faba bean globulin,Vicia faba,3,84-86,10.1016/j.foodhyd.2025.111546,native control; whole globulin fraction (legumin+vicilin)
+faba bean globulin fraction,faba bean,4,85.2,10.1016/j.foodhyd.2024.110792,globulin fraction = legumin+vicilin mix; purity Dumas N x5.7
+faba bean globulins,Vicia faba,3,,10.1016/j.foodhyd.2025.111245,"globulin extract (protein 79.7-88.6 wt% across the three globulin extracts, per-sample value in suppl. Table S1 not available); faba bean globulin extract rich "
+faba bean protein isolate,Vicia faba,14,78.9,10.1016/j.foodhyd.2025.111245,"whole protein extract used as control next to globulin fraction (globulins plus albumins plus starch/fibre; protein 66.5-85.2 wt% across extracts, chickpea 66.5"
+flaxseed albumin,"Linum usitatissimum (dehulled, Longya 13)",1,90.49,10.3390/foods11131820,crude protein by table 1; value is called pi (pressure) in paper; initial value at t=0 of 3600 s run
+"flaxseed albumin (conlinin, 2S)","flaxseed (Linum usitatissimum, cv. Zhangya 2#)",6,87.22 +/- 0.60,10.1016/j.jcis.2026.140820,Fig. 4b; value stated in text.
+flaxseed globulin,"Linum usitatissimum (dehulled, Longya 13)",1,93.28,10.3390/foods11131820,crude protein by table 1; value is called pi (pressure) in paper; initial value at t=0 of 3600 s run
+flaxseed globulin (11S-type),"flaxseed (Linum usitatissimum, cv. Zhangya 2#)",5,96.71 +/- 0.57,10.1016/j.jcis.2026.140820,"Bar chart Fig. 4b; value stated in text. Dissolved in ultrapure water, pH adjusted with HCl."
+flaxseed protein isolate,Linum usitatissimum,2,91.41,10.3390/foods11131820,whole isolate control next to FG and FA; fractions given only as relative changes (FG +20.92%)
+flaxseed protein isolate,"Linum usitatissimum (dehulled, Longya 13)",3,91.41,10.3390/foods11131820,crude protein by table 1; value is called pi (pressure) in paper; initial value at t=0 of 3600 s run
+gelatin,bovine bone (commercial I),5,,10.5851/kosfa.2022.e58,gelatin by source; mean of replicates; goat = alkali pre-treated hot-water extract 59.5C 3 h
+gelatin,bovine hide (commercial I),5,,10.5851/kosfa.2022.e58,gelatin by source; mean of replicates; goat = alkali pre-treated hot-water extract 59.5C 3 h
+gelatin,chicken (broiler) stomach,2,,10.3390/foods12010127,mean over 9 experimental extraction conditions; range 25-439 Bloom by exp
+gelatin,fish skin (commercial I),5,,10.5851/kosfa.2022.e58,gelatin by source; mean of replicates; goat = alkali pre-treated hot-water extract 59.5C 3 h
+gelatin,fish skin (commercial II),4,,10.5851/kosfa.2022.e58,gelatin by source; mean of replicates; goat = alkali pre-treated hot-water extract 59.5C 3 h
+gelatin,goat skin (Korean native black),6,,10.5851/kosfa.2022.e58,gelatin by source; mean of replicates; goat = alkali pre-treated hot-water extract 59.5C 3 h
+gelatin,porcine skin (commercial I),5,,10.5851/kosfa.2022.e58,gelatin by source; mean of replicates; goat = alkali pre-treated hot-water extract 59.5C 3 h
+gelatin,porcine skin (commercial II),5,,10.5851/kosfa.2022.e58,gelatin by source; mean of replicates; goat = alkali pre-treated hot-water extract 59.5C 3 h
+globulin,Lupinus albus,5,88.23,10.1002/sfp2.70062,"WLGlo: white lupin globulin (salt-soluble, 2% NaCl extract, dialysed, water-insoluble precipitate). Table 3 caption says WLPI/BLPI but columns are the six fract"
+globulin,Lupinus angustifolius,7,80.47,10.1002/sfp2.70062,BLGlo: blue lupin globulin. Table 3 caption says WLPI/BLPI but columns are the six fractions. Mean +/- SD reported (SD 1.34).
+globulin,Pisum sativum (green pea),30,91.49,,sample code PG; mean±SD; values >100% as printed; page image checked (Table 2)
+globulin,Pisum sativum (yellow pea),11,86.3,10.1016/j.foodhyd.2021.107456,Td=peak temperature; Tonset 72.5±0.2 C; dH 8.6±0.4 J/g protein; text says GLB-RF Td 82.3 and PPC 85 C; Table 2 page image checked
+globulin,Vigna subterranea (Bambara groundnut),1,89,10.1111/ijfs.17254,"bar top = centre of top outline; purity from protein content in text (globulin extract 89%, vicilin 93%, legumin 67%)"
+globulin fraction,Cicer arietinum (chickpea),24,89.01,10.1016/j.foodhyd.2021.107165,fraction CG; native freeze-dried fraction; AE-IEP; protein content 89.01% (Table 1); marker centre y=432.5px in crop
+globulin fraction,Pisum sativum (green pea),24,93.41,10.1016/j.foodhyd.2021.107165,fraction PG; native freeze-dried fraction; AE-IEP; protein content 93.41% (Table 1); marker centre y=315.6px in crop
+glutelin,Lupinus albus,6,73.94,10.1002/sfp2.70062,WLGlu: white lupin glutelin (0.05 M NaOH extract of residue). Table 3 caption says WLPI/BLPI but columns are the six fractions. Mean +/- SD reported (SD 27.20).
+glutelin,Lupinus angustifolius,6,81.39,10.1002/sfp2.70062,BLGlu: blue lupin glutelin. Table 3 caption says WLPI/BLPI but columns are the six fractions. Mean +/- SD reported (SD 22.70).
+glycinin,Glycine max,12,>95,10.18174/194046,"Ch.2 sec 3.1; ionic strength I=0.5 buffer, salt mM not stated as NaCl; read via fetch summary"
+glycinin,soybean,2,82.99,10.1016/j.lwt.2023.115368,Untreated control 11S (+/-86.8 SD). Unit not stated explicitly in text (surface hydrophobicity index). Values for heated/thermosonicated samples not recorded.
+glycinin,soybean (Glycine max var. Tsuru-no-ko),1,,,Lowest conc. giving self-supporting gel (heating times 5-20 min tested; at 2.5% 10 min gave gel-like non-self-supporting material). Protein purity not stated. D
+glycinin,soybean (Glycine max),24,94.5;95;96.4,10.3390/molecules25040875,11S globulin untreated control; WebFetch summary
+glycinin (11S),Glycine max (soy),2,,10.1016/j.lwt.2023.115368,"bar top, untreated 11S only; treated bars skipped; light bar colour matched by tol=40"
+"glycinin A3B4 (purified from mutant soybean line, native)",Glycine max,2,90,,ionic strength mu=0.5 (salt type not given); 18 h incubation then centrifugation (g/time not given); stated as 'completely soluble'; Kyoto Univ. PhD thesis chap
+green pea globulin,Pisum sativum,7,93.41,10.1016/j.foodhyd.2021.107165,"PG fraction; protein content 93.41% (N x 6.25, Table 1). SEC composition: 10.94% aggregates, 54.37% legumin, 33.67% vicilin (SEC). Native (freeze-dried, not hea"
+helianthinin,Helianthus annuus,9,92.0;>95,10.18174/28230,Ch3 Table 1; dHcal 440 kJ/mol; salt_mM is ionic strength
+hemp 2S albumin,Cannabis sativa,8,66.34,10.3390/molecules27031059,2S-enriched fraction
+hemp 2S albumin-enriched fraction,Cannabis sativa,1,66.34,10.3390/molecules27031059,Text gives range over pH 5.0-9.0 (not per pH); described as highly soluble over a wide pH range. Fraction purity only 66% protein.
+hemp 7S globulin,Cannabis sativa,9,57.70,10.3390/molecules27031059,7S-enriched fraction
+hemp edestin,Cannabis sativa,9,87.23,10.3390/molecules27031059,11S-enriched fraction
+hemp protein isolate,Cannabis sativa,10,87.14,10.3390/molecules27031059,control isolate
+lactoferrin,bovine,2,95,10.1021/acsabm.5c01534,native unheated LF
+lactoferrin,human (milk),2,,10.1039/d4an00333k,native human milk LF apo form
+lactoferrin,human (recombinant),2,97.6,10.1039/d4an00333k,"recombinant human LF, Komagataella phaffii host; 50-60% iron saturated; purity by RP-HPLC peak area"
+leaf protein concentrates (six sources),six leafy biomass sources,1,,10.1016/j.lwt.2023.114962,range over six LPCs; per-LPC values in supplementary Table S3 (not available)
+legumin,Cicer arietinum,8,92.14,10.1016/j.foodhyd.2021.107165,"CL fraction; protein content 92.14% (N x 6.25, Table 1). SEC composition: 6.88% aggregates, 82.82% legumin, 10.30% vicilin (SEC). Native (freeze-dried, not heat"
+legumin,Cicer arietinum (chickpea),28,92.14,10.1016/j.foodhyd.2021.107165,fraction CL; native freeze-dried fraction; AE-IEP; protein content 92.14% (Table 1); marker centre y=340.6px in crop
+legumin,Pisum sativum,49,100;51.7;75.9;90.5,10.1016/j.foodhyd.2023.109429,"protein content 100% by Dumas (x6.25) but ash 1.61%; SE-HPLC pH7 buffer: legumin 42.4%, soluble aggregates 22.2%, convicilin 4.48%, vicilin 1.28%; strongly poly"
+legumin,Pisum sativum (green pea),56,93.43;95.7,10.1016/j.foodhyd.2021.107165,sample code PL; mean±SD; values >100% as printed; page image checked (Table 2)
+legumin,Vicia faba,5,,10.1111/ijfs.17287,Table 3; read on the open Oxford Academic page via fetch summary; solubility curve only in Fig. 4a
+legumin,Vigna subterranea (Bambara groundnut),4,67,10.1111/ijfs.17254,Legumin fraction only 67% protein; text notes vicilin bands cross-contamination in legumin fraction (isoelectric fractionation). Value stated in text only; supe
+legumin,blue lupin,6,86.13,10.1016/j.fochx.2025.103078,BLLEG; blue lupin legumin fraction; protein content % wet basis used as purity
+legumin,white lupin,6,80.68,10.1016/j.fochx.2025.103078,WLLEG; white lupin legumin fraction; protein content % wet basis used as purity
+legumin,white lupin / blue lupin,3,,10.1016/j.fochx.2025.103078,all four fractions
+lentil albumin fraction,lentil,3,67.5,10.1016/j.foodhyd.2024.110792,albumin fraction; purity Dumas N x5.7
+lentil globulin fraction,lentil,4,88.6,10.1016/j.foodhyd.2024.110792,globulin fraction = legumin+vicilin mix; purity Dumas N x5.7
+lentil globulins,Lens culinaris,3,,10.1016/j.foodhyd.2025.111245,"globulin extract (protein 79.7-88.6 wt% across the three globulin extracts, per-sample value in suppl. Table S1 not available); lentil globulins (54.3 wt% vicil"
+lentil protein isolate,Lens culinaris,14,85.2,10.1016/j.foodhyd.2025.111245,"whole protein extract used as control next to globulin fraction (globulins plus albumins plus starch/fibre; protein 66.5-85.2 wt% across extracts, chickpea 66.5"
+livetins,Gallus gallus (hen egg yolk),16,86.3,10.1016/j.fbio.2017.04.002,"stated as lower bound; exact value only in Fig. 2; livetin fraction, not single protein"
+livetins (IgY-rich water-soluble egg yolk fraction),Gallus gallus (hen),66,86.3,10.1016/j.fbio.2017.04.002,filled circle centroid after opening; SD error bars not recorded; y axis starts at 50
+lupin acid-soluble fraction (fraction 3),Lupinus luteus (AluProt-CGNA),28,35.98,10.1111/1750-3841.13350,"Mixture fraction, not a single purified protein: mainly conglutin gamma + albumin (28 kDa); protein 35.98, NNE 42.79 (text also gives 43.38), ash 14.59, fibre 5"
+lupin albumin fraction (BLAlb),blue lupin (Lupinus angustifolius),46,,10.1002/sfp2.70062,sequentially extracted Osborne-type fraction; colour marker located by pixel; markers hidden/overlapping at other pH skipped
+lupin albumin fraction (WLAlb),white lupin (Lupinus albus),51,,10.1002/sfp2.70062,sequentially extracted Osborne-type fraction; colour marker located by pixel; markers hidden/overlapping at other pH skipped
+lupin alkaline extract (fraction 1),Lupinus luteus (AluProt-CGNA),29,69.7,10.1111/1750-3841.13350,"Mixture fraction, not a single purified protein: conglutins alpha, beta, gamma, delta + albumins; protein 69.70, NNE 22.44, ash 6.11, fibre 0.96, fat 0.80 g/100"
+lupin globulin fraction (BLGlo),blue lupin (Lupinus angustifolius),53,,10.1002/sfp2.70062,sequentially extracted Osborne-type fraction; colour marker located by pixel; markers hidden/overlapping at other pH skipped
+lupin globulin fraction (WLGlo),white lupin (Lupinus albus),52,,10.1002/sfp2.70062,sequentially extracted Osborne-type fraction; colour marker located by pixel; markers hidden/overlapping at other pH skipped
+lupin glutelin fraction (BLGlu),blue lupin (Lupinus angustifolius),52,,10.1002/sfp2.70062,sequentially extracted Osborne-type fraction; colour marker located by pixel; markers hidden/overlapping at other pH skipped
+lupin glutelin fraction (WLGlu),white lupin (Lupinus albus),52,,10.1002/sfp2.70062,sequentially extracted Osborne-type fraction; colour marker located by pixel; markers hidden/overlapping at other pH skipped
+lupin protein isolate,Lupinus albus,2,91.5;95.7,10.3390/foods11111646,"whole isolate (no purified fractions in paper), N x 5.7; pH2-extracted isolates had no peak (denatured) and are not recorded"
+lupin protein isolate,Lupinus luteus (AluProt-CGNA),29,97.54,10.1111/1750-3841.13350,"Mixture fraction, not a single purified protein: mainly conglutin alpha and beta (+ delta); protein 97.54, NNE 0.31, ash 1.42; from Piornos et al 2015 compositi"
+"lupin protein isolate (AluProt-CGNA, fraction 2)",Lupinus luteus,7,97.57,10.1111/1750-3841.13350,squares only; pH 3 and 5 square markers merged with fraction-1 diamond and skipped; fractions 1 and 3 skipped (markers overlap)
+lysozyme,Gallus gallus,13,90;>98,10.3390/gels11060470,Table 1; pH not stated (dissolved in water)
+micellar casein,Bos taurus (cow),2,,10.3168/jds.2011-4641,control micellar casein; reconstituted 27 mg/g at 30C
+micellar casein concentrate,bovine,1,,10.1016/j.ultsonch.2022.106089,"Table 1 Native (untreated) column; 30 mg/mL in water, stirred overnight, native pH not adjusted; ultrasound/pH-shift columns not recorded"
+mung bean albumin,Vigna radiata,7,47.1;47.6,10.1016/j.foodhyd.2023.108885,albumin fraction
+mung bean globulin,Vigna radiata,7,79.1;89.4,10.1016/j.foodhyd.2023.108885,"globulin fraction (legumin+vicilin, SEC peaks 660 and 258 kDa)"
+napin,Brassica napus,5,84.4,10.3390/plants5030036,co-isolated 15 and 23 kDa bands possible
+napin,Brassica napus (cv. Alizze),10,84.4,10.1016/j.jcis.2024.02.030,Napin-rich extract (2S albumin); <1% cruciferin by SEC. Table 1 (rendered page checked). SD 1.5.
+napin,Brassica napus (rapeseed),6,84.0;84.4,10.1016/j.foodhyd.2022.108300,Paper says napin soluble pH 2-10 citing another study (not measured here)
+ovalbumin,Gallus gallus,18,47;98;>=98,10.3390/gels11060470,Table 1; peak at 80.22; pH not stated (dissolved in water)
+ovomucin,Gallus gallus,5,,10.1080/00021369.1985.10867297,"Table I, soluble (polymeric, 8,300,000 Da) ovomucin; sonicated and reduced types excluded as treated samples; checked against rendered page 3."
+ovomucin,chicken (Gallus gallus),12,,10.1271/bbb1961.49.3501,"filled circle, soluble ovomucin; centroid of opened blob; y rmse 3.52; x_value is conc %"
+ovotransferrin,Gallus gallus,15,>88;>95,10.3390/foods12030532,holo-form; compared with bovine/human lactoferrin; Fig 5A baseline = pH 7.0 group of Fig 6
+ovotransferrin,chicken (egg white),1,,10.3390/foods11152308,"also called conalbumin; native untreated control; concentration for DSC not stated (0.5 mg/mL given for CD/fluorescence, left blank here)"
+patatin,Solanum tuberosum,7,88.6;89.21,10.3390/foods10040796,"Table 1; patatin-enriched isolate (not pure patatin); text says pH 6-9 values taken from earlier ref [26], pH 10 measured here; 88.6% = Dumas protein x6.25"
+patatin (patatin-rich commercial isolate),Solanum tuberosum,4,92.2 (crude protein),10.1016/j.foodhyd.2024.110583,"enriched patatin fraction, commercial C-PPI; purity as crude protein g/100g DW"
+pea albumin,Pisum sativum,18,71.50;96.91,10.3390/molecules31020381,pH 7 is the study control; purity by Kjeldahl x6.25; albumin mix (PA1 dominant)
+pea albumin (PA1+PA2 extract),Pisum sativum,8,~70,10.1016/j.foodres.2024.114380,"purity ~70% protein (rest carbohydrates/polyphenols) per methods; pH 4.5 and 7.5 not labelled ticks, x calibrated from pH 3-8 ticks"
+pea albumin (PA1+PA2 mix),Pisum sativum,3,70,10.1016/j.foodres.2024.114380,"Unfractionated pea albumin extract (70% protein by BCA, ~30% carbohydrate/polyphenol); value is stated maximum positive charge; unheated sample; zeta measured a"
+pea albumin PA1,Pisum sativum,1,,10.1016/j.foodhyd.2026.112498,Fig. 2 embedded table Peak 4 (only peak); ±0.1; dH 0.6±0.0 J/g.K; text: single transition ~75 C. Purified PA1 fraction; checked against rendered page 4
+pea albumin PA2,Pisum sativum,5,,10.1016/j.foodhyd.2026.112498,"Fig. 2 embedded table Peak 1; dH 0.3±0.0 J/g.K; multiple transitions (text: ~55,60,71,75,81 C); purified PA2 fraction; checked against rendered page 4"
+pea albumin isolate (PA),Pisum sativum,3,~70,10.1016/j.foodhyd.2026.112498,"Fig. 2 embedded table Peak 1; dH 1.1±0.1 J/g.K; unfractionated PA isolate (~30% carbohydrate), control next to PA1/PA2; checked against rendered page 4"
+pea albumin-rich fraction,Pisum sativum,10,21.1;30.6;38.6;52.0,10.18174/552551,enriched albumin fraction; low purity (21.1 wt% protein Ch2; 52.0 Ch5 other process) so purity ambiguous
+pea albumin-rich fraction,Pisum sativum (pea),2,,10.1016/j.foodhyd.2021.107456,bar top
+pea globulin,Pisum sativum,15,76.2,10.1016/j.foodchem.2025.146782,"Non-defatted isolate; purity as crude protein (N x 5.7), lipid 6.8%; globulin value +/-0.15"
+pea globulin-rich fraction,Pisum sativum,6,66.7;80.6;86.3,10.18174/575339,Ch5; GLB-RF
+pea globulin-rich fraction,Pisum sativum (pea),2,,10.1016/j.foodhyd.2021.107456,bar top
+pea legumin,Pisum sativum,5,75.9,10.1016/j.foodchem.2025.146782,"Non-defatted isolate; purity as crude protein (N x 5.7), lipid 10.2%; text gives legumin 4.95 and vicilin 4.60"
+pea protein concentrate,Pisum sativum,11,78,10.14279/depositonce-11550,Thesis Manuscript IV (Klost et al. 2020 Food Hydrocolloids 108:106036); unheated untreated control; concentrate not purified legumin/vicilin; WebFetch summary o
+pea protein concentrate,Pisum sativum (yellow pea),11,54.8,10.1016/j.foodhyd.2021.107456,Td=peak temperature; Tonset 75.7±0.2 C; dH 9.0±0.2 J/g protein; text says GLB-RF Td 82.3 and PPC 85 C; Table 2 page image checked
+"pea protein concentrate (PPCn, neutral extraction; globulins+albumins)",Pisum sativum,9,46.3,10.1016/j.foodhyd.2021.107379,"x axis = pH (bottom); no NaCl added; concentrate, not purified globulin"
+pea protein concentrate (mildly fractionated),Pisum sativum (pea),2,,10.1016/j.foodhyd.2021.107456,bar top; purity not stated in figure; PPC is the mildly fractionated mixture
+"pea protein concentrate (neutral extraction, PPCn; mainly globulins+albumins)",yellow pea (Pisum sativum),2,46.3,10.1016/j.foodhyd.2021.107379,"Range of zeta potential at the conditions where coacervates were observed (pH 6.00, 6.25, 6.25+50 mM NaCl); curve in Fig. 6 left. Whole concentrate (not purifie"
+pea protein isolate,Pisum sativum,11,75.0;86;87.3,10.1016/j.foodhyd.2023.109429,native isolate (control); two overlapping endotherms integrated as one; text elsewhere states 87% purity; SDS-PAGE 7S:11S ~80:20; Table 3 verified on rendered p
+"pea protein isolate, isoelectric precipitation (PPIp; globulins)",Pisum sativum,9,87.3,10.1016/j.foodhyd.2021.107379,orange series = PPIp per caption; no NaCl added
+pea vicilin,Pisum sativum,5,73.4,10.1016/j.foodchem.2025.146782,"Non-defatted isolate; purity as crude protein (N x 5.7), lipid 0.6%; text gives legumin 4.95 and vicilin 4.60"
+phaseolin (kidney bean globulin fraction),Phaseolus vulgaris (red kidney bean),5,91.5,,"globulin fraction (vicilin major, 45 kDa); thesis"
+phosvitin,Gallus gallus,2,80,10.3390/polym11081353,Table 9; Pv standard (commercial)
+pomegranate seed albumin,Punica granatum (pomegranate seed),5,,10.1016/j.fochx.2026.104551,Osborne fraction; measurement pH not found in text read
+pomegranate seed globulin,Punica granatum (pomegranate seed),4,,10.1016/j.fochx.2026.104551,Osborne fraction; measurement pH not found in text read
+pomegranate seed glutelin,Punica granatum (pomegranate seed),5,,10.1016/j.fochx.2026.104551,Osborne fraction; measurement pH not found in text read
+pomegranate seed prolamin,Punica granatum (pomegranate seed),5,,10.1016/j.fochx.2026.104551,Osborne fraction; measurement pH not found in text read
+potato protease inhibitors (PI-rich commercial isolate),Solanum tuberosum,4,94.5 (crude protein),10.1016/j.foodhyd.2024.110583,"enriched protease inhibitor fraction, commercial"
+potato protein isolate,Solanum tuberosum,23,53.8 (crude protein);91.3;91.5,10.1016/j.foodhyd.2020.105981,"Whole commercial potato protein isolate (patatin + protease inhibitors), recorded because it is the study protein; NOT a purified fraction (rule 3 borderline, f"
+"potato protein isolate (Solanic 300, PPI)",Solanum tuberosum,40,91.3,10.1016/j.foodhyd.2020.105981,x=PPI concentration % w/w; FS read on right axis 0-100 (ticks aligned with left)
+proglycinin,soybean (Glycine max),18,>95,10.14989/doctor.k12368,recombinant proglycinin (E. coli); Prak Ch.II; A1aB1b-proglycinin
+"proglycinin, all five recombinant species (E. coli)",Glycine max,1,>95,,"RECOMBINANT, not native - exclude from native comparisons; mu=0.5; text elsewhere says pH >= 6.0 (inconsistent); mu=0.08 data are ranges only (e.g. A2B1a/A1bB2 "
+radish leaf protein concentrate (RuBisCo-enriched),Raphanus sativus,8,70.98,10.1016/j.foodhyd.2024.109887,"triangle marker bbox centre via colour mask; y calibrated on gridline rows (axis ticks not detectable), rmse 0.02"
+rapeseed protein mixture (napin:cruciferin 1:1),Brassica napus (rapeseed),3,39.7,10.1016/j.jcis.2020.09.039,"Crude extract control (39.7 wt% protein, 11.5% oil as oleosomes, 6.2% phenolics, 7.8% ash, 34.8% carbohydrate by difference); 0.7 wt% protein contains 0.35 wt% "
+"recombinant bovine alphaS1-casein (rCN, crude fraction)","Bos taurus (recombinant, expressed in Komagataella phaffii)",6,67.75,10.1016/j.lwt.2026.120190,"x = oil:protein ratio g/g; purity_pct = alphaS1-casein share of protein (Table 2, combined AEX-LC x SEC); crude is unpurified fermentation fraction;"
+"recombinant bovine alphaS1-casein (rCN, purified)","Bos taurus (recombinant, expressed in Komagataella phaffii)",12,91.13;92.39,10.1016/j.lwt.2026.120190,"x = oil:protein ratio g/g; purity_pct = alphaS1-casein share of protein (Table 2, combined AEX-LC x SEC);"
+rice bran albumin,Oryza sativa (rice bran),2,,10.17221/462/2014-cjfs,Table 5; summary of fetch tool
+rice bran globulin,Oryza sativa (rice bran),2,,10.17221/462/2014-cjfs,Table 5; summary of fetch tool
+rice bran glutelin,Oryza sativa (rice bran),2,,10.17221/462/2014-cjfs,Table 5; summary of fetch tool
+rice bran prolamin,Oryza sativa (rice bran),2,,10.17221/462/2014-cjfs,Table 5; summary of fetch tool
+rice bran protein concentrate,Oryza sativa (rice bran),1,,10.17221/462/2014-cjfs,whole concentrate control
+sesame albumin,Sesamum indicum,2,43.40,10.1186/s43014-020-00047-5,summary read; albumin fraction impure
+sesame globulin,Sesamum indicum,2,91.43,10.1186/s43014-020-00047-5,summary read
+sodium caseinate,Bos taurus,5,,10.1016/j.foodhyd.2021.107470,"bovine origin; casein mixture, not single protein; +-SD given in text"
+sodium caseinate,Camelus dromedarius,5,,10.1016/j.foodhyd.2021.107470,"camel origin; casein mixture, not single protein; +-SD given in text"
+soy glycinin/beta-conglycinin mixture,Glycine max,1,,10.3390/foods13121804,"11S-90 mixture: 7% beta-conglycinin, 90% glycinin; stated only as upper bound for all three unheated mixtures; exact values in Fig. 2 only"
+soy protein (commercial reference),Glycine max,2,,,Commercial soy protein reference in same paper; not a purified single protein; control only
+soy protein isolate,Glycine max,1,,10.3390/foods12142650,"SPI control next to purified 7S/11S; SPI extracted pH 9, precipitated pH 4.5; same assay as 11S row"
+soy protein isolate (commercial control),Glycine max,8,90,10.1016/j.foodhyd.2024.109887,"triangle marker bbox centre via colour mask; y calibrated on gridline rows (axis ticks not detectable), rmse 0.02"
+soy protein isolate (commercial reference),Glycine max,1,90 (protein content),10.1016/j.foodhyd.2024.109887,Commercial SPI control; highest solubility over pH 2-10; no DSC transition detected (ND)
+"sunflower albumin (2S, SFA)",Helianthus annuus,4,93.3 (protein/dm); 90.3 albumins,,Only stated as close or equal to 100% at every pH 2-11; individual points only in Fig. A.1 (checked on page: all points about 100)
+sunflower protein isolate,Helianthus annuus,1,98,10.18174/28230,whole isolate from Ch2 Table 2; control only
+vicilin,Cicer arietinum,11,83.40,10.1016/j.foodhyd.2021.107165,"CV fraction; protein content 83.40% (N x 6.25, Table 1). SEC composition: 2.42% aggregates, 4.59% legumin, 93.00% vicilin (SEC). Native (freeze-dried, not heat/"
+vicilin,Cicer arietinum (chickpea),28,83.4,10.1016/j.foodhyd.2021.107165,fraction CV; native freeze-dried fraction; AE-IEP; protein content 83.4% (Table 1); marker centre y=538.5px in crop
+vicilin,Pisum sativum,61,100;57.8;73.4;75.8,10.1016/j.foodhyd.2023.109429,"protein content 100% by Dumas (x6.25) but ash 2.19%; SE-HPLC in pH7 phosphate buffer: vicilin 48.3%, legumin 5.08%, convicilin 4.44%, soluble aggregates 2.01% o"
+vicilin,Pisum sativum (green pea),57,89.51;91.09,10.1016/j.foodhyd.2021.107165,sample code PV; mean±SD; values >100% as printed; page image checked (Table 2)
+vicilin,Vicia faba,4,,10.1111/ijfs.17287,Table 3; read on the open Oxford Academic page via fetch summary; solubility curve only in Fig. 4a
+vicilin,Vigna subterranea (Bambara groundnut),5,93,10.1111/ijfs.17254,Value stated in text only; supernatant after centrifugation was heated so actual conc may differ from nominal.
+vicilin,blue lupin,5,91.73,10.1016/j.fochx.2025.103078,BLVL; blue lupin vicilin fraction; protein content % wet basis used as purity
+vicilin,white lupin,5,96.99,10.1016/j.fochx.2025.103078,WLVL; white lupin vicilin fraction; protein content % wet basis used as purity
+vicilin,white lupin / blue lupin,1,,10.1016/j.fochx.2025.103078,WLVL and BLVL
+vicilin (beta-vignin),Vigna unguiculata,1,,10.3390/molecules27010277,native beta-vignin; NaCl not stated for this value in summary
+whey protein,Bos taurus,2,,10.1016/j.foodhyd.2021.107470,bar top = outline centre; text 70.0 vs bar 65.3 - paper text and bar disagree
+whey protein,Camelus dromedarius,2,,10.1016/j.foodhyd.2021.107470,"bar top = fill top edge + 2.5px; camel fraction prepared by authors, purity not given"
+whey protein (sweet whey),Bos taurus,3,,10.1016/j.foodhyd.2021.107470,bovine origin; mixture; Fig. 3A bar appears nearer 65% than stated 70.0
+whey protein (sweet whey),Camelus dromedarius,4,,10.1016/j.foodhyd.2021.107470,camel origin; CONFLICT: text later gives camel whey FC=51.9 +-1.9; this value 50 +-5.4 from first mention; mixture
+whey protein isolate,bovine,2,,10.1016/j.ultsonch.2022.106089,"Table 1 Native (untreated) column; 30 mg/mL in water, stirred overnight, native pH not adjusted; ultrasound/pH-shift columns not recorded"
+whey protein isolate (BLG-rich),Bos taurus (whey protein isolate),1,73 ± 1 BLG,10.1007/s11947-024-03414-z,Table 6; WPI control for amyloid aggregate experiment (not purified single protein; control). Gel point 32.6 min. Checked on rendered page.
+whole casein,bovine,3,,10.5851/kosfa.2017.37.6.940,"comparison sample; 1 g in 100 mL water, pH adjusted with HCl/NaOH, stirred 1 h; no added salt"

@@ -1,0 +1,11 @@
+﻿seq_label,Td,Td_min,Td_max,n,n_src,len,cys,ss,ss_per100,protomers,cls,pdb,temsil,zincir_sayisi,kalinti,disulfit_zincir_ici,disulfit_zincirler_arasi,gomulu_oran,gomulu_zincir_basina_A2,yuzey_kalinti_basina_A2,apolar_yuzey_orani,yuklu_yuzey_orani,ss_100kalinti
+beta-lactoglobulin,77.0,73.0,80.5,8,1,162.0,5.0,2.0,1.2345679012345678,2.0,other,1B8E,"ikili, ayni protein",2,304,2,0,0.0555,483,54.03,0.5388,0.2208,0.66
+cruciferin,83.2,83.2,83.2,1,1,465.0,5.0,2.0,0.43010752688172044,6.0,11S,3KGL,on-protein uclusu (altili degil),3,1172,6,0,0.287,5550,35.3,0.46,0.2029,0.51
+lysozyme,77.46,76.18,77.68,3,1,129.0,8.0,4.0,3.10077519379845,1.0,other,193L,"tekli, ayni protein",1,129,4,0,0.0,0,50.34,0.4418,0.1933,3.1
+ovalbumin,80.22,78.06,81.59,3,1,385.0,6.0,1.0,0.2597402597402597,1.0,other,1OVA,kristalde iki zincir; cozeltide tekli,2,754,1,0,0.081,1270,38.21,0.5253,0.1635,0.13
+patatin,59.25,57.7,60.8,2,1,363.0,1.0,0.0,0.0,2.0,other,4PK9,tek zincir; cozeltide ikili bildirilir,1,359,0,0,0.0,0,47.05,0.5132,0.1862,0.0
+pea albumin,72.94999999999999,55.1,80.9,6,1,53.0,4.0,3.0,8.108108108108109,1.0,other,1P8B,PA1b 37 kalinti; olculen fraksiyonla ortusmesi belirsiz,1,37,3,0,0.0,0,72.02,0.556,0.0863,8.11
+pea legumin,83.4,78.5,84.0,3,2,496.0,5.0,2.0,0.4032258064516129,6.0,11S,3KSC,on-protein uclusu (altili degil),3,1138,6,0,0.2869,5345,35.03,0.4267,0.2504,0.53
+pea vicilin,71.05,68.7,85.5,6,3,431.0,0.0,0.0,0.0,3.0,7S,7U1J,konvisilin uclusu (visilinin kendisi degil),3,1047,0,0,0.2621,4879,39.35,0.4194,0.2934,0.0
+soy glycinin,84.0,84.0,84.0,1,1,467.0,8.0,2.0,0.4282655246252677,6.0,11S,1FXZ,on-protein uclusu (altili degil),3,1113,6,0,0.2938,5368,34.77,0.4343,0.1946,0.54
+sunflower 2S albumin,120.8,120.8,120.8,1,1,103.0,8.0,4.0,3.8834951456310676,1.0,2S,1S6D,"tekli, NMR, ayni protein SFA8",1,103,4,0,0.0,0,76.17,0.468,0.2249,3.88

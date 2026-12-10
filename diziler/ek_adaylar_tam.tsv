@@ -1,0 +1,47 @@
+etiket	accession	reviewed	protein_adi	organizma	uzunluk
+hemp edestin	A0A7J6DZG8	hayir	Cupin type-1 domain-containing protein	Cannabis sativa	300
+hemp edestin	A0A7J6HSX9	hayir	Cupin type-1 domain-containing protein	Cannabis sativa	438
+hemp edestin	A0A7J6DKP6	hayir	Cupin type-1 domain-containing protein	Cannabis sativa	190
+hemp edestin	A0A7J6FRP8	hayir	Cupin type-1 domain-containing protein	Cannabis sativa	698
+hemp edestin	A0A7J6HU17	hayir	Cupin type-1 domain-containing protein	Cannabis sativa	177
+hemp edestin	A0A7J6FTY9	hayir	Cupin type-1 domain-containing protein	Cannabis sativa	612
+hemp edestin	A0A7J6EA19	hayir	Cupin type-1 domain-containing protein	Cannabis sativa	458
+hemp edestin	A0A7J6EB20	hayir	Cupin type-1 domain-containing protein	Cannabis sativa	473
+hemp edestin	A0A7J6G321	hayir	Cupin type-1 domain-containing protein	Cannabis sativa	487
+hemp edestin	A0A7J6H2R3	hayir	Cupin type-1 domain-containing protein	Cannabis sativa	937
+quinoa 11S	Q6Q384	hayir	11S seed storage globulin	Chenopodium quinoa	479
+quinoa 11S	Q6Q385	hayir	11S seed storage globulin	Chenopodium quinoa	480
+amaranth 11S	A2I9A6	hayir	11S globulin	Amaranthus hypochondriacus	487
+amaranth 11S	Q38712	hayir	11S globulin seed storage protein	Amaranthus hypochondriacus	501
+lentil vicilin/legumin	Q84UI0	hayir	Allergen Len c 1.0102	Lens culinaris	415
+lentil vicilin/legumin	Q84UI1	hayir	Allergen Len c 1.0101	Lens culinaris	418
+cowpea vicilin	A0A2U9K6L4	hayir	Vicilin	Vigna unguiculata	432
+cowpea vicilin	A0A2U9K6K6	hayir	Vicilin	Vigna unguiculata	432
+cowpea vicilin	A0A2U9K6L2	hayir	Vicilin	Vigna unguiculata	432
+cowpea vicilin	A0A2U9K6K8	hayir	Vicilin	Vigna unguiculata	432
+cowpea vicilin	A0A2U9K6K9	hayir	Vicilin	Vigna unguiculata	429
+oat 12S globulin	P14812	evet	12S seed storage globulin 2	Avena sativa	518
+oat 12S globulin	P12615	evet	12S seed storage globulin 1	Avena sativa	518
+pumpkin cucurbitin	P13744	evet	11S globulin subunit beta	Cucurbita maxima	480
+pumpkin cucurbitin	A0A6J1K2D9	hayir	11S globulin subunit beta-like	Cucurbita maxima	498
+pumpkin cucurbitin	A0A6J1HXD8	hayir	11S globulin subunit beta-like	Cucurbita maxima	511
+pumpkin cucurbitin	A0A6J1HV45	hayir	11S globulin seed storage protein 2-like	Cucurbita maxima	471
+pumpkin cucurbitin	A0A6J1K8H1	hayir	11S globulin seed storage protein 2-like	Cucurbita maxima	477
+pumpkin cucurbitin	A0A6J1KMS5	hayir	11S globulin subunit beta	Cucurbita maxima	480
+pumpkin cucurbitin	A0A6J1KVP5	hayir	11S globulin subunit beta-like	Cucurbita maxima	539
+phosvitin/vitellogenin	P02845	evet	Vitellogenin-2	Gallus gallus	1850
+phosvitin/vitellogenin	P87498	evet	Vitellogenin-1	Gallus gallus	1912
+phosvitin/vitellogenin	Q92172	evet	Transcription factor VBP	Gallus gallus	319
+phosvitin/vitellogenin	Q91025	evet	Vitellogenin-3	Gallus gallus	347
+phosvitin/vitellogenin	P98165	evet	Very low-density lipoprotein receptor	Gallus gallus	863
+myosin heavy chain chicken	P10587	evet	Myosin-11	Gallus gallus	1979
+myosin heavy chain chicken	P14105	evet	Myosin-9	Gallus gallus	1959
+myosin heavy chain chicken	P02565	evet	Myosin-1B	Gallus gallus	1940
+myosin heavy chain chicken	Q02440	evet	Unconventional myosin-Va	Gallus gallus	1829
+myosin heavy chain chicken	P13538	evet	Myosin heavy chain, skeletal muscle, adult	Gallus gallus	1939
+myosin heavy chain chicken	P29616	evet	Myosin heavy chain, cardiac muscle isoform	Gallus gallus	1102
+ovomucin	Q98UI9	evet	Mucin-5B	Gallus gallus	2108
+ovomucin	F1NBL0	evet	Mucin-6	Gallus gallus	1185
+beta-lactoglobulin goat/sheep	P02756	evet	Beta-lactoglobulin	Capra hircus	180
+beta-lactoglobulin goat/sheep	P67976	evet	Beta-lactoglobulin-1/B	Ovis aries	180
+beta-lactoglobulin goat/sheep	P67975	evet	Beta-lactoglobulin	Ovis aries musimon	162

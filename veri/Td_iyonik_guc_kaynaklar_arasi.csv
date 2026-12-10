@@ -1,0 +1,14 @@
+﻿aile,sinanan,I_mM,gozlenen,aciklama,dogru,ongoru,fark
+7S,Zhang 2025 bezelye visilin (dusuk tepe),22,68.7,tepe atamasi dogrulanmadi,O'Kane 2004 bezelye visilin (3 nokta),68.6,0.1
+7S,Zhang 2025 bezelye visilin (dusuk tepe),422,82.1,tepe atamasi dogrulanmadi,O'Kane 2004 bezelye visilin (3 nokta),82.0,0.1
+7S,Atil 2025 bezelye visilin (ilk tepe),22,70.3,atama makalede yazili,O'Kane 2004 bezelye visilin (3 nokta),68.6,1.7
+7S,Kimura 2008 bakla 7S,80,76.5,"Johansson 2023 aktarimi, ikincil",O'Kane 2004 bezelye visilin (3 nokta),74.4,2.1
+7S,Kimura 2008 bakla 7S,500,83.8,"Johansson 2023 aktarimi, ikincil",O'Kane 2004 bezelye visilin (3 nokta),82.7,1.1
+11S,"O'Kane 2004 bezelye legumin, 1 C/dk",200,88.0,ayni kurum (Wageningen),"Lakemond 2001 soya glisinin %0,3 (3 nokta)",88.1,-0.1
+11S,"O'Kane 2004 soya glisinin, 1 C/dk",200,87.0,ayni kurum (Wageningen),"Lakemond 2001 soya glisinin %0,3 (3 nokta)",88.1,-1.1
+11S,Kimura 2008 bakla 11S,80,85.0,"Johansson 2023 aktarimi, ikincil","Lakemond 2001 soya glisinin %0,3 (3 nokta)",83.1,1.9
+11S,Kimura 2008 bakla 11S,500,95.4,"Johansson 2023 aktarimi, ikincil","Lakemond 2001 soya glisinin %0,3 (3 nokta)",93.2,2.2
+11S,"Prak 2006 soya glisinin (bes altbirim), %0,05",500,92.9,"bagimsiz kurum (Kyoto); havuzda ozetten okunmus, 35 mM fosfat + 0,4 M NaCl","Lakemond 2001 soya glisinin %0,3 (3 nokta)",93.2,-0.3
+11S,Zheng 1993 bakla 11S,400,98.0,"aktarim; 'around 98', 0,4 M NaCl","Lakemond 2001 soya glisinin %0,3 (3 nokta)",92.0,6.0
+11S,Zhang 2025 bezelye legumin (yuksek tepe),422,98.7,tepe atamasi dogrulanmadi,"Lakemond 2001 soya glisinin %0,3 (3 nokta)",92.3,6.4
+11S,Zhang 2025 bezelye legumin (dusuk tepe),422,86.8,tepe atamasi dogrulanmadi,"Lakemond 2001 soya glisinin %0,3 (3 nokta)",92.3,-5.5

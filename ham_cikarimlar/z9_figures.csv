@@ -1,0 +1,25 @@
+paper_id,doi,figure,page,what_it_shows,x_axis,y_axis,series,conditions
+10.1016/j.jcis.2026.140820,10.1016/j.jcis.2026.140820,Fig. 4c,7,Zeta potential of globulin and albumin vs pH,pH 2.0-8.0,zeta potential (mV),globulin; albumin,"1 mg/mL, 25C"
+10.1016/j.jcis.2026.140820,10.1016/j.jcis.2026.140820,Fig. 5a,7,Air-water surface pressure vs sqrt adsorption time,t^1/2 (s^1/2),surface pressure pi (mN/m),globulin; albumin,"10 mg/mL, pH 7, drop tensiometer, 10,800 s"
+10.1016/j.jcis.2026.140820,10.1016/j.jcis.2026.140820,Fig. 5d,7,Dilatational elastic modulus vs oscillation amplitude,amplitude 5-40 %,Ed elastic modulus (mN/m),globulin; albumin,"10 mg/mL pH 7, 0.1 Hz, after 3 h adsorption; text gives 5% and 40% values only"
+10.1016/j.jcis.2026.140820,10.1016/j.jcis.2026.140820,Fig. 7a,9,Secant modulus E_tau1L vs amplitude (GSD),amplitude (%),E_tau1L (mN/m),globulin; albumin,"10 mg/mL pH 7, 0.1 Hz"
+10.1016/j.jcis.2026.140820,10.1016/j.jcis.2026.140820,Fig. 7b,9,Secant modulus E_tau4 vs amplitude,amplitude (%),E_tau4 (mN/m),globulin; albumin,"10 mg/mL pH 7, 0.1 Hz"
+10.1016/j.jcis.2026.140820,10.1016/j.jcis.2026.140820,Fig. 7c,9,Vertical shift gamma_s vs amplitude,amplitude (%),gamma_s (mN/m),globulin; albumin,"10 mg/mL pH 7, 0.1 Hz"
+10.1016/j.jcis.2026.140820,10.1016/j.jcis.2026.140820,Fig. 7d,9,Viscous dissipated energy U_d tau2 vs amplitude,amplitude (%),Ud tau2 (mJ/m2),globulin; albumin,"10 mg/mL pH 7, 0.1 Hz"
+10.1016/j.jcis.2026.140820,10.1016/j.jcis.2026.140820,Fig. 7e,9,Dissipated energy U tau3 vs amplitude,amplitude (%),U tau3 (mJ/m2),globulin; albumin,"10 mg/mL pH 7, 0.1 Hz"
+10.1016/j.jcis.2026.140820,10.1016/j.jcis.2026.140820,Fig. 4a,7,Particle size distribution (DLS),size d.nm (log),volume %,globulin; albumin,1 mg/mL pH 7
+10.1016/j.tibtech.2025.05.015,10.1016/j.tibtech.2025.05.015,Fig. 4,7,"Calcium-binding affinity of bovine alpha-casein, recombinant alphas1-casein (PrkD, YabT, phosphomimetic) and dephosphorylated counterparts",protein sample,Ca2+ binding (nmol per mg protein),alpha-cn control; Ralphas1-PD; Ralphas1-YT; Ralphas1-PM; Dp versions,"o-cresolphthalein colorimetric, 575 nm, n=3"
+10.1016/j.foodhyd.2023.108789,10.1016/j.foodhyd.2023.108789,Fig. 3A,4,Solubility of 7S vs pH at three NaCl levels,pH 1.5-8.8,solubility % (100% = pH 8.8),"0.1, 0.3, 0.5 M NaCl","25 mM bicine, 11000 g 45 min, A280"
+10.1016/j.foodhyd.2023.108789,10.1016/j.foodhyd.2023.108789,Fig. 3B,4,Solubility of 11S vs pH at three NaCl levels,pH 1.5-8.8,solubility % (100% = pH 8.8),"0.1, 0.3, 0.5 M NaCl","25 mM bicine, 11000 g 45 min, A280"
+10.1016/j.foodhyd.2023.108789,10.1016/j.foodhyd.2023.108789,Fig. 4A,5,"Storage modulus G' during heating/cooling, 7S",time/temperature,G' (Pa),"0, 0.1, 0.3 M NaCl","12% w/w, pH 7, 1 Hz, 1% strain"
+10.1016/j.foodhyd.2023.108789,10.1016/j.foodhyd.2023.108789,Fig. 4B,5,"G' during heating/cooling, 7S:11S 3:7 mixture",time/temperature,G' (Pa),"0, 0.1, 0.3 M NaCl","12% w/w, pH 7 (mixture, not a single protein)"
+10.1016/j.foodhyd.2023.108789,10.1016/j.foodhyd.2023.108789,Fig. 4C,5,"G' during heating/cooling, 11S",time/temperature,G' (Pa),"0, 0.1, 0.3 M NaCl","12% w/w, pH 7"
+10.1016/j.foodhyd.2023.108789,10.1016/j.foodhyd.2023.108789,Fig. 5A,6,Final G' of gels,NaCl (M) by sample,G' (Pa),"7S, 11S, 7S+11S","12% w/w, pH 7, 25C after 95C"
+10.1016/j.foodhyd.2023.108789,10.1016/j.foodhyd.2023.108789,Fig. 5B,6,Apparent gelation temperature (G'/G'' crossover),NaCl (M) by sample,gelation temperature (C),"7S, 11S (0.3 M NaCl absent), 7S+11S","12% w/w, pH 7, 1.5C/min"
+10.1016/j.foodhyd.2023.108789,10.1016/j.foodhyd.2023.108789,Fig. 5C,6,Peak stress at fracture (stress growth),NaCl (M) by sample,peak stress (Pa),"7S, 11S, 7S+11S","12% w/w, pH 7, 0.01 1/s"
+10.1016/j.foodhyd.2023.108789,10.1016/j.foodhyd.2023.108789,Fig. 5D,6,Shear strain at fracture,NaCl (M) by sample,fracture strain,"7S, 11S, 7S+11S","12% w/w, pH 7, 0.01 1/s"
+10.1016/j.foodhyd.2021.107379,10.1016/j.foodhyd.2021.107379,Fig. 6 (left),7,Zeta potential of PPCn dispersions vs pH and vs NaCl,pH 5.5-6.5; NaCl 0-500 mM at pH 6.25,zeta potential (mV),PPCn,"0.1 wt% protein, PALS"
+10.1016/j.foodhyd.2021.107379,10.1016/j.foodhyd.2021.107379,"Fig. 9 (right, pH)",10,Zeta potential vs pH for four pea fractions,pH 5.5-6.5,zeta potential (mV),PPCn; PPCn-FD; PPCa; PPIp (87.3% globulin),0.1 wt% protein
+10.1016/j.foodhyd.2021.107379,10.1016/j.foodhyd.2021.107379,"Fig. 9 (left, NaCl)",10,Zeta potential vs NaCl for four pea fractions at pH 6.25,NaCl 0-500 mM,zeta potential (mV),PPCn; PPCn-FD; PPCa; PPIp,0.1 wt% protein
+10.1016/j.foodhyd.2021.107379,10.1016/j.foodhyd.2021.107379,Fig. 3 (right),5,Median particle diameter of PPCn dispersions vs pH,pH 5.5-6.5,D50 (um),PPCn; +50 mM NaCl point at 6.25,"~1 wt% protein, SLS"
+10.1016/j.foodhyd.2021.107379,10.1016/j.foodhyd.2021.107379,Fig. 6 (right),7,Shear viscosity of coacervate dispersions vs shear rate,shear rate (1/s),viscosity (Pa s),"0 and 50 mM NaCl, forward/backward",PPCn pH 6.25

@@ -1,0 +1,9 @@
+doi,figure,reason
+10.1016/j.foodhyd.2020.105981,Fig. 2/6/8,FD (foam drainage) series: no matching property in the allowed list; not digitised
+10.1016/j.foodhyd.2020.105981,Fig. 2,FS at 0.1% and FA/FD at 0.1% marker overlap y-axis; FS(0.1%) open circle sits on x-axis line -> skipped; FA(0.1%) kept
+10.1016/j.foodhyd.2020.105981,Fig. 4,two overlapping markers at pH ~8.0 (merged blob) skipped; 9 other points digitised
+10.1016/j.foodhyd.2020.105981,Fig. 6,"FS at pH 3 and 4 (open circles on x-axis line, text says 0%) skipped; FS at pH 9 merged with FD triangle skipped"
+10.1016/j.foodhyd.2020.105981,Fig. 8,FS at 0 mM NaCl (open circle on x-axis line) skipped
+10.1016/j.lwt.2026.120190,Fig. 5A,rCN_IEP at 10 and 30 g/g skipped: diamond largely hidden under rCN_AEX triangle
+10.1016/j.lwt.2026.120190,Fig. 6A,"Sauter diameter d3,2 (mm) and foam density (bubbles/mm2) are not in the allowed property list"
+10.1016/j.lwt.2026.120190,Fig. 6B,foam conductance (uS) is not in the allowed property list

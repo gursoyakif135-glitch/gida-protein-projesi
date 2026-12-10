@@ -1,0 +1,4 @@
+doi,figure,reason
+10.1016/j.foodhyd.2024.110783,Fig. 2B/2C/12A/12B (RA series),"RA = acid precipitation-alkaline redispersion, fully denatured/pH-shifted: treated sample"
+10.1002/sfp2.70062,Fig. 4 (selected points),"markers hidden or overlapping at pH5 WLGlo/BLGlu/WLGlu, pH3 WLAlb/WLGlo/BLAlb, pH4 BLGlo/BLAlb/WLAlb, pH6 WLAlb/WLGlu/BLGlu, pH7 BLAlb/WLGlo, pH8 BLAlb: not located reliably"
+10.1002/sfp2.70062,Fig. 4 y axis,"only the 0 and 120 end ticks found in pixel data (intermediate ticks absent); two-tick calibration, checked against label positions"
