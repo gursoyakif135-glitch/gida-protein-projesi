@@ -78,3 +78,7 @@ Corrections are the most useful contribution: if a value, condition or source in
 ## Data sources
 
 Measurements are extracted from the published papers listed in `veri/protein_pool_papers.csv`. Sequences are from UniProt, predicted structures from the AlphaFold Protein Structure Database, crystal structures from the RCSB PDB.
+
+## License
+
+Code in `kod/` is under the MIT license (`LICENSE`). The curated data is under CC BY 4.0, and third-party sequence and structure files keep their own terms (`LICENSE-DATA.md`).

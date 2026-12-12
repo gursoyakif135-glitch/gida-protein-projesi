@@ -3,11 +3,10 @@
 Bu dosya, projeyi yeni bir oturumda sürdürecek Claude için yazıldı. Durum tarihi: 10 Aralık 2026.
 
 ## Kullanıcı ve çalışma biçimi
-- Kullanıcı gıda mühendisi, İstanbul (UTC+3). **Her zaman Türkçe yanıt ver; kısa ve sonuç önce.**
+- **Her zaman Türkçe yanıt ver; kısa ve sonuç önce.**
 - Araştırma ve veri çıkarma işleri **Sonnet/Opus alt ajanlarına** verilir; ana oturum karar verir ve denetler. 30-40 alt ajana kadar izin var.
 - Kullanıcı onay sorulmasını sevmiyor ("kendin yap"); yine de geri alınamaz işler (para, mesaj gönderme, silme) için sor. **Şifre, SSH anahtarı, belirteç asla girme/kullanma.**
-- Kullanıcının bir "hoca"sı var; projeden az haberdar. Laboratuvar aşaması için kullanıcı "erken" dedi.
-- Yalnızca protein projesi yürütülür. Daha önce konuşulan bitki projeleri (azot bağlama, RuBisCO mühendisliği) güvenlik nedeniyle durduruldu; onlara dönme.
+- Yalnızca protein projesi yürütülür.
 
 ## Amaç
 Bir gıda proteininin tekno-fonksiyonel davranışını (çözünürlük, ısıl kararlılık, jelleşme, köpürme, emülsiyon) dizisinden ve ölçüm koşulundan öngörmek. Düşünülen zincir: dizi → yapı (AlphaFold / kristal) → yapı özellikleri + koşul (pH, tuz, derişim) → davranış.
@@ -47,8 +46,8 @@ Yol haritası: (1) koşullarıyla birlikte ölçüm veri tabanı, (2) veri taban
 
 ## Erişim kısıtları (önceki ortamda)
 - Koddan `rest.uniprot.org`, `files.rcsb.org`, `api.crossref.org`, `huggingface.co` kapalıydı. GitHub `git clone` çalışıyordu. Yeni ortamda yeniden sına.
-- Makale PDF'leri kullanıcının bilgisayarında Zotero'da (`C:\Users\gurso\Zotero\storage`, 172+ kayıt, ~70 PDF). Üniversite (İZÜ) Elsevier/Wiley/Springer'e erişiyor; **ACS aboneliği yok**; 2005 öncesi zayıf.
-- **ScienceDirect toplu indirmede robot doğrulaması çıkardı (9 Aralık).** Robot/captcha doğrulamasını asla geçme. Elsevier'den günde en çok birkaç makale, aralıklı indir. Binlerce makale için doğru yol: kütüphaneden yayıncının resmi metin madenciliği iznini istemek.
+- Makale PDF'leri kullanıcının bilgisayarında Zotero'da (172+ kayıt, ~70 PDF). Kurum aboneliği Elsevier/Wiley/Springer'i kapsıyor; **ACS aboneliği yok**; 2005 öncesi zayıf.
+- Robot/captcha doğrulamasını asla geçme. Elsevier'den günde en çok birkaç makale, aralıklı indir. Binlerce makale için doğru yol: kütüphaneden yayıncının resmi metin madenciliği iznini istemek.
 - Açık erişim (PubMed) taraması verimsiz: ~100 makaleden 85 değer, çoğu hedef dışı.
 
 ## Sıradaki işler
@@ -61,7 +60,7 @@ Yol haritası: (1) koşullarıyla birlikte ölçüm veri tabanı, (2) veri taban
 7. Reoloji ve zaman eğrisi panelleri (~200) sayısallaştırılmadı.
 
 ## 10 Aralık 2026 (ikinci oturum, Windows) — yapılanlar
-- Proje artık `C:\Users\gurso\Yeni klasör\gida-protein-projesi\gida-protein-projesi\` altında. Python: `C:\Users\gurso\AppData\Local\Programs\Python\Python312\python.exe` (pandas, numpy, scipy, sklearn, openpyxl var; Biopython, freesasa yok). Bu ortamda `files.rcsb.org`, `data.rcsb.org`, `rest.uniprot.org` **açık**.
+- Python 3.12 (pandas, numpy, scipy, sklearn, openpyxl var; Biopython, freesasa yok). Bu ortamda `files.rcsb.org`, `data.rcsb.org`, `rest.uniprot.org` **açık**.
 - **İş 2 bitti:** `kod/havuz_duzelt.py` → `veri/protein_pool_all_v2.csv` (asıl tablo değişmedi) + `veri/havuz_duzeltme_gunlugu.csv`. 25 yeni tekrar işareti; geçerli değer 2312, kaynak 126. 146 yeniden okunmuş koşul `td_` sütunlarıyla bağlı; geçerli 188 Td değerinin 42'si okunmamış (`td_condition_not_reread`). Yeni işaretler: `td_dry_state`, `td_not_dsc`, `conc_cited_from_other_measurement`. Özet xlsx ve strict tablo v2'ye göre **güncellenmedi**.
 - **İş 1 yapıldı:** 58 yapı `pdb_yapilari/` içinde (0 hata). `kod/kompleks_ozellikleri.py` (kendi Shrake-Rupley hesabı) → `veri/kristal_kompleks_ozellikleri.csv`; 7 kayıt uygun değil (1P1Z, 1P4L, 1D9K, 1OXM gıda proteini değil; 1A2Y antikor kompleksi; 1PHS yalnız C-alfa; 1LFC peptit). Ortak koşul karşılaştırması: `veri/Td_ortak_kosul_kristal.csv`.
 - **Sonuç:** 10 proteinde gömülü ara yüzey oranı ↔ Td Spearman +0,40 (p = 0,25), disülfit/100 kalıntı +0,36 (p = 0,30) — **gösterilmiş değil**. Ayçiçeği 2S albümini çıkarılınca (sonradan, 9 protein) gömülü oran +0,75 (p = 0,02) ama bu sonradan yapılmış bir dışlama, 7 özellik denendi ve büyüklükle karışık; kanıt sayılmaz.
